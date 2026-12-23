@@ -97,8 +97,28 @@
 | al-Biruni India, Chronology | archive.org | Sachau के अनुवाद पढ़े (अंश) |
 | al-Masudi, Fihrist | archive.org | Sprenger 1841 (अंश); Fihrist उतारा, पढ़ा नहीं |
 | Vedic mathematics | INSA सूची | K. C. Hari का लेख (सुराग, myths.md में) |
+| Dickson History of the Theory of Numbers vol. 2, 3 | archive.org | खंड 2 (कुट्टक, इब्न अल-हैथम, वालिस 1657, यूलर 1753) और खंड 3 (रूपों का संयोजन) पढ़े (अंश) |
+| Bachet Problèmes plaisans 1612, 1624, Labosne 1884 | archive.org | 1612 का पहला संस्करण और Labosne 1884 (1624 वाले पाठ का नया संस्करण, संपादक की टिप्पणियों सहित) पढ़े (अंश) |
+| Needham Science and Civilisation vol. 3 | archive.org | अनिर्धार्य विश्लेषण, यी-शिंग, चीन से गए 14 बिंदु, ब्राह्मण पुस्तकें |
+| Heath Diophantus 1910; Maseres 1758; Frend 1796; Euler Algebra 1822; Gauss 1801 | archive.org | पढ़े (अंश) |
+| arXiv 2201.07743 | arXiv | उतारा; चक्रीय चतुर्भुज पर, इस काम में उपयोगी नहीं |
+| Bhargava Brahmagupta composition (वेब-खोज) | WebSearch, फिर arXiv | सुराग arXiv 2602.06898 (Chinta-Nair, प्रीप्रिंट), खोला और पढ़ा |
+| Bijapallava, बीजपल्लव | archive.org, INSA सूची | archive.org 0; INSA में 2024 का एक लेख और R. C. Gupta की 2014 की समीक्षा |
+| 九章算術 ch. 8, 9; 開元占經 ch. 104; 隋書 ch. 34; 新唐書 ch. 28 | Kanseki Repository (GitHub) | ऋण संख्याओं का नियम, टूटा बाँस, तालाब का पौधा, 718 का भारतीय अंक-पाठ, ब्राह्मण पुस्तकों के नाम, 1061 का निर्णय |
+| Laplace Exposition du système du monde 1796, 1799, 1808 | archive.org | तीनों संस्करण: दस अंकों वाला वाक्य 1799 से, प्रसिद्ध रूप 1808 से |
+| Boxhorn 1647 cijfers | archive.org | अंकों की उत्पत्ति वाला अनुच्छेद |
+| Hutton Recreations 1803; Ahrens 1901, 1918 | archive.org | सूरत वाली विधि का श्रेय बना रहा |
+| Faulhaber Academia Algebrae; Knuth | arXiv, archive.org, api.crossref.org | Knuth 1993 पढ़ा; फ़ाउलहाबर की मूल पुस्तक का OCR पढ़ने लायक नहीं |
+| Archimedes On Spirals (Heath 1897) | archive.org | वर्गों के जोड़ की असमिका |
+| Newton Epistola posterior 1676 | archive.org (Commercium epistolicum) | "dimidium termini" वाला वाक्य |
+| Chasles 1837 Journal de mathématiques; McClenon 1919; Liber quadratorum 1862 | archive.org | शाल का श्रेय और संचरण-प्रस्ताव; McClenon का "Leonardo's Theorem"; फ़िबोनाची की उपपत्ति |
+| Chuquet Triparty; Stevin; Viète 1591; Girard 1629 | archive.org | ऋण संख्याओं के पहले यूरोपीय नियम और उपपत्तियाँ |
+| Burgess Surya Siddhanta lipta | archive.org | "लिप्ता" यूनानी से |
+| Tsaban Garber rabbinical pi | api.crossref.org | केवल विवरण; लेख नहीं खुला |
 | NCERT गणित कक्षा 6-12; OpenStax | NCERT और OpenStax की पुस्तकें | आज क्या पढ़ाया जाता है, हर मामले में |
 | iksindia.org: researchprojects, newresearchprojects, ikstextbooks | IKS Division की साइट | केवल विभागों के नाम ("गणित-भौत-ज्यौतिष विभाग"); इस क्षेत्र के मामलों पर कोई लेख नहीं |
 | shodhganga, tkdl, namami, niscpr, IIT खड़गपुर/मद्रास/गुवाहाटी, CIKS | संस्थाओं की साइटें | नेटवर्क से नहीं खुलीं; institutions.md |
+
+**`skt.py verify` का अंतिम परिणाम (23 दिसंबर 2026).** श्लोक-तालिका (66 श्लोक): 27 ठीक मिले; 9 में केवल संधि या पद-विच्छेद का अंतर (श-1.10, 1.13, 1.26, 1.28, 1.55, 1.57, 1.58, 1.65, 1.66; हर एक GRETIL या छपे संस्करण से हाथ से मिलाया); 30 संग्रह में नहीं मिले (29 नीचे लिखे ग्रंथों के, और श-1.62, जिसमें पाँच आधे श्लोक एक साथ हैं, GRETIL के पुराने पाठ से अक्षरशः)। दावों की तालिका (44): 18 ठीक, 4 संधि वाले, 22 नहीं मिले (उन्हीं ग्रंथों के, या चीनी पाठ, या जहाँ कोई मूल पाठ नहीं, जैसे द-1.18; द-1.27 में केवल आधा श्लोक है, जो श-1.45 में पूरा ठीक मिला)। इसी जाँच में कुट्टक वाले श्लोक (श-1.59, द-1.42) को छपे संस्करण के संधि वाले पाठ से बदला, और बाँस वाले श्लोक (श-1.66) के खाने से हमारा अपना नोट हटाया।
 
 **संस्कृत संग्रह में जो ग्रंथ नहीं मिले** (इसलिए श्लोक छपे संस्करणों के OCR से लिए गए और `skt.py verify` उन्हें "not found" दिखाता है): बौधायन शुल्बसूत्र, केरल के ग्रंथ (तन्त्रसंग्रह, युक्तिदीपिका, नीलकण्ठ का भाष्य), खण्डखाद्यक, सिद्धान्तशिरोमणि, महासिद्धान्त, पाटीगणित, गणितकौमुदी, जयदेवच्छन्दस्।
