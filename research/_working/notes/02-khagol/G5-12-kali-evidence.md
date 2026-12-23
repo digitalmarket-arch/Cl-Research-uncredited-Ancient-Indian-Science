@@ -11,3 +11,9 @@
 - Pingree (via survey 8341-8400): positions from "a Greek table for … noon of 21 March 499"; van der Waerden: Ptolemy's Handy Tables miss by 1.6-5.2 deg in 510.
 - 元史 53 (Kanripo KR2a0036_053, 535-560), after 1280: 演紀上元 … 日月五星同度 … 推演附㑹出於人為者: Chinese astronomers call the grand epoch man-made and drop it.
 - Laplace 1796 (bnf-bpt6k1050382f 10118-10150): "très-vraisemblable, que cette époque a été imaginée".
+
+## Added later (most important)
+- ब्राह्मस्फुटसिद्धान्त 1.52-57 (Brahmasphutasiddhanta_Vol_2, about 7038-7055): constants of all planets for the START OF KALI: Mars 4308768000, Mercury 4288896000, Jupiter 4313520000, Venus 4304448000, Saturn 4305312000, Sun's apogee 933120000, Moon's apogee 1505952000, node 1838592000 (parts of 4320000000). Our computation gives all eight exactly from his kalpa revolutions. पृथूदक's वासनाभाष्य there (about 7070): "भौमादिग्रहमन्दशीघ्रपातास्तत्र निःशेषा नाभूवन्". So "not at zero at Kali" is 628/864, not 1150 or 1431.
+- Alberuni, India II (alberunisindiaac02albi 5284-5304): Brahmagupta counts from Kali and adds "the remaining cycles which the planet had at the beginning of the kaliyuga".
+- Alberuni, Chronology pp. 29-31 (chronologyofanci00biru 2184-2293), about 1000 CE: against Abu Ma'shar's conjunction at the Deluge: bodies may have been "scattered, not united"; the discrepancy of the cycles is enough to refute it. Oldest text found that calls the grand conjunction a product of calculation (outside India).
+- Whitney 1860 (bub_gb_AhXKVWQ_1ZsC 30990-31050): knew the near-conjunction of the सिद्धान्तशिरोमणि, following Brahmagupta; reads it as homage to the dogma ("a very near approach to a conjunction").
