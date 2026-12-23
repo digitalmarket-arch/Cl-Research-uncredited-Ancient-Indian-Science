@@ -150,10 +150,10 @@
 ### स-1.20 Leonardo Pisano (Fibonacci), "Liber abbaci", सं. B. Boncompagni, Roma, 1857 (मूल 1202, संशोधित 1228)
 - प्रकार: यूरोपीय मूल लेख (लातीनी)
 - कहाँ खुला: https://archive.org/details/bub_gb_w86fLKi88pYC
-- स्थिति: अंश पढ़ा (प्रस्तावना, अध्याय 1 का आरंभ, और खरगोश वाला प्रश्न, छपे पृष्ठ 283-284)
-- क्या मिला: अंकों के लिए भारतीयों का नाम साफ़ लिखा है। खरगोश वाले प्रश्न में किसी भारतीय स्रोत का नाम नहीं है।
+- स्थिति: अंश पढ़ा (प्रस्तावना, अध्याय 1 का आरंभ, खरगोश वाला प्रश्न, छपे पृष्ठ 283-284, और शतरंज के ख़ानों वाला सवाल, छपे पृष्ठ 309-310)
+- क्या मिला: अंकों के लिए भारतीयों का नाम साफ़ लिखा है। खरगोश वाले प्रश्न में किसी भारतीय स्रोत का नाम नहीं है। शतरंज के ख़ानों का सवाल 2, 4, 16, 256, 65,536 … वर्ग करके हल किया है; वहाँ भी स्रोत का नाम नहीं।
 - सीधा उद्धरण: "Nouem figure indorum he sunt 9 8 7 6 5 4 3 2 1"
-- किसमें प्रयोग: क-1.02, क-1.06
+- किसमें प्रयोग: क-1.02, क-1.06, क-1.08
 
 ### स-1.21 NCERT, "Mathematics, Textbook for Class XI" (kemh1)
 - प्रकार: पाठ्यपुस्तक
@@ -420,4 +420,178 @@
 - क्या मिला: आज के सबसे अधिक काम में आने वाले खुले गणित-सॉफ़्टवेयर में से एक इस समीकरण को "generalized Pell equation" कहता है। ब्रह्मगुप्त, भास्कर या चक्रवाल का नाम नहीं है।
 - सीधा उद्धरण: "which is the same as the generalized Pell equation"
 - किसमें प्रयोग: क-1.04, क-1.12
+
+### स-1.56 F. Aydin, M. Azarian, A. Khormali, A. Mtimet, "On the History of the Square-and-Multiply Algorithm", arXiv:2606.00958v3, 2026
+- प्रकार: शोध पत्र (प्रीप्रिंट, समीक्षा का प्रमाण नहीं)
+- कहाँ खुला: https://arxiv.org/abs/2606.00958
+- स्थिति: पूरा पढ़ा
+- क्या मिला: घात को आधा और वर्ग करके निकालने की विधि का इतिहास: पिंगल, अल-उक़्लीदिसी (952), अल-बीरूनी, अल-काशी (1427, अपना नियम बताते हैं), लेजेंड्र (1798)। क्नुथ (खंड 2, पृ. 461-462) पिंगल का नाम लेते हैं। अल-काशी के नियम 9-16 का अनुवाद, जिनमें चौथी घातों का योग भी है।
+- सीधा उद्धरण: "not a single continuous line of transmission, but the repeated independent reappearance"
+- किसमें प्रयोग: क-1.03, क-1.08
+
+### स-1.57 John Napier (Ioannes Neperus), "Rabdologiae … libri duo", भाग "Arithmeticae Localis, quae in Scacchiae abaco exercetur, Liber unus", Edinburgh, 1617
+- प्रकार: यूरोपीय मूल लेख (लातीनी)
+- कहाँ खुला: https://archive.org/details/rabdologiaseunu00napi
+- स्थिति: अंश पढ़ा (Arithmetica localis: प्रस्तावना और अध्याय 1-4)
+- क्या मिला: 1, 2, 4, 8… के स्थानों पर गोटी रखकर हर संख्या लिखना, दोनों दिशाओं का बदलना (आधा करना, दूना करना), और बिसात पर जोड़ से वर्गमूल तक। लाइब्निज़ से 86 वर्ष पहले। भारत का नाम नहीं है।
+- किसमें प्रयोग: क-1.08
+
+### स-1.58 Marin Mersenne, "Harmonie universelle", Livre second des Chants, Paris, 1636
+- प्रकार: यूरोपीय मूल लेख (फ़्रांसीसी)
+- कहाँ खुला: https://archive.org/details/imslp-universelle-mersenne-marin
+- स्थिति: अंश पढ़ा (Prop. IX का आरंभ, और Prop. XIII-XVI, छपे पृष्ठ 136-144)
+- क्या मिला: तान से उसका क्रम और क्रम से तान निकालने के साध्य; विधि 22 स्वरों की, दोहराव वाली सूची के लिए। बिना दोहराव वाली तानों के लिए केवल गिनती और 720 की सूची।
+- सीधा उद्धरण: "Un chant estant donné trouver le rang et l'ordre qu'il tient entre tous les chants possibles" (Prop. XIII का आरंभ)
+- किसमें प्रयोग: क-1.09
+
+### स-1.59 A. M. Legendre, "Essai sur la théorie des nombres", Duprat, Paris, 1798
+- प्रकार: यूरोपीय मूल लेख (फ़्रांसीसी)
+- कहाँ खुला: https://archive.org/details/essaisurlathor00lege
+- स्थिति: अंश पढ़ा (छपे पृष्ठ 228-230)
+- क्या मिला: 601 की घात 506 का शेष निकालने के लिए 506 को द्विआधारी में लिखता है, वर्ग करता जाता है और फिर गुणा करता है; कुल 14 गुणा। किसी पुराने स्रोत का नाम नहीं।
+- सीधा उद्धरण: "506 exprimé en chiffres de l'arithmétique binaire est 111 111 010" (छपा पृष्ठ 229)
+- किसमें प्रयोग: क-1.08
+
+### स-1.60 अल-बीरूनी, "The Chronology of Ancient Nations" (अल-आसार अल-बाक़िया, लगभग 1000), अनु. E. C. Sachau, London, 1879
+- प्रकार: मूल ग्रंथ (अरबी) का अनुवाद
+- कहाँ खुला: https://archive.org/details/chronologyofanci00biru
+- स्थिति: अंश पढ़ा (शतरंज के ख़ानों का सवाल, छपे पृष्ठ 134-136)
+- क्या मिला: 64 ख़ानों पर दूना करते जाने का योग: 2 को बार-बार वर्ग करके 65वें ख़ाने तक, फिर एक घटाना। इस अंश में भारत का नाम नहीं।
+- किसमें प्रयोग: क-1.08
+
+### स-1.61 ज्येष्ठदेव, "Gaṇita-yukti-bhāṣā (Rationales in Mathematical Astronomy)", सं. और अनु. K. V. Sarma, टिप्पणी K. Ramasubramanian, M. D. Srinivas, M. S. Sriram, 2008
+- प्रकार: मूल ग्रंथ (मलयालम) का अनुवाद और टिप्पणी
+- कहाँ खुला: https://archive.org/details/culture-and-history-of-mathematics-k.-v.-sarma-k.-ramasubramanian-m.-d.-srinivas
+- स्थिति: अंश पढ़ा (अध्याय 6 "परिधि और व्यास" पूरा, पृ. 45-82; अध्याय 7 के खंड 7.1-7.7 और 7.18-7.19, पृ. 83-103 और 140-145)
+- क्या मिला: π, चापीकरण (arctan), ज्या और उत्क्रमज्या की श्रेणियाँ और उनकी पूरी युक्ति: वृत्त को अणु जितने टुकड़ों में बाँटना, घातों के जोड़ का सामान्य नियम, और "टुकड़े जितने अधिक, मान उतना सूक्ष्म"।
+- सीधा उद्धरण: "The more the number of divisions, the more accurate (sūkṣma) would be the (calculated) circumference." (पृ. 49)
+- किसमें प्रयोग: क-1.03, क-1.05, क-1.12, ख-1.05
+
+### स-1.62 नीलकण्ठ सोमयाजी, "तन्त्रसंग्रह", शङ्कर वारियर की युक्तिदीपिका और लघुविवृति सहित, सं. K. V. Sarma, VVBIS, होशियारपुर, 1977
+- प्रकार: मूल ग्रंथ (संस्कृत) और टीका
+- कहाँ खुला: https://archive.org/details/tantrasangrahanilakanthasomyajiyuktidipikalaghuvrittiofsankarasarmak.v.vishveshv
+- स्थिति: अंश पढ़ा (अध्याय 2 की टीका के श्लोक 195-214, 246-299, 360-375 और 428-470, और मूल 2.10-15)
+- क्या मिला: π की श्रेणी और उसका अन्त्य-संस्कार, दूसरी तेज़ श्रेणियाँ, चापीकरण, ज्या और शर की श्रेणी, और कटपयादि में माधव के गुणांक। मूल श्लोक हमने OCR से मिलान कर के लिए हैं।
+- किसमें प्रयोग: क-1.03, क-1.05, क-1.18, ख-1.05
+
+### स-1.63 नीलकण्ठ सोमयाजी, "आर्यभटीयभाष्य", गणितपाद, सं. के. साम्बशिव शास्त्री, Trivandrum Sanskrit Series 101, 1930
+- प्रकार: मूल ग्रंथ (संस्कृत) की टीका
+- कहाँ खुला: https://archive.org/details/aryabhatiyabhashyaofgargyakeralanilakanthasamabasivasastrik.vol1universityoftrav
+- स्थिति: अंश पढ़ा (गणित 7 का अंत, 10, 12 और 17 की टीका: छपे पृष्ठ 38-42, 54-58, 113)
+- क्या मिला: "आसन्न" की व्याख्या (व्यास और परिधि एक ही माप से पूरे-पूरे नहीं नापे जा सकते); माधव का नाम लेकर उनके π का मान, ज्या का दूसरे क्रम वाला नियम, जोड़-घटाव का नियम और ज्या की श्रेणी के गुणांक।
+- सीधा उद्धरण: "निरवयवत्वं तु क्वापि न लभ्यमिति भावः" (छपा पृष्ठ 41-42)
+- किसमें प्रयोग: क-1.03, क-1.05, ख-1.02
+
+### स-1.64 A. K. Bag, "Madhava, a Great Kerala Mathematician of Medieval Times", Indian Journal of History of Science 47(4), 2012, 679-697
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_7_AKBag.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: माधव का काल (लगभग 1340-1425), उनकी बची पुस्तकें, और कौन-सा सूत्र किस बाद के लेखक ने उनके नाम से दिया। माधव के बचे ग्रंथों में ये श्रेणियाँ नहीं हैं।
+- किसमें प्रयोग: क-1.03
+
+### स-1.65 C. M. Whish, "On the Hindú Quadrature of the Circle, and the Infinite Series of the Proportion of the Circumference to the Diameter", Transactions of the Royal Asiatic Society 3, 1834, 509-523
+- प्रकार: यूरोपीय मूल लेख (पहली सूचना)
+- कहाँ खुला: https://archive.org/details/jstor-25581775
+- स्थिति: पूरा पढ़ा
+- क्या मिला: यूरोप को केरल की श्रेणियों की पहली सूचना: चार ग्रंथ और आठ श्रेणियाँ, मूल श्लोकों के साथ।
+- सीधा उद्धरण: "it is a fact which I have ascertained beyond a doubt, that the invention of infinite series of these forms has originated in Malabar" (पृ. 521)
+- किसमें प्रयोग: क-1.03
+
+### स-1.66 P. P. Divakaran, "Birth of Calculus with Special Reference to Yuktibhāṣā", Indian Journal of History of Science 47(4), 2012, 771-832
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_11_PPDivakaran.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: पक्ष: युक्तिभाषा में कलन (calculus) का जन्म दिखता है। सीमा भी मानता है: केवल वृत्त और उससे जुड़े प्रश्न, सामान्य फलन का विचार नहीं। यूरोप तक पहुँचने का कोई दावा नहीं।
+- सीधा उद्धरण: "in the limited context of certain 'elementary' questions involving trigonometric functions"
+- किसमें प्रयोग: क-1.03, क-1.17, ख-1.02
+
+### स-1.67 A. K. Bag, "Mādhava's sine and cosine series", Indian Journal of History of Science 11(1), 1976, 54-57
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol11_1_5_AKBag.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: ज्या की श्रेणी के श्लोक, 24 ज्या-मान और उनकी शुद्धता (आठ से नौ दशमलव)।
+- किसमें प्रयोग: क-1.03
+
+### स-1.68 K. V. Sarma, S. Hariharan, "Yuktibhāṣā of Jyeṣṭhadeva: A Book of Rationales in Indian Mathematics and Astronomy, An Analytical Appraisal", Indian Journal of History of Science 26(2), 1991, 185-207
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol26_2_6_KVSarma.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: युक्तिभाषा का लेखक और काल; त्रिप्पुनितुरा की प्रति पर 1750 ई. की तिथि; अध्यायों का सार।
+- किसमें प्रयोग: क-1.03
+
+### स-1.69 K. V. Sarma, "A History of the Kerala School of Hindu Astronomy (in perspective)", VVBIS, होशियारपुर, 1972
+- प्रकार: शोध पुस्तक
+- कहाँ खुला: https://archive.org/details/KeralaSchoolOfAstronomy
+- स्थिति: अंश पढ़ा (अध्याय 2 "Anticipation of modern mathematical discoveries by Kerala astronomers", पृ. 11-28, पूरा)
+- क्या मिला: केरल के गणितज्ञों की परंपरा, माधव के नाम से आए सूत्र और उनके मूल श्लोक, और यह कि विश के लेख को सौ साल से अधिक अनदेखा किया गया।
+- किसमें प्रयोग: क-1.03, क-1.05, ख-1.02
+
+### स-1.70 P. K. Bondyopadhyay, C. K. Raju की "Cultural Foundations of Mathematics" (2007) की समीक्षा, Indian Journal of History of Science 46(1), 2011, 159-165
+- प्रकार: पुस्तक-समीक्षा
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol46_1_9_Bookreview.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: केरल से यूरोप तक पहुँचने के पक्ष का सबसे ज़ोरदार रूप: जेसुइट पादरी, नौवहन की ज़रूरत, पादुआ के गणितज्ञ। समीक्षक "intuitively obvious" कहता है, पर कोई दस्तावेज़ नहीं देता और आगे जाँच की ज़रूरत मानता है।
+- सीधा उद्धरण: "one should check what mathematical knowledge Stefano degli Angeli … possessed and from where"
+- किसमें प्रयोग: क-1.03
+
+### स-1.71 S. J. Rigaud (सं.), "Correspondence of Scientific Men of the Seventeenth Century", vol. 2, Oxford, 1841
+- प्रकार: यूरोपीय मूल पत्र
+- कहाँ खुला: https://archive.org/details/correspondences01rigagoog
+- स्थिति: अंश पढ़ा (जेम्स ग्रेगरी और कोलिन्स के पत्र, छपे पृष्ठ 174-220)
+- क्या मिला: ग्रेगरी के अपने पत्र: इटली से 1668, दिसंबर 1670, और 15 फ़रवरी 1671 का पत्र जिसमें चाप की श्रेणी है। भारत, जेसुइट या किसी पूर्वी स्रोत का नाम नहीं।
+- सीधा उद्धरण: "I admire much my own dulness" (19 दिसंबर 1670)
+- किसमें प्रयोग: क-1.03
+
+### स-1.72 "Commercium epistolicum J. Collins et aliorum de analysi promota", सं. J. B. Biot, F. Lefort, Paris, 1856
+- प्रकार: यूरोपीय मूल लेख और पत्र (लातीनी)
+- कहाँ खुला: https://archive.org/details/commerciumepisto00coll
+- स्थिति: अंश पढ़ा (न्यूटन की De Analysi, छपे पृष्ठ 51-76; पत्र, पृष्ठ 78-79 और 105-106)
+- क्या मिला: न्यूटन की 1669 की अपनी पांडुलिपि: पहले चाप की श्रेणी, फिर उसे उलटकर ज्या की श्रेणी। रास्ता केरल से अलग।
+- सीधा उद्धरण: "erit x = z − z³/6 + z⁵/120 − z⁷/5040 + z⁹/362880 etc."
+- किसमें प्रयोग: क-1.03
+
+### स-1.73 J. M. Child, "The Early Mathematical Manuscripts of Leibniz", Open Court, Chicago, 1920
+- प्रकार: यूरोपीय मूल लेख का अनुवाद
+- कहाँ खुला: https://archive.org/details/TheEarlyMathematicalManuscriptsOfLeibniz
+- स्थिति: अंश पढ़ा (Historia et origo, छपे पृष्ठ 22-57; संपादक की टिप्पणी, पृष्ठ 172-179)
+- क्या मिला: लाइब्निज़ का अपना बयान: 1674 में क्षेत्रों को बदलने की विधि से वृत्त की श्रेणी मिली। संपादक को शक है कि कुछ ग्रेगरी से आया; भारत की बात कोई नहीं करता।
+- किसमें प्रयोग: क-1.03
+
+### स-1.74 D. Pengelley, "Dances between continuous and discrete: Euler's summation formula", arXiv:1912.03527
+- प्रकार: शोध पत्र (प्रीप्रिंट)
+- कहाँ खुला: https://arxiv.org/abs/1912.03527
+- स्थिति: अंश पढ़ा (पृष्ठ 1-6)
+- क्या मिला: घातों के जोड़ का इतिहास: आर्किमिडीज़ (वर्ग), आर्यभट (घन), इब्न अल-हैसम (एक घात से अगली घात का संबंध)।
+- सीधा उद्धरण: "The first evidence of a general relationship between various exponents is in the further Arabic work of … ibn al-Haytham (965–1039)"
+- किसमें प्रयोग: क-1.03
+
+### स-1.75 Harikrishna V. J., Vittal Rao, S. Bhat, "Madhava's Pi-series in the modern context", arXiv:2602.14484, 2026
+- प्रकार: शोध पत्र (प्रीप्रिंट)
+- कहाँ खुला: https://arxiv.org/abs/2602.14484
+- स्थिति: अंश पढ़ा (पृष्ठ 1-3, 9-10, 15-18)
+- क्या मिला: माधव की युक्ति को आज की कड़ी उपपत्ति में पूरा करता है; माधव चाप की लंबाई से चलते हैं, लाइब्निज़ क्षेत्रफल से। सीमा का विचार सहज रूप में था, यह आलोचना भी उद्धृत है।
+- किसमें प्रयोग: क-1.03
+
+### स-1.76 OpenStax, "Calculus, Volume 2"
+- प्रकार: पाठ्यपुस्तक (अमेरिका, मुक्त)
+- कहाँ खुला: https://github.com/openstax/osbooks-calculus-bundle , फ़ाइल modules/m53747/index.cnxml (सार्वजनिक पृष्ठ: https://openstax.org/details/books/calculus-volume-2)
+- स्थिति: अंश पढ़ा (खंड "Ratio and Root Tests" का भाग "Series Converging to π and 1/π")
+- क्या मिला: π की श्रेणी "ग्रेगरी और लाइब्निज़" के नाम से; केरल या माधव का नाम नहीं, जबकि उसी अनुच्छेद में रामानुजन को पूरा श्रेय है।
+- सीधा उद्धरण: "was discovered by Gregory and Leibniz in the late 1600s"
+- किसमें प्रयोग: क-1.03
+
+### स-1.77 V. N. Krishnachandran, "On Mādhava and his correction terms for the Mādhava-Leibniz series for π", arXiv:2405.11134, 2024
+- प्रकार: शोध पत्र (प्रीप्रिंट)
+- कहाँ खुला: https://arxiv.org/abs/2405.11134
+- स्थिति: पूरा पढ़ा
+- क्या मिला: अन्त्य-संस्कार के तीनों रूप शेषफल के अनंत भिन्न (continued fraction) के पहले तीन अभिसारी हैं; तीसरे की युक्ति ग्रंथों में नहीं मिलती।
+- सीधा उद्धरण: "This series was later rediscovered in Europe by Leibniz"
+- किसमें प्रयोग: क-1.03, ख-1.05
+
+### स-1.78 A. Sharaf Ali, S. Pavlov, K. Yordzhev, "The mathematics in middle-aged Arab caliphate and its application to contemporary teaching in high schools", arXiv:1601.03995
+- प्रकार: शोध पत्र (प्रीप्रिंट, परिचयात्मक)
+- कहाँ खुला: https://arxiv.org/abs/1601.03995
+- स्थिति: अंश पढ़ा (पृष्ठ 4-6)
+- क्या मिला: इब्न अल-हैसम का वह संबंध जिससे एक घात का जोड़ अगली घात से जुड़ता है; अल-करजी और अल-समवाल का पास्कल-त्रिकोण।
+- किसमें प्रयोग: क-1.03, क-1.07
 
