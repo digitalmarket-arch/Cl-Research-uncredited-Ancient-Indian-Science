@@ -2701,6 +2701,14 @@
 - क्या मिला: केवल सारांश खोज-परिणाम में देखा; पत्रिका की साइट नहीं खुली
 - किसमें प्रयोग: ख-2.07
 
+### स-2.651 Singh Jitendra Kumar और साथी: Structural characteristics of mangrove forest in different coastal habitats of Gulf of Khambhat
+- प्रकार: शोध पत्र
+- कहाँ खुला: Heliyon 2020, DOI 10.1016/j.heliyon.2020.e04685 (PMC7426573)
+- स्थिति: अंश पढ़ा
+- क्या मिला: खंभात की खाड़ी का ज्वार-अंतर भारत के तट पर सबसे बड़ा
+- सीधा उद्धरण: The tidal range at the Gulf of Khambhat is the largest along the Indian coastline
+- किसमें प्रयोग: ख-2.08
+
 ### स-2.652 The West Coast of Hindustan Pilot, 4th ed. (Admiralty, London)
 - प्रकार: प्राथमिक (नाप)
 - कहाँ खुला: archive.org: wcoasthindustanpilot1898; 1898
@@ -2898,3 +2906,25 @@
 - स्थिति: अंश पढ़ा
 - क्या मिला: 17वीं शताब्दी का तमिल नौका-ग्रंथ; लेख में दिक्सूचक या चुंबक का नाम नहीं (शब्दों से खोजा)
 - किसमें प्रयोग: प-2.74
+
+### स-2.678 सूर्यसिद्धान्त, रङ्गनाथ की गूढार्थप्रकाशक टीका सहित, सं. F. E. Hall और बापूदेव शास्त्री (कलकत्ता, 1859)
+- प्रकार: प्राथमिक + टीका
+- कहाँ खुला: archive.org: india.history.resource.41007; dli.csl.5298
+- स्थिति: अंश पढ़ा
+- क्या मिला: 7.13-14 पर टीका: नाप चंद्रमा की कक्षा के पैमाने पर; पीछे सच्चे व्यास थे, पर संख्या नहीं दी; OCR से पढ़ा
+- सीधा उद्धरण: वास्तवबिम्बव्यासयोजनानि स्वयं ज्ञातानि
+- किसमें प्रयोग: ख-2.07
+
+### स-2.679 L. C. Jain: The Kinematic Motion of Astral Real and Counter Bodies in Trilokasara
+- प्रकार: शोध पत्र
+- कहाँ खुला: Indian Journal of History of Science 11.1 (1976)
+- स्थिति: अंश पढ़ा
+- क्या मिला: जैन ज्योतिष में सूर्य और चंद्रमा के मार्ग की चौड़ाई 510 48/61 योजन; सूर्य रोज़ 170/61 योजन खिसकता है; 183 दिन
+- किसमें प्रयोग: ख-2.08
+
+### स-2.680 L. C. Jain: On the Spiro-Elliptic Motion of the Sun implicit in the Tiloyapannatti
+- प्रकार: शोध पत्र
+- कहाँ खुला: Indian Journal of History of Science 13.1 (1978)
+- स्थिति: अंश पढ़ा
+- क्या मिला: तिलोयपण्णत्ति में सूर्य के 184 मार्ग और उनकी कुल चौड़ाई 510 48/61 योजन
+- किसमें प्रयोग: ख-2.08
