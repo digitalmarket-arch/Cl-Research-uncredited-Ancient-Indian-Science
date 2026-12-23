@@ -870,3 +870,168 @@
 - सीधा उद्धरण: "The first use of the idea of 'sine' in the way we use it today was in the work Aryabhatiyam by Aryabhata, in A.D. 500."
 - किसमें प्रयोग: क-1.19, ख-1.01, ख-1.02
 
+### स-1.116 सेवेरस सेबोख़्त, "Letter to Basil of Cyprus" (662), अनु. Daniel Knister, 2022
+- प्रकार: मूल सीरियाई पत्र का अंग्रेज़ी अनुवाद
+- कहाँ खुला: https://archive.org/details/severus-sebokht-letter-to-basil-662-2022
+- स्थिति: पूरा पढ़ा
+- क्या मिला: पत्र की अपनी तिथि "यूनानियों का वर्ष 973" (661/662)। भारतीयों की गणना और नौ चिह्नों की प्रशंसा; उद्देश्य यूनानी घमंड का उत्तर देना। शून्य का नाम नहीं।
+- सीधा उद्धरण: "… calculations which surpass description — but I speak of the nine characters."
+- किसमें प्रयोग: क-1.02
+
+### स-1.117 अल-ख्वारिज़्मी, "Algoritmi de numero Indorum" (मूल अरबी लगभग 820; लैटिन 12वीं शताब्दी), सं. B. Boncompagni, रोम 1857
+- प्रकार: मूल लैटिन अनुवाद (अरबी मूल खोया हुआ)
+- कहाँ खुला: https://archive.org/details/bub_gb_Jyat9f1pSIYC
+- स्थिति: पूरा पढ़ा
+- क्या मिला: नौ अंक और शून्य का छोटा वृत्त भारतीयों के नाम से; गुणा, भाग, भिन्न (60 वाली भी भारतीयों के नाम से); नौ निकालने की जाँच (बिना किसी नाम के)। पाठ भिन्नों पर टूट जाता है, इसलिए वर्गमूल का वादा किया अध्याय नहीं मिलता।
+- सीधा उद्धरण: "posuerunt in ea circulum paruulum in similitudine .o. litere"
+- किसमें प्रयोग: क-1.02
+
+### स-1.118 "Ioannis Hispalensis liber algorismi de pratica arismetrice" (12वीं शताब्दी), सं. B. Boncompagni, रोम 1857
+- प्रकार: मूल लैटिन ग्रंथ
+- कहाँ खुला: https://archive.org/details/bub_gb_g01ZPE4mLWUC
+- स्थिति: अंश पढ़ा (प्रस्तावना, भिन्न, वर्गमूल, नौ की जाँच)
+- क्या मिला: प्रस्तावना में भारतीयों का नाम; वर्गमूल का अंक-दर-अंक नियम: दुगुना मूल पंक्ति में, अंत में आधा; नौ से जाँच। लेखक का नाम विवादित है (स-1.122)।
+- सीधा उद्धरण: "Deinde dimidia duplatas differentias, et qui remanserit numerus, erit radix suprapositi numeri."
+- किसमें प्रयोग: क-1.02
+
+### स-1.119 F. Woepcke, "Mémoire sur la propagation des chiffres indiens", पेरिस 1863
+- प्रकार: शोध ग्रंथ (फ़्रांसीसी), अरबी मूल के अनुवाद सहित
+- कहाँ खुला: https://archive.org/details/mmoiresurlaprop00woepgoog
+- स्थिति: अंश पढ़ा (पृ. 158-173: अल-नसवी और इब्न सीना)
+- क्या मिला: अल-नसवी (11वीं शताब्दी) की "भारतीय गणना" वाली पुस्तक के अध्याय: नौ चिह्न, गुणा-भाग, वर्गमूल, घनमूल, भिन्न लिखने का "भारतीय ढंग"; इब्न सीना की नौ वाली जाँच।
+- सीधा उद्धरण: "De la manière d'écrire les fractions à la façon indienne."
+- किसमें प्रयोग: क-1.02
+
+### स-1.120 R. C. Gupta, "Spread and Triumph of Indian Numerals", Indian Journal of History of Science 18(1), 1983, 23-38
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol18_1_4_RCGupta.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: अंकों की यात्रा की तिथियाँ: कम्बोडिया और सुमात्रा 683-684, चीन 718, बगदाद 755-775, मिस्र 873, स्पेन 976 और 992, फिबोनाची 1202, प्लानूडीज़ (लगभग 1300) का भारतीय नाम, फ़्लोरेंस का प्रतिबंध 1299।
+- किसमें प्रयोग: क-1.02
+
+### स-1.121 D. Howell, "Carbon dating the Bakhshali manuscript" (प्रेस वक्तव्य), Bodleian Libraries, 3 जुलाई 2017
+- प्रकार: संस्था की रिपोर्ट (समीक्षित नहीं)
+- कहाँ खुला: https://archive.org/details/bakhshali-carbon-dating-report
+- स्थिति: पूरा पढ़ा
+- क्या मिला: तीन पन्नों की छाल की तिथियाँ: 224-383, 680-868, 885-993। लिखावट की तिथि नहीं। शून्य का बिंदु ख़ाली जगह का चिह्न है, अपने में संख्या नहीं।
+- सीधा उद्धरण: "not yet a number in its own right"
+- किसमें प्रयोग: क-1.02
+
+### स-1.122 D. E. Smith, L. C. Karpinski, "The Hindu-Arabic Numerals", Ginn, 1911
+- प्रकार: शोध ग्रंथ
+- कहाँ खुला: https://archive.org/details/hinduarabicnumer00smit
+- स्थिति: अंश पढ़ा (अध्याय III, IV और VI पूरे; VII और VIII के अंश)
+- क्या मिला: भारतीय मूल के पक्ष और विपक्ष के सारे तर्क; शून्य; बगदाद 773; यूरोप की सबसे पुरानी तिथि वाली पांडुलिपि, स्पेन 976, और 992 की प्रति जिसमें भारत का नाम है।
+- सीधा उद्धरण: "Scire debemus in Indos subtilissimum ingenium habere …"
+- किसमें प्रयोग: क-1.02, क-1.18
+
+### स-1.123 B. Datta, A. N. Singh, "History of Hindu Mathematics: A Source Book", भाग 1, 1935 (एक खंड में पुनर्मुद्रण 1962)
+- प्रकार: शोध ग्रंथ
+- कहाँ खुला: https://archive.org/details/history-of-hindu-mathematics-1-bibhutibhusan-datta-avadesh-narayan-singh
+- स्थिति: अंश पढ़ा (पृ. 38-52, 73-104, 169-191, 238-246)
+- क्या मिला: स्थानमान वाले तिथि-सहित शिलालेखों की सूची; शून्य-चिह्न; वर्गमूल, घनमूल, नौ की जाँच और भिन्न के भारतीय नियम। "ईसा पूर्व 200" वाला निष्कर्ष अनुमान पर टिका है, इसलिए नहीं लिया।
+- किसमें प्रयोग: क-1.02, क-1.12, क-1.15, क-1.18
+
+### स-1.124 E. Hultzsch, "The two inscriptions of the Vaillabhattasvamin temple at Gwalior", Epigraphia Indica I, 1892, 154-162
+- प्रकार: शिलालेख का मूल पाठ और अनुवाद
+- कहाँ खुला: https://archive.org/details/in.ernet.dli.2015.69993
+- स्थिति: अंश पढ़ा (भूमिका और अनुवाद)
+- क्या मिला: विक्रम संवत् 933 (876 ई.): 270, 187 और 50 शब्दों में भी, अंकों में भी; शून्य का छोटा वृत्त।
+- सीधा उद्धरण: "two hundred and seventy royal hastas — hasta 270 — in length"
+- किसमें प्रयोग: क-1.02
+
+### स-1.125 G. R. Kaye, "Indian Mathematics", Calcutta 1915
+- प्रकार: शोध पुस्तक (भारतीय दावों का सबसे तीखा आलोचक)
+- कहाँ खुला: https://archive.org/details/indianmathematic00kayerich
+- स्थिति: अंश पढ़ा (पृ. 27-34)
+- क्या मिला: विरोधी पक्ष: 595 के ताम्रपत्र पर संदेह, सेबोख़्त पर अविश्वास, hindasī का अर्थ "भारतीय" नहीं, नौ की जाँच भारत की नहीं।
+- सीधा उद्धरण: "no sound evidence of the employment in India of a place-value system earlier than about the ninth century"
+- किसमें प्रयोग: क-1.02
+
+### स-1.126 "The Algebra of Mohammed ben Musa", सं. और अनु. Frederic Rosen, लंदन 1831
+- प्रकार: मूल अरबी ग्रंथ (लगभग 820) और अंग्रेज़ी अनुवाद
+- कहाँ खुला: https://archive.org/details/algebraofmohamme00khuwuoft
+- स्थिति: अंश पढ़ा (भूमिका; पृ. 71-72; टिप्पणियाँ पृ. 196-200)
+- क्या मिला: वृत्त की परिधि के तीन नियम: 3 1/7; √(10 × व्यास²); और "खगोलविदों" का 62832/20000। हाशिए की टिप्पणी: यह लगभग है, ठीक मान कोई नहीं जानता।
+- सीधा उद्धरण: "… multiply the diameter by sixty-two thousand eight hundred and thirty-two and then divide the product by twenty thousand"
+- किसमें प्रयोग: क-1.02, ख-1.02
+
+### स-1.127 आर्यभट (द्वितीय), "महासिद्धान्त", सं. सुधाकर द्विवेदी, बनारस 1910
+- प्रकार: मूल संस्कृत ग्रंथ, संपादक की टीका और भूमिका सहित
+- कहाँ खुला: https://archive.org/details/mahasiddhantah00ryabuoft
+- स्थिति: अंश पढ़ा (भूमिका का संबंधित भाग; अध्याय 18, श्लोक 64-72 और टीका)
+- क्या मिला: नौ से जाँच का सबसे पुराना उपलब्ध संस्कृत नियम (18.67-70): गुणा, भाग, वर्ग, घन। पाठ दो OCR प्रतियों से मिलाकर बनाया गया।
+- किसमें प्रयोग: क-1.02
+
+### स-1.128 पतञ्जलि, "योगसूत्र", व्यासभाष्य सहित (GRETIL)
+- प्रकार: मूल संस्कृत ग्रंथ (डिजिटल पाठ)
+- कहाँ खुला: https://github.com/INDOLOGY/gretil-mirror
+- स्थिति: अंश पढ़ा (सूत्र 3.13 और उसका भाष्य)
+- क्या मिला: एक ही रेखा सौ के स्थान में सौ, दस के स्थान में दस, एक के स्थान में एक: स्थानमान की उपमा।
+- किसमें प्रयोग: क-1.02
+
+### स-1.129 सुबन्धु, "वासवदत्ता" (GRETIL)
+- प्रकार: मूल संस्कृत काव्य (डिजिटल पाठ)
+- कहाँ खुला: https://github.com/INDOLOGY/gretil-mirror
+- स्थिति: अंश पढ़ा (चंद्रोदय का वर्णन)
+- क्या मिला: तारे = "शून्यबिन्दवः", स्लेट जैसे काले आकाश पर विधाता की खड़िया से बने।
+- किसमें प्रयोग: क-1.02
+
+### स-1.130 NCERT, "Mathematics", कक्षा 6
+- प्रकार: पाठ्यपुस्तक (भारत)
+- कहाँ खुला: https://archive.org/details/ncert-femh1
+- स्थिति: अंश पढ़ा (संख्या वाला अध्याय)
+- क्या मिला: "हिंदू-अरबी" अंक पद्धति का नाम आता है।
+- सीधा उद्धरण: "We have been using the Hindu-Arabic numeral system so far."
+- किसमें प्रयोग: क-1.02
+
+### स-1.131 NCERT, "Mathematics", कक्षा 8
+- प्रकार: पाठ्यपुस्तक (भारत)
+- कहाँ खुला: https://archive.org/details/ncert-hemh1
+- स्थिति: अंश पढ़ा (वर्गमूल की भाग विधि)
+- क्या मिला: वर्गमूल की "division method" पढ़ाई जाती है; विधि कहाँ से आई, यह नहीं लिखा।
+- किसमें प्रयोग: क-1.02
+
+### स-1.132 OpenStax, "Contemporary Mathematics"
+- प्रकार: मुक्त पाठ्यपुस्तक (कॉलेज)
+- कहाँ खुला: https://github.com/openstax/osbooks-contemporary-mathematics
+- स्थिति: अंश पढ़ा (शून्य और संख्या पद्धतियों के भाग)
+- क्या मिला: "हिंदू-अरबी" अंकों की कथा; आर्यभट को स्थानमान, ब्रह्मगुप्त को शून्य के नियम। एक वाक्य (ब्रह्मगुप्त ने 0 का चिह्न चलाया) हमारे पाठ से सिद्ध नहीं होता।
+- किसमें प्रयोग: क-1.02
+
+### स-1.133 अल-मसऊदी, "Meadows of Gold and Mines of Gems" (लगभग 943), अनु. A. Sprenger, लंदन 1841
+- प्रकार: मूल अरबी इतिहास का अंग्रेज़ी अनुवाद
+- कहाँ खुला: https://archive.org/details/elmasdshistoric00unkngoog
+- स्थिति: अंश पढ़ा (पृ. 152-159)
+- क्या मिला: सिंद-हिंद, आर्यभट और नौ अंकों का श्रेय भारत को। कथा का रंग भी है (एक पौराणिक राजा का युग)।
+- सीधा उद्धरण: "They invented the nine figures which form the numeric system of the Hindus."
+- किसमें प्रयोग: क-1.02
+
+### स-1.134 Sushma Zadoo, "Critical Study of the Bakhshali Manuscript", शोध प्रबंध, कश्मीर विश्वविद्यालय, 1992
+- प्रकार: शोध प्रबंध
+- कहाँ खुला: https://archive.org/details/criticalstudyofthebakhshalimanuscriptphdthesisuniversityofkashmir1992sushmazadoo
+- स्थिति: अंश पढ़ा (चिह्न, भिन्न और शून्य के भाग)
+- क्या मिला: बख्शाली में शून्य बिंदु है, अज्ञात राशि भी उसी बिंदु से; भिन्न खाने में ऊपर-नीचे, रेखा के बिना।
+- किसमें प्रयोग: क-1.02
+
+### स-1.135 T. Hayashi, "The Bakhshālī Manuscript", Groningen/Leiden 1995
+- प्रकार: शोध ग्रंथ (मूल पाठ का मानक संस्करण)
+- कहाँ खुला: https://doi.org/10.1163/9789004646643
+- स्थिति: नहीं खुला (archive.org की प्रति का पाठ पढ़ने योग्य नहीं)
+- क्या मिला: सार भी नहीं पढ़ा; केवल दूसरे स्रोतों से मालूम कि वे पाठ को लगभग 7वीं शताब्दी का मानते हैं।
+- किसमें प्रयोग: क-1.02 (किसी निष्कर्ष का आधार नहीं)
+
+### स-1.136 K. Plofker, A. Keller, T. Hayashi, C. Montelle, D. Wujastyk, "The Bakhshālī Manuscript: A Response to the Bodleian Library's Radiocarbon Dating", History of Science in South Asia 5(1), 2017
+- प्रकार: शोध पत्र
+- कहाँ खुला: https://doi.org/10.18732/h2xt07
+- स्थिति: नहीं खुला
+- क्या मिला: बोडलियन की तिथियों पर विद्वानों का उत्तर; Crossref में केवल शीर्षक और लेखक देखे।
+- किसमें प्रयोग: क-1.02 (किसी निष्कर्ष का आधार नहीं)
+
+### स-1.137 A. S. Saidan, "The Earliest Extant Arabic Arithmetic: Kitab al-Fusul fi al Hisab al-Hindi of … al-Uqlidisi", Isis 57(4), 1966
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://doi.org/10.1086/350163
+- स्थिति: नहीं खुला
+- क्या मिला: 952/953 की सबसे पुरानी बची अरबी "भारतीय गणना" पुस्तक पर; हमने केवल शीर्षक देखा, तिथि स-1.120 से।
+- किसमें प्रयोग: क-1.02 (किसी निष्कर्ष का आधार नहीं)
+
