@@ -150,10 +150,10 @@
 ### स-1.20 Leonardo Pisano (Fibonacci), "Liber abbaci", सं. B. Boncompagni, Roma, 1857 (मूल 1202, संशोधित 1228)
 - प्रकार: यूरोपीय मूल लेख (लातीनी)
 - कहाँ खुला: https://archive.org/details/bub_gb_w86fLKi88pYC
-- स्थिति: अंश पढ़ा (प्रस्तावना, अध्याय 1 का आरंभ, खरगोश वाला प्रश्न, छपे पृष्ठ 283-284, और शतरंज के ख़ानों वाला सवाल, छपे पृष्ठ 309-310)
+- स्थिति: अंश पढ़ा (प्रस्तावना, अध्याय 1 का आरंभ, खरगोश वाला प्रश्न, छपे पृष्ठ 283-284, और शतरंज के ख़ानों वाला सवाल, छपे पृष्ठ 309-310; छपे पृष्ठ 281-282 का 301 वाला प्रश्न, उसी संस्करण की दूसरी प्रति bub_gb_CrdUBgtAZFoC से)
 - क्या मिला: अंकों के लिए भारतीयों का नाम साफ़ लिखा है। खरगोश वाले प्रश्न में किसी भारतीय स्रोत का नाम नहीं है। शतरंज के ख़ानों का सवाल 2, 4, 16, 256, 65,536 … वर्ग करके हल किया है; वहाँ भी स्रोत का नाम नहीं।
 - सीधा उद्धरण: "Nouem figure indorum he sunt 9 8 7 6 5 4 3 2 1"
-- किसमें प्रयोग: क-1.02, क-1.06, क-1.08
+- किसमें प्रयोग: क-1.02, क-1.06, क-1.08, क-1.12
 
 ### स-1.21 NCERT, "Mathematics, Textbook for Class XI" (kemh1)
 - प्रकार: पाठ्यपुस्तक
@@ -858,9 +858,9 @@
 ### स-1.114 आर्यभटीय, भास्कर प्रथम के भाष्य (629) सहित, GRETIL पाठ (सं. K. S. Shukla, INSA 1976 पर आधारित)
 - प्रकार: मूल ग्रंथ और टीका
 - कहाँ खुला: https://github.com/INDOLOGY/gretil-mirror (फ़ाइल sa_AryabhaTa-AryabhaTIya-comm)
-- स्थिति: अंश पढ़ा (गणितपाद 1-12, 32-33 और उन पर भाष्य)
+- स्थिति: अंश पढ़ा (गणितपाद 1-12, 21-22, 32-33 और उन पर भाष्य)
 - क्या मिला: 2.12 पर प्रभाकर की व्याख्या अंकों सहित और भास्कर प्रथम की असहमति ("अनर्थकम्"); स्थान-नाम और कुट्टक के भाष्य।
-- किसमें प्रयोग: क-1.02, क-1.12, क-1.19, ख-1.02
+- किसमें प्रयोग: क-1.02, क-1.12, क-1.19, ख-1.02, क-1.03
 
 ### स-1.115 NCERT, "Mathematics", कक्षा 10
 - प्रकार: पाठ्यपुस्तक (भारत)
@@ -1139,7 +1139,7 @@
 ### स-1.151 B. Datta, A. N. Singh, "History of Hindu Mathematics: A Source Book", भाग 2 (बीजगणित), Asia Publishing House, 1938 (पुनर्मुद्रण)
 - प्रकार: शोध ग्रंथ
 - कहाँ खुला: https://archive.org/details/history-of-hindu-mathematics-2-bibhutibhushan-datta-avadesh-narayan-singh
-- स्थिति: अंश पढ़ा (पृ. 20-24 चिह्नों के नियम; पृ. 87-92 कुट्टक का आरंभ; पृ. 178-180)
+- स्थिति: अंश पढ़ा (पृ. 20-24 चिह्नों के नियम; पृ. 87-92 कुट्टक का आरंभ; पृ. 133-134 शेष-प्रश्न; पृ. 178-180)
 - क्या मिला: भास्कर द्वितीय और नारायण का नियम कि ऋण-एक वाले प्रश्न में गुणक दो वर्गों का जोड़ न हो तो हल असंभव; लेखक इसे परिमेय (भिन्न वाले) हल की शर्त मानकर उपपत्ति देते हैं; 13 वाला उदाहरण।
 - सीधा उद्धरण: "When unity is the subtractive the solution of the problem is impossible unless the multiplier is the sum of two squares."
 - किसमें प्रयोग: क-1.12, क-1.15, ख-1.06
@@ -1210,7 +1210,7 @@
 ### स-1.161 L. E. Dickson, "History of the Theory of Numbers", खंड 2 (Diophantine Analysis), Carnegie Institution, Washington, 1920
 - प्रकार: मानक इतिहास ग्रंथ
 - कहाँ खुला: https://archive.org/details/historyoftheoryo02dick_0
-- स्थिति: अंश पढ़ा (भूमिका पृ. v-vi; अध्याय 2, पृ. 41-45 और 57-59)
+- स्थिति: अंश पढ़ा (भूमिका पृ. v-vi; अध्याय 2, पृ. 41-45 और 57-59; पृ. 59 इब्न अल-हैथम)
 - क्या मिला: ax + by = c के हल का इतिहास: भारतीय विधि (आर्यभट, ब्रह्मगुप्त, महावीर, भास्कर द्वितीय) पहले, फिर यूरोप में बाशे (पहला संस्करण 1612 में कथन, दूसरा संस्करण 1624 में उपपत्ति, 67 और 60 वाला उदाहरण), फिर सॉन्डरसन (1740) और लाग्रांज (1767) का सतत भिन्न वाला रूप; चीनी शेष-प्रश्न (सुन-त्सू, यी-शिंग) और यह टिप्पणी कि हैंकेल ने चीनी नियम को कुट्टक मानकर भूल की
 - सीधा उद्धरण: "Essentially the same method was rediscovered in Europe by Bachet de Méziriac in 1612"
 - किसमें प्रयोग: क-1.12
@@ -1330,5 +1330,157 @@
 - कहाँ खुला: https://github.com/kanripo/KR3f0032
 - स्थिति: अंश पढ़ा (अध्याय 8 का 正負術, धन-ऋण का नियम, टीका सहित)
 - क्या मिला: "同名相除，異名相益，正無入負之，負無入正之 …"; टीका: "無入爲無對也" (सामने कुछ न हो); लाल छड़ धन, काली ऋण। ख़ाली स्थान सहित धन-ऋण का जोड़-घटाव; गुणा-भाग का नियम नहीं
-- किसमें प्रयोग: क-1.15
+- किसमें प्रयोग: क-1.15, क-1.02
+
+### स-1.178 "Āryabhaṭīya" परमेश्वर की टीका (भटदीपिका) सहित, सं. H. Kern, Leiden, 1874
+- प्रकार: मूल ग्रंथ, छपा संस्करण
+- कहाँ खुला: https://archive.org/details/aryabhatiyawithc00arya
+- स्थिति: अंश पढ़ा (गणितपाद 32-33 का छपा पाठ; OCR में कई अक्षर बिगड़े)
+- क्या मिला: कुट्टक के श्लोक 32-33 का संधि वाला छपा पाठ, जो दूसरे दो छपे संस्करणों से मिलता है
+- किसमें प्रयोग: क-1.12
+
+### स-1.179 "Āryabhaṭīya of Āryabhaṭa", तीन भाग: भास्कर प्रथम और सोमेश्वर की टीका (सं. K. S. Shukla) और सूर्यदेव यज्वन् की टीका (सं. K. V. Sarma), INSA, New Delhi, 1976
+- प्रकार: मूल ग्रंथ और टीकाएँ, छपा संस्करण
+- कहाँ खुला: https://archive.org/details/Aryabhatiya1976
+- स्थिति: अंश पढ़ा (गणितपाद 32-33 का छपा पाठ और उन पर भास्कर प्रथम और सूर्यदेव की टीका के उदाहरण)
+- क्या मिला: श्लोक 32-33 का संधि वाला पाठ; भास्कर प्रथम का चौथा उदाहरण "द्व्याद्यैः षट्पर्यन्तैरेकाग्रः …" उत्तर ३०१ के साथ; सूर्यदेव भी वही प्रश्न 301 के साथ, 2 से 6 को पहले 60 में जोड़कर
+- किसमें प्रयोग: क-1.12
+
+### स-1.180 C.-G. Bachet de Méziriac, "Problèmes plaisans et delectables, qui se font par les nombres", पहला संस्करण, Lyon, 1612
+- प्रकार: यूरोपीय मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/bub_gb_Zy0PAAAAQAAJ
+- स्थिति: अंश पढ़ा (अंडों की टोकरी वाला प्रश्न और उसके आगे के पन्ने)
+- क्या मिला: सामान्य प्रश्न "Deux nombres premiers entre eux estant donnez, treuver un multiple …" की घोषणा, पर "la démonstration trop longue je ne la veux apporter icy"; 301 अंदाज़े से (60 × 5 + 1); 1612 में विधि छपी नहीं
+- सीधा उद्धरण: "la construction de ce problème est assez difficile, & la démonstration trop longue je ne la veux apporter icy"
+- किसमें प्रयोग: क-1.12
+
+### स-1.181 F. Rudio, "Archimedes, Huygens, Lambert, Legendre. Vier Abhandlungen über die Kreismessung", Leipzig, 1892
+- प्रकार: इतिहास और मूल लेखों का जर्मन अनुवाद
+- कहाँ खुला: https://archive.org/details/archimedeshuygen00rudiuoft
+- स्थिति: अंश पढ़ा (भूमिका का इतिहास-भाग पृ. 18, 22, 52-56 और लैम्बर्ट के लेख का § 10 पृ. 145-146 टिप्पणियों सहित)
+- क्या मिला: लैम्बर्ट की अपनी भूमिका: निबंध "im Jahre 1766" लिखा, अकादमी का लेख "lu 1767"; 1761 वाला वर्ष लेजांड्र से चली भूल; Sturm की Mathesis enucleata (1689) Prop. XLIII "Area circuli est quadrato diametri incommensurabilis", और लैम्बर्ट: "sein Beweis ist mangelhaft"; सत्रहवीं शताब्दी के अंत से बड़े गणितज्ञ π को अपरिमेय मानते थे (ऑयलर 1748, Introductio I, पृ. 93); पृ. 22 पर भारतीय अंक-प्रणाली के बिना Ludolph की π-गणना की कल्पना नहीं
+- सीधा उद्धरण: "Wie wollte man sich etwa die Ludolf'sche Berechnung der Zahl π ohne das indische Ziffersystem vorstellen!"
+- किसमें प्रयोग: ख-1.02, क-1.02
+
+### स-1.182 E. W. Hobson, "Squaring the circle: a history of the problem", Cambridge, 1913
+- प्रकार: इतिहास की पुस्तक
+- कहाँ खुला: https://archive.org/details/squaringcirclehi00hobsuoft
+- स्थिति: अंश पढ़ा (पृ. 43-48: Stifel, लैम्बर्ट, लेजांड्र)
+- क्या मिला: लैम्बर्ट का लेख अकादमी के 1761 वाले खंड में, 1768 में छपा; 1766 का जर्मन निबंध; लेजांड्र (1794) ने उपपत्ति फिर दी और π² को अपरिमेय सिद्ध किया; Pringsheim (1898) के अनुसार लैम्बर्ट की उपपत्ति मूल रूप से कठोर थी; Stifel (1544) वृत्त के वर्ग को असंभव मानते थे
+- किसमें प्रयोग: ख-1.02
+
+### स-1.183 मैमोनिडीज़ (मोशे बेन मैमोन), मिश्ना पर टीका, सेदेर मोएद (Erubin सहित), लातीनी अनुवाद: G. Surenhusius, "Mischna … Ordo Festorum", Amsterdam, 1699
+- प्रकार: मूल ग्रंथ का लातीनी अनुवाद (मूल अरबी)
+- कहाँ खुला: https://archive.org/details/india.history.resource.75086
+- स्थिति: अंश पढ़ा (Erubin 1:5 और 2:5 पर टीका)
+- क्या मिला: व्यास और परिधि का अनुपात "incognita", ठीक कहा ही नहीं जा सकता, कमी "non est ex parte nostri … sed est ex natura ipsius rei"; पास का मान 3 1/7; 5000 के वर्गमूल पर: "non propter defectum scientiae nostrae, sed propter naturam hujus numeri"
+- सीधा उद्धरण: "proportio diametri Circuli ad circumferentiam sit incognita; nec fieri possit, ut loquamur de hac unquam accurate"
+- किसमें प्रयोग: ख-1.02
+
+### स-1.184 मैमोनिडीज़, मिश्ना पर टीका, Erubin, हिब्रू अनुवाद (Vilna संस्करण), Sefaria का सार्वजनिक पाठ-निर्यात
+- प्रकार: मूल ग्रंथ का मध्यकालीन हिब्रू अनुवाद
+- कहाँ खुला: https://storage.googleapis.com/sefaria-export/txt/Mishnah/Rishonim%20on%20Mishnah/Rambam/Seder%20Moed/Rambam%20on%20Mishnah%20Eruvin/Hebrew/Vilna%20Edition.txt
+- स्थिति: अंश पढ़ा (Erubin 1:5 और 2:5)
+- क्या मिला: Erubin 1:5: "יחוס אלכסון העגולה אל המסבב אותה בלי ידוע … וחסרון זו ההשגה אינה מאתנו … אבל הוא בטבעי זה הדבר" (अनुपात अज्ञात; कमी हमारी नहीं, वस्तु के स्वभाव में); लातीनी अनुवाद संभवतः इसी हिब्रू से बना, इसलिए स्वतंत्र गवाह नहीं
+- किसमें प्रयोग: ख-1.02
+
+### स-1.185 J. C. Sturm, "Mathesis enucleata: or, the elements of the mathematicks", अंग्रेज़ी अनुवाद, London, 1700 (लातीनी मूल Nürnberg 1689)
+- प्रकार: यूरोपीय मूल ग्रंथ (अनुवाद)
+- कहाँ खुला: https://archive.org/details/bim_early-english-books-1641-1700_mathesis-enucleata-or-_sturm-johann-christoph_1700
+- स्थिति: अंश पढ़ा (Prop. XLIII और उसका परिणाम, पृ. 127-128)
+- क्या मिला: "The Area of a Circle is Incommensurable to the Square of the Diameter", अविभाज्यों (indivisibles) से एक उपपत्ति, जो दोषपूर्ण है; आगे परिधि और व्यास के लिए भी यही
+- किसमें प्रयोग: ख-1.02
+
+### स-1.186 D. E. Smith, "History of Mathematics", खंड 1, Boston, 1923
+- प्रकार: इतिहास की पुस्तक
+- कहाँ खुला: https://archive.org/details/historyofmathema01smit
+- स्थिति: अंश पढ़ा (पृ. 208 के आसपास, बारहवीं शताब्दी के यहूदी विद्वान)
+- क्या मिला: मैमोनिडीज़ (1135-1204), कोर्डोबा के, सुल्तान के चिकित्सक और खगोलविद
+- किसमें प्रयोग: ख-1.02
+
+### स-1.187 B. Tsaban और D. Garber, "On the rabbinical approximation of π", Historia Mathematica 25 (1998), 75-84
+- प्रकार: समीक्षित लेख
+- कहाँ खुला: https://doi.org/10.1006/hmat.1997.2185
+- स्थिति: नहीं खुला
+- क्या मिला: मैमोनिडीज़ और तल्मूद के π-मान पर आधुनिक अध्ययन; शीर्षक, लेखक, वर्ष और DOI api.crossref.org से जाँचे; लेख प्रकाशक की साइट पर है, जो हमारे नेटवर्क से नहीं खुलती
+- किसमें प्रयोग: ख-1.02
+
+### स-1.188 J. Ozanam और J. E. Montucla, "Recreations in Mathematics and Natural Philosophy", अनु. और सं. C. Hutton, खंड 1, London, 1803
+- प्रकार: यूरोपीय पुस्तक (अनुवाद)
+- कहाँ खुला: https://archive.org/details/recreationsinma08montgoog
+- स्थिति: अंश पढ़ा (जादुई वर्गों वाला भाग; OCR बिगड़ा है)
+- क्या मिला: विधि "according to M. de la Loubere" सूरत के लोगों की; दूसरी विधि "somewhat more complex than the Indian method"
+- किसमें प्रयोग: क-1.01
+
+### स-1.189 W. Ahrens, "Mathematische Unterhaltungen und Spiele", Leipzig, 1901
+- प्रकार: यूरोपीय पुस्तक
+- कहाँ खुला: https://archive.org/details/mathunterhaltung00ahrerich
+- स्थिति: अंश पढ़ा (जादुई वर्गों का अध्याय, "Eine Methode der Inder")
+- क्या मिला: "im Besitz der Inder von Surate gewesen sein soll", स्रोत ला लूबेर 1691, खंड 2, पृ. 237; सम संख्या वाले वर्गों की भारतीय विधि ला लूबेर के सूचक को ज्ञात नहीं थी
+- किसमें प्रयोग: क-1.01
+
+### स-1.190 W. Ahrens, "Mathematische Unterhaltungen und Spiele", खंड 2, दूसरा संस्करण, Leipzig, 1918
+- प्रकार: यूरोपीय पुस्तक
+- कहाँ खुला: https://archive.org/details/mathematischeun00ahregoog
+- स्थिति: अंश पढ़ा (मॉस्कोपुलोस और "Methode der Inder" की तुलना)
+- क्या मिला: भारतीय नियम और मॉस्कोपुलोस की दूसरी विधि एक ही खाने से आरंभ; अंतर: मॉस्कोपुलोस "Springerzug" (घोड़े की चाल)
+- किसमें प्रयोग: क-1.01
+
+### स-1.191 瞿曇悉達 (गौतम सिद्धार्थ), 唐開元占經 (लगभग 718-729), अध्याय 104: 九執曆 (नवग्रह पंचांग का चीनी अनुवाद, 718), सिकु (文淵閣) प्रति, Kanseki Repository KR3g0018
+- प्रकार: मूल ग्रंथ (चीनी)
+- कहाँ खुला: https://github.com/kanripo/KR3g0018
+- स्थिति: अंश पढ़ा (अध्याय 104 की पंक्तियाँ 10-27, 80-113, 217-236; पूरा अध्याय लगभग 360 पंक्ति)
+- क्या मिला: "右天竺筭法用上件九箇字乗除 … 凡數至十進入前位毎空位處恒安一㸃": भारतीय गणना, नौ चिह्न, स्थानमान, हर ख़ाली स्थान पर बिंदु; सूर्य और चंद्र की सारणियाँ (35, 32, 27, 22, 13, 5 और 77, 71, 61, 47, 30, 10) और बीच का मान सीधे अनुपात से; आर्यभट के 24 ज्या-अंतर (जोड़ 3438), लिपिक की छह भूलों सहित; दूसरे अंतर का नियम नहीं
+- सीधा उद्धरण: "凡數至十進入前位毎空位處恒安一㸃"
+- किसमें प्रयोग: क-1.02, क-1.05, क-1.19
+
+### स-1.192 隋書 (सुई वंश का इतिहास), अध्याय 34 (經籍志, ग्रंथ-सूची), सिकु प्रति, Kanseki Repository KR2a0023
+- प्रकार: मूल ग्रंथ (चीनी)
+- कहाँ खुला: https://github.com/kanripo/KR2a0023
+- स्थिति: अंश पढ़ा (खगोल और गणित की पुस्तकों की सूची वाली पंक्तियाँ)
+- क्या मिला: "婆羅門天文經二十一卷", "婆羅門竭伽仙人天文説三十卷", "婆羅門筭法三卷", "婆羅門陰陽筭歴一卷", "婆羅門筭經三卷": ब्राह्मण गणित और खगोल की पुस्तकें; सब खोई, केवल नाम
+- किसमें प्रयोग: क-1.02
+
+### स-1.193 新唐書 (नया तांग इतिहास, 1060), अध्याय 28下 (पंचांग), सिकु प्रति, Kanseki Repository KR2a0027
+- प्रकार: मूल ग्रंथ (चीनी)
+- कहाँ खुला: https://github.com/kanripo/KR2a0027
+- स्थिति: अंश पढ़ा (九執曆 वाला अनुच्छेद)
+- क्या मिला: 718 में गौतम सिद्धार्थ को अनुवाद का आदेश; "其算皆以字書不用籌策其術繁碎或幸而中不可以為法名數詭異初莫之辯也": लिखी गणना, छड़ें नहीं; विधि को नियम बनाने लायक नहीं माना
+- किसमें प्रयोग: क-1.02
+
+### स-1.194 M. Z. van Boxhorn, "Antwoord … op de Vraegen", Leiden, 1647 (डच)
+- प्रकार: यूरोपीय मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/boxhorn-1647
+- स्थिति: अंश पढ़ा (अंकों की उत्पत्ति वाला अनुच्छेद)
+- क्या मिला: "Men gelooft tot noch toe … dat de Arabiers die hebben van de Oost-Indianen"; बॉक्सहॉर्न इसे "verkeerde wech" कहते हैं और अंकों को सीथियन या फ़ारसी अक्षर मानते हैं
+- किसमें प्रयोग: क-1.02
+
+### स-1.195 P.-S. Laplace, "Exposition du système du monde", दूसरा संस्करण, Paris, 1799
+- प्रकार: यूरोपीय मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/b28760165
+- स्थिति: अंश पढ़ा (भारतीय खगोल वाला अनुच्छेद; साथ में पहले संस्करण 1796, खंड 2, https://archive.org/details/bnf-bpt6k1050382f, में यही अनुच्छेद देखा: दस अंकों वाला वाक्य वहाँ नहीं)
+- क्या मिला: "C'est de l'Inde, que nous vient l'ingénieuse méthode d'exprimer tous les nombres, avec dix chiffres"; आर्किमिडीज़ के पास विचार था, पर इतने सरल रूप में नहीं
+- किसमें प्रयोग: क-1.02
+
+### स-1.196 P.-S. Laplace, "Exposition du système du monde", तीसरा संस्करण, Paris, 1808
+- प्रकार: यूरोपीय मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/india.history.resource.100031
+- स्थिति: अंश पढ़ा (भारतीय खगोल वाला अनुच्छेद)
+- क्या मिला: "idée fine et importante, qui nous paraît maintenant si simple, que nous en sentons à peine, le mérite"; यह विचार आर्किमिडीज़ और अपोलोनियस से "छूट गया"
+- किसमें प्रयोग: क-1.02
+
+### स-1.197 D. E. Knuth, "Johann Faulhaber and Sums of Powers", Mathematics of Computation 61 (1993), 277-294 (arXiv: math/9207222)
+- प्रकार: समीक्षित लेख
+- कहाँ खुला: https://arxiv.org/abs/math/9207222
+- स्थिति: अंश पढ़ा (पृ. 1-3: फ़ाउलहाबर के 1631 के सूत्र और उनका सामान्य कथन)
+- क्या मिला: Academia Algebrae (Augsburg 1631) में Σn¹ से Σn¹⁷ तक विषम घातों के सूत्र; "he states only that the leading coefficient in Σn^(2m−1) will be 2^(m−1)/m"; उपपत्ति नहीं
+- सीधा उद्धरण: "Other mathematicians had studied Σn1, Σn2, …, Σn7 and he had previously gotten as far as Σn12"
+- किसमें प्रयोग: क-1.03
+
+### स-1.198 T. L. Heath (सं. और अनु.), "The Works of Archimedes", Cambridge, 1897
+- प्रकार: मूल ग्रंथ का अनुवाद, भूमिका सहित
+- कहाँ खुला: https://archive.org/details/worksofarchimede00arch
+- स्थिति: अंश पढ़ा (भूमिका में On Spirals 10-11 और 24 का सार)
+- क्या मिला: h² + (2h)² + … + (nh)² > ⅓ n (nh)² > h² + … + ((n−1)h)²; इससे सर्पिल का क्षेत्रफल वृत्त का एक-तिहाई
+- किसमें प्रयोग: क-1.03
 

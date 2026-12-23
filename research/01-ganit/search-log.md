@@ -76,8 +76,8 @@
 | √2, YBC 7289, Babylonian | archive.org | Heath, Boyer, Dani |
 | आसन्न, परिणाह, अयुतद्वय | संस्कृत संग्रह | आर्यभटीय 2.10 (भास्कर प्रथम सहित) |
 | निरवयव, सावयव | नीलकण्ठ का भाष्य (छपा संस्करण) | आर्यभटीयभाष्य, गणितपाद 10 और 4 |
-| Lambert 1761 irrational | archive.org, Boyer | मूल लेख नहीं मिला; Boyer और NCERT में श्रेय |
-| Maimonides pi | Smith खंड 1-2 | केवल सामान्य उल्लेख; प्रश्न open-questions में |
+| Lambert 1761 irrational; Rudio Kreismessung; Hobson squaring circle | archive.org, Boyer | Rudio 1892 (लैम्बर्ट का जर्मन निबंध और भूमिका: 1766-67, 1761 नहीं), Hobson 1913; मूल फ़्रांसीसी लेख नहीं खोला |
+| Maimonides pi; Mischna Surenhusius; Sefaria Eruvin; Sturm Mathesis enucleata | Smith खंड 1-2, archive.org, storage.googleapis.com (Sefaria निर्यात), api.crossref.org | Surenhusius 1699 (लातीनी), Vilna हिब्रू पाठ, Sturm 1700 (अंग्रेज़ी); Tsaban-Garber 1998 केवल Crossref में (नहीं खुला) |
 | kuttaka, Bachet, extended Euclid | INSA सूची, archive.org | Bag 2017, Heath Diophantus 1910, Strachey 1813 |
 | negative numbers, ऋणधन | संस्कृत संग्रह, archive.org | ब्राह्मस्फुटसिद्धान्त 18.30-35, गणितसारसंग्रह 1.49-52, Needham |
 | knight, chess, citrakavya, Rudrata, turagapada | INSA सूची, archive.org | Reddy आदि 2024; रुद्रट का संस्करण नहीं मिला |
