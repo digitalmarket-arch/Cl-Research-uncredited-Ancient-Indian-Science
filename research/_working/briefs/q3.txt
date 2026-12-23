@@ -1,0 +1,30 @@
+jstor AND title:(hindu) AND title:(mathematics OR numerals OR arithmetic OR algebra)
+title:(transactions of the royal society of edinburgh) AND year:[1788 TO 1800]
+title:(journal of the asiatic society of bengal) AND year:1875
+title:(sulvasutras) OR title:(sulva sutras)
+title:(apastamba sulba sutra) AND language:ger
+title:(elements of algebra) AND creator:(euler)
+creator:(lagrange) AND title:(oeuvres) AND year:1867
+title:(oeuvres de lagrange) AND title:(2)
+title:(isaac newton) AND title:(mathematical papers)
+title:(correspondence of scientific men) 
+title:(leibniz) AND title:(binary OR binaire OR dyadic)
+title:(leibnizens mathematische schriften)
+title:(traité du triangle arithmétique) OR title:(triangle arithmetique)
+title:(oeuvres de blaise pascal)
+title:(history of mathematics) AND creator:(smith) AND year:[1920 TO 1930]
+title:(history of mathematics) AND creator:(cajori)
+title:(history of mathematical notations)
+title:(encyclopaedia britannica) AND title:(1911 OR eleventh)
+title:(greek geometrical OR greek mathematics) AND creator:(heath)
+title:(arithmetic OR numerals) AND creator:(kaye)
+title:(brahmagupta) AND creator:(kummer OR weissenborn)
+title:(severus sebokht) OR title:(sebokt)
+title:(journal asiatique) AND year:1910
+title:(mirifici logarithmorum) OR title:(construction of the wonderful canon of logarithms)
+title:(napier tercentenary)
+title:(sangitaratnakara) OR title:(samgitaratnakara) 
+title:(bhagavati sutra) AND title:(jain)
+title:(anuyogadvara) OR title:(anuogaddaraim)
+title:(satkhandagama) OR title:(dhavala tika)
+title:(ganitatilaka) 

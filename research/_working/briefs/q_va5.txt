@@ -1,0 +1,30 @@
+title:(natyasastra) AND title:(vol) AND creator:(ghosh) AND year:1961
+title:(natyasastra) AND (translated) AND (xxviii)
+creator:(willcocks) OR title:(overflow irrigation) AND bengal
+title:(suspension bridge) AND (china OR tibet OR bhutan)
+creator:(pope, thomas) AND title:(bridge)
+creator:(drewry) AND title:(suspension bridges)
+title:(ludo OR pachisi OR parcheesi)
+creator:(hultzsch) AND title:(epigraphia)
+title:(epigraphia indica) AND title:(vol 8 OR vol.8 OR viii)
+title:(epigraphia indica) AND title:(vol 16 OR vol.16 OR xvi)
+creator:(raman, c. v.) AND (strings OR drums OR veena OR tanpura)
+title:(proceedings of the indian association for the cultivation of science)
+title:(philosophical magazine) AND year:1921
+title:(proceedings of the indian academy of sciences) AND year:1934
+creator:(lakwete) OR title:(inventing the cotton gin)
+creator:(habib, irfan) AND title:(technology)
+title:(indigenous drainage OR sanitation) AND title:(ancient india)
+creator:(dutt, binode) AND title:(town planning)
+creator:(havell) AND title:(architecture)
+creator:(fergusson, james) AND title:(indian and eastern architecture)
+creator:(cunningham) AND title:(bhilsa OR ladak)
+creator:(robins OR nares) AND title:(ships) AND india
+creator:(wadia) AND title:(bombay dockyard)
+creator:(walker) AND title:(naval architecture OR shipping) AND india
+creator:(voelcker)
+creator:(leather) AND title:(indian soils OR soils of india)
+creator:(clouston OR mollison) AND title:(indian agriculture)
+creator:(watt) AND title:(dictionary of the economic products)
+creator:(king, f h) AND title:(farmers of forty centuries)
+creator:(howard) AND title:(waste products of agriculture)

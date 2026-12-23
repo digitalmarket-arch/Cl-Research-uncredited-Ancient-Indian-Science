@@ -1,0 +1,119 @@
+[
+ {
+  "id": "स-1.44",
+  "head": "A. K. Bag, \"Some Features of the Solutions of Kuṭṭaka and Vargaprakṛti\", Indian Journal of History of Science 52(1), 2017, 1-16",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol52_1_2017_Art01.pdf (DOI 10.16943/ijhs/2017/v52i1/41294)",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "कुट्टक और वर्ग-प्रकृति दोनों की विधियाँ मूल श्लोकों से, जयदेव के 8 श्लोक (रोमन में), और चरणों की तुलना: 58, 67 और 97 के लिए चक्रवाल को 6, 6 और 7 चरण लगते हैं, नियमित सतत भिन्न को 13, 9 और 21। लेखक मानते हैं कि विधि सदा क्यों रुकती है, इसकी और परीक्षा होनी चाहिए।",
+  "uddharan": "भास्कर प्रथम का वाक्य, जो यहाँ उद्धृत है: \"समेषु क्षिप्तं विषमेषु शोध्यमिति सम्प्रदायाविच्छेदाद् व्याख्यायते\"",
+  "upyog": "क-1.04, क-1.12"
+ },
+ {
+  "id": "स-1.45",
+  "head": "Amartya Kumar Dutta, \"Nārāyaṇa's Treatment of Varga-Prakṛti\", Indian Journal of History of Science 47(4), 2012, 633-677",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_6_ADutta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "नारायण पण्डित (1356) के सारे वर्ग-प्रकृति नियम और उदाहरण, और एक साफ़ आधुनिक उपपत्ति कि चक्रवाल सदा रुकता है और सबसे छोटा हल देता है। लेखक लिखते हैं कि विधि का असली रचयिता ज्ञात नहीं; जयदेव, भास्कर और नारायण इसे बताते हैं। यूरोप का क्रम भी दिया है: फ़र्मा 1657, ब्राउंकर उसी वर्ष, पहली पक्की उपपत्ति लाग्रांज की।",
+  "uddharan": "\"However, the true originator is not known.\" (चक्रवाल के बारे में)",
+  "upyog": "क-1.04, ख-1.02, ख-1.03"
+ },
+ {
+  "id": "स-1.46",
+  "head": "ब्रह्मगुप्त, \"ब्राह्मस्फुटसिद्धान्त\", सं. राम स्वरूप शर्मा, खंड 4, नई दिल्ली, 1966 (सुधाकर द्विवेदी की और नई संस्कृत टीका, हिंदी व्याख्या सहित)",
+  "prakar": "मूल ग्रंथ का संस्करण, टीकाओं सहित",
+  "kahan": "https://archive.org/details/Brahmasphutasiddhanta_Vol_4 ; मूल पाठ GRETIL से भी मिलाया: https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (अध्याय 18 का पूरा वर्ग-प्रकृति प्रकरण, 18.64 से 18.75, टीकाओं के साथ)",
+  "kya": "भावना का नियम (18.64-65), क्षेप ±4 से 1 तक पहुँचने के नियम (18.67-68) और 92 तथा 83 वाले उदाहरण। दोनों संस्कृत टीकाएँ हर नियम की बीजगणितीय उपपत्ति देती हैं। चक्र वाली पूरी विधि इस ग्रंथ में नहीं है।",
+  "upyog": "क-1.04, ख-1.03"
+ },
+ {
+  "id": "स-1.47",
+  "head": "भास्कर द्वितीय, \"बीजगणित\", GRETIL का इलेक्ट्रॉनिक पाठ (पुराना रूप bijaganu और TEI रूप)",
+  "prakar": "मूल ग्रंथ (इलेक्ट्रॉनिक पाठ)",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (कुट्टक, वर्ग-प्रकृति और चक्रवाल के प्रकरण, श्लोक 50 से 87)",
+  "kya": "भावना (70-71), भिन्न वाला नियम (73), चक्रवाल (75), 67 और 61 का प्रश्न (76), और \"−1\" वाले समीकरण की शर्त (77)। श्लोकों की संख्या अलग संस्करणों में अलग है: कोलब्रुक में यही चक्रवाल §83-86 है।",
+  "upyog": "क-1.04, ख-1.06, क-1.12"
+ },
+ {
+  "id": "स-1.48",
+  "head": "T. L. Heath, \"Diophantus of Alexandria\", दूसरा संस्करण, Cambridge, 1910 (पूरक खंड: फ़र्मा और \"Pell\" समीकरण)",
+  "prakar": "इतिहास-ग्रंथ (यूनानी गणित)",
+  "kahan": "https://archive.org/details/diophantusofalex00heatiala",
+  "sthiti": "अंश पढ़ा (पूरक खंड का समीकरण 2x²−y²=1 और x²−Ay²=1 वाला भाग, छपे पृष्ठ 277-292; गाय की समस्या, 121-124)",
+  "kya": "यूनानी पक्ष का सबसे पक्का संग्रह: पायथागोरस के अनुयायियों का हल, आर्किमिडीज़ की गाय की समस्या, डायोफ़ैंटस। हीथ को विधि का मूल यूनानी होना अधिक संभव लगता है, पर वे मानते हैं कि नया दस्तावेज़ मिले बिना निर्णय नहीं हो सकता। हैंकेल की प्रशंसा यहीं उद्धृत है। हीथ ने भूल से पूरी चक्र वाली विधि को ब्रह्मगुप्त के समय का बताया।",
+  "uddharan": "\"the Indian method is, remarkably enough, the same as that which was rediscovered and expounded by Lagrange in his memoir of 1768\"",
+  "upyog": "क-1.04, क-1.12"
+ },
+ {
+  "id": "स-1.49",
+  "head": "Pierre de Fermat, \"Œuvres de Fermat\", सं. P. Tannery और C. Henry, खंड 2 (1894) और खंड 3 (1896), Paris",
+  "prakar": "यूरोपीय मूल पत्र",
+  "kahan": "https://archive.org/details/oeuvresdefermat942ferm ; https://archive.org/details/oeuvresdefermat963ferm",
+  "sthiti": "अंश पढ़ा (फ़्रेनिकल को पत्र और दूसरी चुनौती, फ़रवरी 1657, खंड 2 पृ. 333-335; वालिस का हल, खंड 3 पृ. 494-496)",
+  "kya": "फ़र्मा हर अवर्ग संख्या के लिए सामान्य नियम माँगते हैं और 61, 109, फिर 149 और 433 देते हैं। दोनों खंडों के पाठ में भारत, हिंदू या अरब शब्द खोजने पर इस प्रश्न के साथ कुछ नहीं मिला। वालिस का हल 109 के लिए 22 चरणों में चलता है और अंतर ±1 या ±2 आते ही छोटा रास्ता लेता है।",
+  "uddharan": "\"Quel est, par exemple, le plus petit quarré qui, multipliant 61, en prenant l'unité, fasse un quarré?\" (खंड 2, पृ. 334)",
+  "upyog": "क-1.04, क-1.10"
+ },
+ {
+  "id": "स-1.50",
+  "head": "John Wallis, \"A Treatise of Algebra, both Historical and Practical\", London, 1685",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/bim_early-english-books-1641-1700_a-treatise-of-algebra-_wallis-john_1685",
+  "sthiti": "अंश पढ़ा (अध्याय 98 और 99; अंकों और बीजगणित के इतिहास वाले अंश)",
+  "kya": "ब्राउंकर के दोनों नियम: भिन्न में हल 2r/(r²−n), जो भास्कर के बीजगणित 73 का ही नियम है, और पूर्णांक के लिए आगे बढ़ते जाने की विधि। इन अध्यायों में भारत का नाम नहीं है। पर दूसरे अध्यायों में वालिस खुलकर लिखते हैं कि अंक, और शायद बीजगणित भी, अरबों को भारत से मिला।",
+  "uddharan": "\"had not their Algebra Originally from the Greeks, but elsewhere, from the Indians, of whom they borrowed their Numeral Figures, as we have done from them\"",
+  "upyog": "क-1.02, क-1.04, क-1.15"
+ },
+ {
+  "id": "स-1.51",
+  "head": "J.-L. Lagrange, \"Solution d'un problème d'arithmétique\", Miscellanea Taurinensia 4, 1766-1769 (Œuvres, खंड 1, पृ. 671-731)",
+  "prakar": "यूरोपीय मूल लेख",
+  "kahan": "https://archive.org/details/oeuvrespublies01lagruoft",
+  "sthiti": "अंश पढ़ा (भूमिका और विधि का आरंभ, पृ. 671-675)",
+  "kya": "लाग्रांज वालिस को अपनी जानकारी में इकलौता हल करने वाला कहते हैं, उनकी विधि को टटोलना बताते हैं, और लिखते हैं कि हल सदा होता है यह बात अब तक पक्के ढंग से सिद्ध नहीं हुई थी। उनका अपना रास्ता सतत भिन्न (continued fraction) का है। भारत का नाम नहीं।",
+  "uddharan": "\"proposition … qui n'a pas encore été établie, que je sache, d'une manière solide et rigoureuse\" (पृ. 671)",
+  "upyog": "क-1.04"
+ },
+ {
+  "id": "स-1.52",
+  "head": "Edward Strachey, \"Bija Ganita: or the Algebra of the Hindus\", London, 1813 (अता-उल्लाह रुश्दी के 1634 के फ़ारसी अनुवाद से, S. Davis के संस्कृत नोट सहित)",
+  "prakar": "अनुवाद और टिप्पणी (औपनिवेशिक काल)",
+  "kahan": "https://archive.org/details/bijaganitaoralge00bhasrich",
+  "sthiti": "अंश पढ़ा (भूमिका; वर्ग-प्रकृति और चक्रवाल के अध्याय; डेविस के नोट)",
+  "kya": "यूरोप की पहली पुस्तक जो इस समीकरण पर भारतीय हल को पूरा सामने रखती है और फ़र्मा, ब्राउंकर, ऑयलर और लाग्रांज से उसकी तुलना करती है। फ़ारसी अनुवाद 1634 का है, यानी फ़र्मा की चुनौती से 23 वर्ष पहले का, पर उसके यूरोप पहुँचने का कोई लेख यहाँ नहीं।",
+  "uddharan": "\"propositions, which in Europe were invented successively by Bachet de Mezeriac, Fermat, Euler, and De La Grange\" (भूमिका)",
+  "upyog": "क-1.04, क-1.12, क-1.15"
+ },
+ {
+  "id": "स-1.53",
+  "head": "J. I. Liberati, \"Pell equation: a generalization of continued fraction and Chakravala algorithms using the LLL-algorithm\", arXiv 2308.02742 (तीसरा रूप, 2024)",
+  "prakar": "शोध पत्र (प्रीप्रिंट, समीक्षा का प्रमाण नहीं देखा)",
+  "kahan": "https://arxiv.org/abs/2308.02742 (पाठ arXiv के सार्वजनिक भंडार से खुला)",
+  "sthiti": "अंश पढ़ा (धारा 1 से 3)",
+  "kya": "चक्रवाल पर आज चल रहा शोध। लेखक सर्वसमिका का श्रेय ब्रह्मगुप्त (628) को और पहली पूरी विधि का श्रेय भास्कर को देते हैं, और नापते हैं कि चक्रवाल को सतत भिन्न की विधि के लगभग 69 प्रतिशत चरण लगते हैं। यह हमारी अपनी गणना (69.6 प्रतिशत) से मिलता है।",
+  "uddharan": "\"In 628, Brahmagupta was the first to discover the identity (1.1)\"",
+  "upyog": "क-1.04, ख-1.03"
+ },
+ {
+  "id": "स-1.54",
+  "head": "David Pingree, \"Census of the Exact Sciences in Sanskrit\", Series A, खंड 1-5, American Philosophical Society, Philadelphia, 1970-1994",
+  "prakar": "पांडुलिपियों की सूची",
+  "kahan": "https://archive.org/details/PingreeCESS",
+  "sthiti": "अंश पढ़ा (भास्कर द्वितीय, जयदेव, उदयदिवाकर और नीचे के मामलों के लेखकों की प्रविष्टियाँ)",
+  "kya": "ग्रंथों की पुरानी पांडुलिपियों की तिथियाँ यहीं से ली गई हैं। बीजगणित की सबसे पुरानी तिथि वाली पांडुलिपि, जो इस सूची में है, संवत् 1645 (1588 ई.) की है (बनारस 35599)। जयदेव का समय 1073 से पहले।",
+  "upyog": "क-1.03, क-1.04, क-1.05"
+ },
+ {
+  "id": "स-1.55",
+  "head": "SymPy (sympy.solvers.diophantine) का स्रोत-कोड और दस्तावेज़",
+  "prakar": "आज का सॉफ़्टवेयर, दस्तावेज़",
+  "kahan": "https://raw.githubusercontent.com/sympy/sympy/master/sympy/solvers/diophantine/diophantine.py",
+  "sthiti": "अंश पढ़ा (diop_DN और उससे जुड़े फलनों के दस्तावेज़)",
+  "kya": "आज के सबसे अधिक काम में आने वाले खुले गणित-सॉफ़्टवेयर में से एक इस समीकरण को \"generalized Pell equation\" कहता है। ब्रह्मगुप्त, भास्कर या चक्रवाल का नाम नहीं है।",
+  "uddharan": "\"which is the same as the generalized Pell equation\"",
+  "upyog": "क-1.04, क-1.12"
+ }
+]

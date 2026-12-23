@@ -1,0 +1,10 @@
+1980
+   74.30 E: central line 14.625 N, band 13.975 to 15.276, ratio 1.0382, UT 10:10.3
+   75.10 E: central line 15.015 N, band 14.372 to 15.660, ratio 1.0379, UT 10:11.6
+   77.35 E: central line 16.082 N, band 15.456 to 16.709, ratio 1.0371, UT 10:15.2
+   80.15 E: central line 17.346 N, band 16.742 to 17.951, ratio 1.0361, UT 10:19.0
+   85.83 E: central line 19.694 N, band 19.132 to 20.257, ratio 1.0341, UT 10:25.2
+1995
+   75.78 E: central line 27.720 N, band 27.508 to 27.933, ratio 1.0123, UT 03:02.8
+   77.66 E: central line 26.987 N, band 26.762 to 27.211, ratio 1.0129, UT 03:04.6
+   81.84 E: central line 25.241 N, band 24.990 to 25.493, ratio 1.0143, UT 03:09.6

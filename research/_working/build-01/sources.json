@@ -1,0 +1,1708 @@
+{
+ "स-1.01": {
+  "head": "Simon de La Loubère, \"Du Royaume de Siam\", tome II, Amsterdam, 1691 (अध्याय \"Le Problème des Quarrés Magiques, selon les Indiens\")",
+  "prakar": "यूरोपीय मूल लेख (राजदूत का यात्रा-वृत्तांत)",
+  "kahan": "https://archive.org/details/LoubereSiamAmsterdam1691",
+  "sthiti": "पूरा पढ़ा (जादुई वर्ग वाला पूरा अध्याय, छपे पृष्ठ 235-288)",
+  "kya": "लेखक कहता है कि विषम जादुई वर्ग की विधि उसे जहाज़ पर विन्सेंट (M. Vincent) ने बताई, और विन्सेंट ने उसे सूरत के भारतीयों की विधि कहा। पूरा नियम और 5×5 का वर्ग दिया है। वह इसे \"la Méthode Indienne\" कहता है। किसी भारतीय ग्रंथ का नाम नहीं है।",
+  "uddharan": "\"…me dit que les Indiens de Suratte les rangeoient avec bien plus de facilité, & m'enseigna leur methode pour les quarrés impairs seulement\" (छपा पृष्ठ 237)",
+  "upyog": "क-1.01, ख-1.04"
+ },
+ "स-1.02": {
+  "head": "नारायण पण्डित, \"गणितकौमुदी\", भाग 2, सं. पद्माकर द्विवेदी, सरस्वती भवन ग्रंथमाला 57, बनारस, 1942",
+  "prakar": "मूल ग्रंथ (संस्कृत), लेखक की अपनी वासना टीका सहित",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.326039 ; IGNCA की प्रति (परिग्रहण संख्या 8025) के पृष्ठ-चित्र: https://ignca.gov.in/Asi_data/8025.pdf",
+  "sthiti": "अंश पढ़ा (अध्याय 11 \"भागादान\" पूरा; अध्याय 13 और 14 के वे सूत्र, उदाहरण और वासना जो नीचे के मामलों में हैं; पृष्ठ-चित्र स्वयं देखे)",
+  "kya": "भद्रगणित (अध्याय 14) में 4×4 के 384 रूप, छाद्य-छादक (सम्पुट) विधि, और विषम वर्ग की वही चाल जो ला लूबेर ने \"भारतीय विधि\" कहकर छापी। अंत के श्लोक में शक 1278 (1356 ई.) लिखा है। अध्याय 11 (भागादान): भाजक खोजने के नियम; अवर्ग संख्या में क्रम से बढ़ती विषम संख्याएँ जोड़कर वर्ग बनाना और दोनों मूलों के जोड़-अंतर से भाजक (श्लोक 5-8), उदाहरण 1001 और 1161।",
+  "uddharan": "\"एवं चतुर्भद्रस्य चतुर्भिर्यमलैश्चतुरशीत्यधिकशतत्रयभेदा भवन्ति\" (छपा पृष्ठ 361, PDF पृष्ठ 386)",
+  "upyog": "क-1.01, क-1.10, ख-1.04"
+ },
+ "स-1.03": {
+  "head": "B. Datta और A. N. Singh (संशोधन K. S. Shukla), \"Magic Squares in India\", Indian Journal of History of Science 27(1), 1992",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol27_1_5_BDatta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "गणितकौमुदी के अध्याय 14 का सबसे विस्तृत अंग्रेज़ी विवरण। विषम वर्ग की दूसरी विधि का अनुवाद है और लिखा है कि यह नारायण से पहले की लगती है। यह भी दिखाया है कि नारायण का 6×6 (योग 132) वाला एक वर्ग वास्तव में ठीक नहीं बैठता। भारत से पश्चिम जाने की बात बिना दस्तावेज़ के, मत के रूप में लिखी है।",
+  "uddharan": "\"The second method seems to have been known in India before Narayana.\" (PDF पृष्ठ 42)",
+  "upyog": "क-1.01, ख-1.04"
+ },
+ "स-1.04": {
+  "head": "Parmanand Singh, \"Nārāyaṇa's Treatment of Magic Squares\", Indian Journal of History of Science 21(2), 1986",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol21_2_3_PSingh.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "जादुई वर्ग को श्रेढी (arithmetic series) और कुट्टक से जोड़ने की नारायण की विधि समझाई है। एस. कामन (S. Cammann) की आलोचना का उत्तर भी है।",
+  "upyog": "क-1.01"
+ },
+ "स-1.05": {
+  "head": "R. Sridharan और M. D. Srinivas, \"Folding Method of Nārāyaṇa Paṇḍita for the Construction of Samagarbha and Viṣama Magic Squares\", Indian Journal of History of Science 47(4), 2012",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_4_RSridhan.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "सम्पुट (मोड़ने वाली) विधि का गणितीय विवेचन। ठक्कुर फेरू (लगभग 1300) को जादुई वर्ग पर उपलब्ध पहला भारतीय गणित-ग्रंथकार बताया है। 384 की संख्या को 1938 में रॉसर और वॉकर ने सिद्ध किया, यह संदर्भ सहित लिखा है।",
+  "uddharan": "\"Nārāyaṇa seems to have been a pioneer in the development of this method which was investigated much later in the 18th century by de la Hire, Euler and other European mathematicians.\" (टिप्पणी 1)",
+  "upyog": "क-1.01, ख-1.04"
+ },
+ "स-1.06": {
+  "head": "M. V. Reddy, Sooryanarayan D. G. और K. Ramasubramanian, \"Turagagati method for 4 × 4 pandiagonal magic squares by Nārāyaṇa Paṇḍita\", Indian Journal of History of Science 59, 2024",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in (पत्रिका का पृष्ठ), DOI 10.1007/s43539-024-00127-2",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "सिद्ध करता है कि नारायण की घोड़े की चाल वाली विधि ठीक 384 सर्वतोभद्र (pandiagonal) वर्ग देती है, न कम न अधिक। बताता है कि लेहमर (1933) ने यह संख्या 48 दी थी और रॉसर-वॉकर (1938) ने 384 की। सेसियानो (J. Sesiano, 2019) का विरोधी मत भी उद्धृत करता है कि भारत के वर्ग अरबी मूल के हैं।",
+  "uddharan": "\"the total number of pandiagonal magic squares is 16 × 24 = 384, as stated by Nārāyaṇa Paṇḍita\" (PDF पृष्ठ 13)",
+  "upyog": "ख-1.04, क-1.01"
+ },
+ "स-1.07": {
+  "head": "Philippe de La Hire, \"Nouvelles constructions et considérations sur les Quarrés Magiques, avec les démonstrations\", Mémoires de l'Académie Royale des Sciences, 1705",
+  "prakar": "यूरोपीय मूल लेख",
+  "kahan": "https://archive.org/details/histoiredelacad05laca",
+  "sthiti": "अंश पढ़ा (आरंभ, इतिहास वाला पूरा भाग छपे पृष्ठ 162-171, और अकादमी का अपना सार)",
+  "kya": "ला हीर स्वयं लिखता है कि ला लूबेर ने सूरत के भारतीयों की विधि छापी थी, पूरा नियम दोहराता है, और उसे अपनी सामान्य विधि की एक विशेष दशा बताता है। यह भी लिखता है कि पोइन्यार (Poignard, 1704) की विधि वही \"भारतीय विधि\" है। मॉस्कोपुलोस और बाशे (Bachet) की विधियाँ अलग बताता है।",
+  "uddharan": "\"…il avoit appris que les Indiens de Surate avoient une methode de ranger les Quarrés Magiques\" (छपा पृष्ठ 167)",
+  "upyog": "क-1.01"
+ },
+ "स-1.08": {
+  "head": "W. W. Rouse Ball, \"Mathematical Recreations and Essays\", Macmillan, London, 1917",
+  "prakar": "पाठ्य और संदर्भ पुस्तक",
+  "kahan": "https://archive.org/details/mathematicalrecr00ballrich",
+  "sthiti": "अंश पढ़ा (अध्याय 7, छपे पृष्ठ 137-142 और 157-158; घोड़े की चाल वाला भाग अलग से)",
+  "kya": "विधि का नाम \"De la Loubère's Method\" देता है और कहता है कि उसने इसे स्याम में सीखा। यह ला लूबेर के अपने लेख से मेल नहीं खाता। साथ ही बिना प्रमाण लिखता है कि भारत में ऐसे वर्ग ईसा से पहले बनते थे।",
+  "uddharan": "\"De la Loubère was the envoy of Louis XIV to Siam in 1687-8, and there learnt this method.\" (छपा पृष्ठ 140)",
+  "upyog": "क-1.01"
+ },
+ "स-1.09": {
+  "head": "W. S. Andrews (सं.), \"Magic Squares and Cubes\", Open Court, Chicago, 1908",
+  "prakar": "संदर्भ पुस्तक",
+  "kahan": "https://archive.org/details/magicsquaresand00browgoog",
+  "sthiti": "अंश पढ़ा (छपे पृष्ठ 123-125 और 175-176)",
+  "kya": "एक लेखक ऐसे वर्गों को \"Indian Squares\" कहने का आग्रह करता है और ला लूबेर का उल्लेख करता है। सुंदरसूरि की विधि को पुस्तक में नई बताकर दिया गया था (यह बात स-1.03 कहता है)।",
+  "upyog": "क-1.01"
+ },
+ "स-1.10": {
+  "head": "Ludwig Alsdorf, \"The Pratyayas: Indian Contribution to Combinatorics\", अनु. S. R. Sarma, Indian Journal of History of Science 26(1), 1991, 17-61 (जर्मन मूल 1933)",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol26_1_3_SRSarma.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "पिंगल, हेमचंद्र और केदार के प्रत्यय-सूत्रों का पाठ, अनुवाद और टीका। लेखक ने मेरु को पास्कल के त्रिकोण से मिलाया और लिखा कि इस ओर तब तक किसी का ध्यान नहीं गया था। वही यह भी कहते हैं कि पिंगल का दोहराया हुआ सूत्र और पूरा आठवाँ अध्याय बाद का जोड़ा हो सकता है।",
+  "uddharan": "\"to which no attention has been paid so far\" (छपा पृष्ठ 19)",
+  "upyog": "क-1.06, क-1.07, क-1.08"
+ },
+ "स-1.11": {
+  "head": "Amba Kulkarni, \"Recursion and iteration in combinatorics of Chandaśśāstra\", Indian Journal of History of Science 58, 2023, 96-102",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in (DOI 10.1007/s43539-023-00082-4)",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "पिंगल 8.24-31 को आज की प्रोग्राम-भाषा में लिखकर दिखाया। नष्ट की विधि में दो अंतर बताए: छोटा स्थान बाईं ओर और गिनती 1 से। मेरु के बारे में साफ़ लिखा कि वह हलायुध की टीका से ही निकलता है।",
+  "uddharan": "\"There is no information about this in the sūtras\" (चिह्न उलटे क्रम में पढ़ने की बात पर)",
+  "upyog": "क-1.07, क-1.08"
+ },
+ "स-1.12": {
+  "head": "A. K. Bag, \"Binomial Theorem in Ancient India\", Indian Journal of History of Science 1(1), 1966, 68-74",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol01_1_8_AKBag.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "हलायुध का मेरु वाला गद्य और उसका अनुवाद; यूरोप में एपियन (1527) से पास्कल (1665) तक, और चीन में जिया शियान (लगभग 1100) से झू शिजिए (1303) तक की सूची। विरोधी मत (Luckey 1948) भी दिया कि मेरु का द्विपद-गुणांकों से संबंध नहीं।",
+  "upyog": "क-1.07"
+ },
+ "स-1.13": {
+  "head": "Parmanand Singh, \"Varga-prakṛti: The Cakravāla Method of its Solution and the Regular Continued Fractions\", Indian Journal of History of Science 19(1), 1984, 1-17",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol19_1_1_PSingh.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "चक्रवाल के चरणों की वितत भिन्न (continued fraction) से तुलना; दिखाया कि चक्रवाल कभी-कभी दो कदम एक साथ लेता है। सदा हल मिलने की उपपत्ति आधुनिक है, ग्रंथ में नहीं। 61, 67 और 97 के हल अंकों सहित।",
+  "upyog": "क-1.04"
+ },
+ "स-1.14": {
+  "head": "Raja Sridharan, R. Sridharan और M. D. Srinivas, \"Nārāyaṇa Paṇḍita's Generalisation of Mātrā-vṛtta-prastāra and the Generalised Virahāṅka-Fibonacci Representation of Numbers\", Indian Journal of History of Science 50.2, 2015, 227-244",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in (DOI 10.16943/ijhs/2015/v50i2/48238)",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "विरहाङ्क की संख्याएँ, उनका नष्ट-उद्दिष्ट, और नारायण का सामान्य रूप (हर पद पिछले q पदों का जोड़; q=3 पर 1, 1, 2, 4, 7, 13, 24, 44)। हर संख्या का एक ही निरूपण होता है, यह प्रमेय लेखकों की आधुनिक भाषा में है; ग्रंथ में केवल विधि है।",
+  "upyog": "क-1.06"
+ },
+ "स-1.15": {
+  "head": "Raja Sridharan, R. Sridharan और M. D. Srinivas, \"Nārāyaṇa Paṇḍita's Enumeration of Combinations and Associated Representation of Numbers as Sums of Binomial Coefficients\", Indian Journal of History of Science 47.4, 2012, 607-631",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_5_RSridhan.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "बृहत्संहिता 76.20 और 76.22 का अर्थ, भट्टोत्पल की पूरी तालिका (16, 120, 560, 1820) और उनका लोष्टक-प्रस्तार; नारायण का लड्डुक-चालन। शार्ङ्गदेव के प्रस्तार के बारे में लिखा कि उससे संख्या का factorial निरूपण निकलता है।",
+  "uddharan": "\"the so-called factorial representation of integers\"",
+  "upyog": "क-1.07, क-1.09"
+ },
+ "स-1.16": {
+  "head": "S. Chauthaiwale, J. Deopujari और A. Chauthaiwale, \"Computing the number of perfumes that constitute the gandhārṇava and kacchapuṭa of Varāhamihira\", Indian Journal of History of Science 56, 2021, 85-92",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in (DOI 10.1007/s43539-021-00012-2)",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "वराहमिहिर की 1,74,720 गंधों की संख्या में दोहरी गिनती की भूल है; टीकाकार भट्टोत्पल ने उसे 43,680 किया। कच्छपुट 4×4 का वर्ग है जिसका हर जोड़ 18 है (Hayashi 1987 के हवाले से)।",
+  "upyog": "क-1.07, ख-1.04"
+ },
+ "स-1.17": {
+  "head": "विरहाङ्क, \"वृत्तजातिसमुच्चय\", गोपाल की टीका सहित, सं. H. D. Velankar, राजस्थान पुरातन ग्रंथमाला 61, जोधपुर, 1962",
+  "prakar": "मूल ग्रंथ (प्राकृत) और संस्कृत टीका, संस्करण",
+  "kahan": "https://archive.org/details/KkLU_satika-vritti-jati-samucchaya-of-virahanka-ed-by-prof-hd-velankar-jodhpur-1962-r ; दूसरी प्रति: https://archive.org/details/vruttijatisamuchayawithvirahkatikavelankarh.d.chandas",
+  "sthiti": "अंश पढ़ा (भूमिका के काल और पांडुलिपि वाले अनुच्छेद; अध्याय 6, श्लोक 1-13 और 40-53, टीका सहित)",
+  "kya": "6.49 में मात्रा-वृत्तों की संख्या का नियम: पिछली दो संख्याओं को मिलाओ। 6.10-11 में मेरु का नियम कवि के अपने श्लोकों में। संपादक का निष्कर्ष: विरहाङ्क छठी और आठवीं शताब्दी के बीच; जैसलमेर की ताड़पत्र पांडुलिपि संवत् 1190-1192 (1133-1135 ई.)।",
+  "uddharan": "\"between the 6th and the 8th century A.D.\" (भूमिका)",
+  "upyog": "क-1.06, क-1.07"
+ },
+ "स-1.18": {
+  "head": "पिंगल, \"छन्दःसूत्र\", हलायुध की मृतसञ्जीवनी टीका सहित",
+  "prakar": "मूल ग्रंथ (सूत्र) और टीका",
+  "kahan": "https://archive.org/details/Zwcw_pingala-chandas-sutra-of-pingalacharya-with-commentary-mrita-sanjivani-by-halayu",
+  "sthiti": "अंश पढ़ा (अध्याय 8, सूत्र 20-34, टीका सहित)",
+  "kya": "नष्ट, उद्दिष्ट और संख्या के सूत्र। हलायुध 6 अक्षर के लिए 64 निकालकर दिखाते हैं। अंतिम सूत्र \"परे पूर्णमिति\" पर हलायुध मेरु-प्रस्तार बनाना सिखाते हैं; सूत्र में मेरु का नाम नहीं है।",
+  "uddharan": "\"मध्यमकोष्ठे तूपरिकोष्ठद्वयाङ्कमेकीकृत्य पूर्णं निवेशयेदिति पूर्णशब्दार्थः\" (हलायुध)",
+  "upyog": "क-1.07, क-1.08"
+ },
+ "स-1.19": {
+  "head": "\"गरुडपुराण\" 1.212 और \"अग्निपुराण\" 334, छंद के अध्याय (GRETIL का पाठ)",
+  "prakar": "मूल ग्रंथ",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror (GRETIL के पाठ की प्रतिलिपि; स्थानीय प्रति से पढ़ा)",
+  "sthiti": "अंश पढ़ा (गरुडपुराण 1.212.1-6; अग्निपुराण 334.1-5)",
+  "kya": "पिंगल के संख्या-सूत्र पद्य में दोहराए गए हैं, और अंत में कहा है कि मेरु प्रस्तार से बनता है। इन अध्यायों का काल अनिश्चित है।",
+  "upyog": "क-1.07, क-1.08"
+ },
+ "स-1.20": {
+  "head": "Leonardo Pisano (Fibonacci), \"Liber abbaci\", सं. B. Boncompagni, Roma, 1857 (मूल 1202, संशोधित 1228)",
+  "prakar": "यूरोपीय मूल लेख (लातीनी)",
+  "kahan": "https://archive.org/details/bub_gb_w86fLKi88pYC",
+  "sthiti": "अंश पढ़ा (प्रस्तावना, अध्याय 1 का आरंभ, खरगोश वाला प्रश्न, छपे पृष्ठ 283-284, और शतरंज के ख़ानों वाला सवाल, छपे पृष्ठ 309-310; छपे पृष्ठ 281-282 का 301 वाला प्रश्न, उसी संस्करण की दूसरी प्रति bub_gb_CrdUBgtAZFoC से)",
+  "kya": "अंकों के लिए भारतीयों का नाम साफ़ लिखा है। खरगोश वाले प्रश्न में किसी भारतीय स्रोत का नाम नहीं है। शतरंज के ख़ानों का सवाल 2, 4, 16, 256, 65,536 … वर्ग करके हल किया है; वहाँ भी स्रोत का नाम नहीं।",
+  "uddharan": "\"Nouem figure indorum he sunt 9 8 7 6 5 4 3 2 1\"",
+  "upyog": "क-1.02, क-1.06, क-1.08, क-1.12"
+ },
+ "स-1.21": {
+  "head": "NCERT, \"Mathematics, Textbook for Class XI\" (kemh1)",
+  "prakar": "पाठ्यपुस्तक",
+  "kahan": "https://archive.org/details/ncert-kemh1",
+  "sthiti": "अंश पढ़ा (द्विपद प्रमेय, क्रमचय-संचय, अनुक्रम-श्रेणी, सम्मिश्र संख्याएँ और त्रिकोणमिति के अध्याय और उनकी ऐतिहासिक टिप्पणियाँ; 2026 में पूरी उतारी गई प्रति, पंक्तियाँ 5526, 7598-7606, 10564-10584, 10715-10720, 13602-13610)",
+  "kya": "1, 1, 2, 3, 5, 8 को \"Fibonacci sequence\" कहती है और भारत का नाम नहीं लेती। पास्कल त्रिकोण के साथ \"Meru Prastara by Pingla\" लिखती है और चित्र को पिंगल की पुस्तक (200 ई.पू.) का बताती है।",
+  "uddharan": "\"This sequence is called Fibonacci sequence\"",
+  "upyog": "क-1.02, क-1.03, क-1.06, क-1.07, क-1.15"
+ },
+ "स-1.22": {
+  "head": "Carl B. Boyer, \"A History of Mathematics\", Wiley",
+  "prakar": "पाठ्यपुस्तक (विश्वविद्यालय स्तर का इतिहास)",
+  "kahan": "https://archive.org/details/boyer-history-of-mathematics",
+  "sthiti": "अंश पढ़ा (भारत का अध्याय, फिबोनाची, पास्कल त्रिकोण और कैलकुलस से जुड़े पृष्ठ; जिरार वाला पृष्ठ 306)",
+  "kya": "फिबोनाची के अनुक्रम पर भारत का नाम नहीं है। पेल समीकरण और अंकों पर भारत का उल्लेख है।",
+  "upyog": "क-1.02, क-1.03, क-1.04, क-1.05, क-1.06, क-1.19, ख-1.01, ख-1.02, क-1.15"
+ },
+ "स-1.23": {
+  "head": "\"Ganita Prakash\" (NCERT, कक्षा 7) का निजी सार-संग्रह (vision-7)",
+  "prakar": "पाठ्यपुस्तक का सार (पुस्तक स्वयं नहीं)",
+  "kahan": "https://archive.org/details/vision-7",
+  "sthiti": "अंश पढ़ा (विरहाङ्क-फिबोनाची संख्याओं वाला भाग)",
+  "kya": "नई पाठ्यपुस्तक विरहाङ्क, गोपाल और हेमचंद्र को श्रेय देती है। यह सार-संग्रह है, मूल पुस्तक हमने नहीं खोली।",
+  "upyog": "क-1.06"
+ },
+ "स-1.24": {
+  "head": "B. Datta और A. N. Singh (संशोधन K. S. Shukla), \"Use of Permutations and Combinations in India\", Indian Journal of History of Science 27(3), 1992, 231-249",
+  "prakar": "शोध पत्र",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol27_3_2_BDatta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "सुश्रुत के 63 रस-भेद, जैन आगम, शीलाङ्क (862) का भाग देने वाला नियम, श्रीधर और महावीर का सामान्य सूत्र, भास्कर, और नेमिचन्द्र (लगभग 975) का नष्ट-उद्दिष्ट। लेखक स्वयं मानते हैं कि पिंगल के सूत्र टीका के बिना नहीं खुलते।",
+  "upyog": "क-1.07, क-1.09"
+ },
+ "स-1.25": {
+  "head": "शार्ङ्गदेव, \"सङ्गीतरत्नाकर\", खंड 1, कल्लिनाथ की कलानिधि और सिंहभूपाल की सुधाकर टीका सहित, सं. S. Subrahmanya Sastri, Adyar, 1943",
+  "prakar": "मूल ग्रंथ और दो टीकाएँ",
+  "kahan": "https://archive.org/details/in.gov.ignca.35967",
+  "sthiti": "अंश पढ़ा (स्वरगताध्याय, प्रकरण 4, श्लोक 60-71, दोनों टीकाओं सहित; भूमिका का काल वाला भाग)",
+  "kya": "खण्डमेरु की तालिका और उससे नष्ट-उद्दिष्ट निकालने की पूरी विधि। दोनों टीकाएँ उदाहरण हल करती हैं (18वाँ, 24वाँ, 1000वाँ और 1458वाँ रूप)। संपादक: आश्रयदाता राजा सिंघण का राज्य 1210-1247 ई.।",
+  "upyog": "क-1.09"
+ },
+ "स-1.26": {
+  "head": "G. W. Leibniz, \"Explication de l'Arithmétique Binaire\", Mémoires de l'Académie royale des sciences, 1703 (Gerhardt, Leibnizens mathematische Schriften VII में)",
+  "prakar": "यूरोपीय मूल लेख",
+  "kahan": "https://archive.org/details/leibnizensmathe15leibgoog",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "0 और 1 से सारी संख्याएँ और उनमें जोड़, घटाव, गुणा, भाग। अंत में चीन की फ़ू-शी रेखाओं और बूवे के पत्र (14 नवंबर 1701) को श्रेय। भारत का नाम नहीं है।",
+  "uddharan": "\"Il semble que l'Europe en doit l'introduction à Gerbert\" (दशमलव अंकों पर)",
+  "upyog": "क-1.02, क-1.08"
+ },
+ "स-1.27": {
+  "head": "Blaise Pascal, \"Traité du triangle arithmétique\", Paris, 1665",
+  "prakar": "यूरोपीय मूल लेख",
+  "kahan": "https://archive.org/details/bub_gb_UqgUAAAAQAAJ",
+  "sthiti": "पूरा पढ़ा (पहला निबंध, जिसमें त्रिकोण की बनावट, 19 निष्कर्ष और अंतिम प्रश्न हैं)",
+  "kya": "हर खाना अपने पहले के दो खानों का जोड़। बारहवें निष्कर्ष की उपपत्ति आगमन (induction) से। अंत में सीधा गुणन-सूत्र। इस निबंध में किसी पूर्ववर्ती का नाम नहीं है।",
+  "upyog": "क-1.07"
+ },
+ "स-1.28": {
+  "head": "Édouard Lucas, \"Théorie des nombres\", tome 1, Gauthier-Villars, Paris, 1891",
+  "prakar": "यूरोपीय मूल लेख",
+  "kahan": "https://archive.org/details/thoriedesnombr01lucauoft",
+  "sthiti": "अंश पढ़ा (भूमिका और अध्याय 1 के इतिहास वाले भाग)",
+  "kya": "\"Suite de Fibonacci\" को आवर्ती अनुक्रम का पहला ज्ञात उदाहरण कहा। उसी पुस्तक में लिखा कि पेल वाला समीकरण भारत में दस शताब्दी से अधिक पहले ज्ञात था, और दशमलव अंक हिंदुओं से आए।",
+  "uddharan": "\"C'est le premier exemple connu des suites récurrentes\"",
+  "upyog": "क-1.02, क-1.04, क-1.06, क-1.07, ख-1.01"
+ },
+ "स-1.29": {
+  "head": "SymPy, Python (itertools) और GNU C++ (next_permutation) का स्रोत-कोड और दस्तावेज़",
+  "prakar": "आज की सॉफ़्टवेयर पाठ्य-सामग्री",
+  "kahan": "https://raw.githubusercontent.com/sympy/sympy/master/sympy/combinatorics/permutations.py ; https://raw.githubusercontent.com/python/cpython/main/Doc/library/itertools.rst ; https://raw.githubusercontent.com/gcc-mirror/gcc/master/libstdc%2B%2B-v3/include/bits/stl_algo.h",
+  "sthiti": "अंश पढ़ा (क्रमचय और संचय वाले भाग)",
+  "kya": "क्रमचय की क्रम-संख्या वाली विधि को \"Lehmer encoding\" कहा है। किसी में भारत का नाम नहीं है।",
+  "uddharan": "\"The inversion vector is the same as the Lehmer encoding of a permutation\" (SymPy)",
+  "upyog": "क-1.07, क-1.09"
+ },
+ "स-1.30": {
+  "head": "D. Pocknee, \"historical-permutations\" (कोड और इतिहास की टिप्पणी, D. H. Lehmer 1960 के लंबे उद्धरण सहित)",
+  "prakar": "कोड-भंडार की टिप्पणी (द्वितीयक स्रोत)",
+  "kahan": "https://raw.githubusercontent.com/dpocknee/historical-permutations/master/README.md",
+  "sthiti": "अंश पढ़ा (इतिहास और लेमर का उद्धरण)",
+  "kya": "लेमर 1960 का मूल अंश: क्रम-संख्या निकालने की यह विधि D. N. Lehmer ने 1906 में सुझाई थी। अगला क्रमचय निकालने की विधि का श्रेय यहाँ नारायण पण्डित को दिया है। लेमर का मूल पत्र हमने नहीं खोला।",
+  "uddharan": "\"suggested by D. N. Lehmer as long ago as 1906\"",
+  "upyog": "क-1.09"
+ },
+ "स-1.31": {
+  "head": "वराहमिहिर, \"बृहत्संहिता\", अध्याय 76 (गन्धयुक्ति), GRETIL का पाठ",
+  "prakar": "मूल ग्रंथ",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror (GRETIL के पाठ की प्रतिलिपि; स्थानीय प्रति से पढ़ा)",
+  "sthiti": "अंश पढ़ा (76.13-29)",
+  "kya": "16 गंध-द्रव्यों में से 4 चुनने के 1820 ढंग, और उन्हें जोड़-जोड़ कर निकालने का नियम।",
+  "upyog": "क-1.07"
+ },
+ "स-1.32": {
+  "head": "अल-बीरूनी, \"Alberuni's India\" (किताब अल-हिन्द, लगभग 1030), अनु. E. C. Sachau, खंड 1, London, 1910",
+  "prakar": "यात्री-वृत्तांत और विद्वान का मूल लेख (अंग्रेज़ी अनुवाद)",
+  "kahan": "https://archive.org/details/alberunisindiaac01brnm",
+  "sthiti": "अंश पढ़ा (अध्याय 13 का छंद-गणना वाला भाग, अध्याय 14 में ब्रह्मगुप्त के अध्यायों की सूची (पृ. 155), और अध्याय 16 का अंकों वाला भाग)",
+  "kya": "लिखा है कि अरब जो अंक लिखते हैं वे हिंदू अंकों के सबसे सुंदर रूपों से निकले हैं। छंद के अध्याय में तीन अक्षरों का प्रस्तार और उद्दिष्ट निकालने की विधि भी दी, यद्यपि पांडुलिपि को बिगड़ा हुआ माना।",
+  "uddharan": "\"The numeral signs which we use are derived from the finest forms of the Hindu signs\" (छपा पृष्ठ 174)",
+  "upyog": "क-1.02, क-1.05, क-1.08, क-1.12"
+ },
+ "स-1.33": {
+  "head": "जयदेव, \"जयदेवच्छन्दस्\", हर्षट की टीका सहित, \"जयदामन्\" में, सं. H. D. Velankar, हरितोषमाला 1, बंबई, 1949",
+  "prakar": "मूल ग्रंथ और टीका, संस्करण",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.318664",
+  "sthiti": "अंश पढ़ा (अध्याय 8 पूरा, टीका सहित)",
+  "kya": "उद्दिष्ट का नियम: हर स्थान पर 1, 2, 4, 8… लिखो, लघु के ऊपर वाले अंक जोड़ो, फिर 1 जोड़ो। यही द्विआधारी स्थानीय मान है। 8.8-11 में त्रिकोण की पंक्ति जोड़-जोड़ कर बनाने का नियम। पांडुलिपि की पुष्पिका संवत् 1190 (1133 ई.) की है।",
+  "upyog": "क-1.07, क-1.08"
+ },
+ "स-1.34": {
+  "head": "Reuben Burrow, \"A Proof that the Hindoos had the Binomial Theorem\", Asiatick Researches 2, Calcutta, 1790, 487-497",
+  "prakar": "यूरोपीय मूल लेख (18वीं शताब्दी)",
+  "kahan": "https://archive.org/details/in.gov.ignca.25080",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "संस्कृत से अनूदित आठ द्वारों वाला प्रश्न (8, 28, 56, 70, 56, 28, 8, 1; योग 255) देकर कहा कि पूर्णांक घात का द्विपद-प्रमेय हिंदू पूरी तरह जानते थे। यह भी लिखा कि ज्या निकालने के कई नियम अनंत श्रेणी से निकले लगते हैं। लेख में बहुत सी निराधार बातें भी हैं (जैसे ड्रुइड ब्राह्मण थे), इसलिए सावधानी चाहिए।",
+  "uddharan": "\"many of their rules in Astronomy are approximations deduced from infinite series; or at least have every appearance of it\" (छपा पृष्ठ 490)",
+  "upyog": "क-1.03, क-1.05, क-1.07"
+ },
+ "स-1.35": {
+  "head": "भरत, \"नाट्यशास्त्र\", अभिनवगुप्त की अभिनवभारती सहित, खंड 2, सं. M. Ramakrishna Kavi, Gaekwad's Oriental Series, Baroda, 1934",
+  "prakar": "मूल ग्रंथ और टीका, संस्करण",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.368408 ; GRETIL का पाठ: https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (अध्याय 14 का छंद-गणना वाला भाग, टीका सहित)",
+  "kya": "उद्दिष्ट के लिए दूने होते अंक, नष्ट के लिए आधा करना, और लघु-गिनती के लिए पहले वाले से अगले को भरते जाना। अभिनवगुप्त चार अक्षरों के लिए 1, 4, 6, 4, 1 गिनाते हैं, पर भरने वाले श्लोक को वे कुल संख्या का उपाय मानते हैं।",
+  "uddharan": "\"एवं कृत्वा तु सर्वेषां परेषां पूर्वपूरणम्\" (मूल)",
+  "upyog": "क-1.07, क-1.08"
+ },
+ "स-1.36": {
+  "head": "ब्रह्मगुप्त, \"ब्राह्मस्फुटसिद्धान्त\", सं. सुधाकर द्विवेदी, बनारस, 1902 (तुलना: सं. R. S. Sharma, 1966; GRETIL का पाठ)",
+  "prakar": "मूल ग्रंथ, संस्करण",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.405976 ; https://archive.org/details/Brahmasphutasiddhanta_Vol_4 ; GRETIL: https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (अध्याय 20 पूरा; अध्याय 12, 18 और 21 के वे श्लोक जो नीचे के मामलों में हैं)",
+  "kya": "628 ई. का ग्रंथ। अध्याय 20 (छंद-गणना) में मेरु, ध्वज और मन्दर नाम हैं, पर संपादक स्वयं लिखता है कि इस अध्याय का अर्थ खुला नहीं।",
+  "upyog": "क-1.04, क-1.07"
+ },
+ "स-1.37": {
+  "head": "H. T. Colebrooke, \"Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bháscara\", London, 1817",
+  "prakar": "यूरोपीय मूल लेख और अनुवाद (टीकाओं के अंश सहित)",
+  "kahan": "https://archive.org/details/algebrawitharith00brahuoft",
+  "sthiti": "अंश पढ़ा (भूमिका; लीलावती; बीजगणित, विशेषकर §3-11 और कृष्ण की टिप्पणियाँ पृ. 131-136; ब्रह्मगुप्त अध्याय 18 §31-36, पृ. 339-340; और नीचे के मामलों के अध्याय; बीजगणित §98, ऋण गुणक वाला उदाहरण)",
+  "kya": "लीलावती का संचय-नियम अनुवाद सहित। ब्रह्मगुप्त 12.17 पर पृथूदक की टीका: वर्ग और गुणक के चिह्न लगाकर घात निकालो, और यह विधि छंद से ली गई है।",
+  "uddharan": "\"This method is here shown from the combination of metre in prosody.\" (पृथूदक, अनुवाद)",
+  "upyog": "क-1.04, क-1.07, क-1.08, क-1.15, ख-1.02, ख-1.03, ख-1.06"
+ },
+ "स-1.38": {
+  "head": "D. E. Smith, \"History of Mathematics\", खंड 2, Ginn, Boston, 1925",
+  "prakar": "पाठ्यपुस्तक (इतिहास)",
+  "kahan": "https://archive.org/details/historyofmathema02smit",
+  "sthiti": "अंश पढ़ा (संचय, बीजगणित, ऋण संख्याएँ पृ. 257-260 और त्रिकोणमिति के वे भाग जो नीचे के मामलों में हैं)",
+  "kya": "लिखा है कि nCr का सामान्य नियम देने वाला पहला लेखक एरिगोन (1634) था।",
+  "uddharan": "\"The first writer to give the general rule … was Herigone (1634).\" (छपा पृष्ठ 527)",
+  "upyog": "क-1.02, क-1.03, क-1.07, क-1.15, क-1.19, ख-1.02"
+ },
+ "स-1.39": {
+  "head": "महावीर, \"गणितसारसंग्रह\", सं. और अनु. M. Rangacarya, Madras, 1912",
+  "prakar": "मूल ग्रंथ और अंग्रेज़ी अनुवाद",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.47515",
+  "sthiti": "अंश पढ़ा (अध्याय 1 के नियम 49-52; नीचे के मामलों के नियम और उदाहरण; संस्कृत भाग का OCR पढ़ने योग्य नहीं)",
+  "kya": "6.218 में चुनने के ढंग निकालने का सामान्य नियम: घटते अंकों का गुणन, बढ़ते अंकों के गुणन से भाग।",
+  "upyog": "क-1.07, क-1.08, क-1.15"
+ },
+ "स-1.40": {
+  "head": "श्रीधर, \"पाटीगणित\", पुरानी टीका सहित, सं. और अनु. K. S. Shukla, Lucknow, 1959",
+  "prakar": "मूल ग्रंथ और अंग्रेज़ी अनुवाद",
+  "kahan": "https://archive.org/details/patiganita-sridharacharya-kripa-shankar-shukla",
+  "sthiti": "अंश पढ़ा (नियम 72-73, उदाहरण 95, और भूमिका का काल वाला भाग)",
+  "kya": "छह रसों से बनने वाले भोजनों की गिनती का सामान्य नियम, और दो-दो, तीन-तीन रसों की पूरी सूची बनाने का नियम।",
+  "upyog": "क-1.07"
+ },
+ "स-1.41": {
+  "head": "भास्कर द्वितीय, \"लीलावती\", गणेश की बुद्धिविलासिनी (1545) और महीधर के विवरण सहित, सं. V. G. Apte, आनन्दाश्रम ग्रंथावली 107, पूना, 1937",
+  "prakar": "मूल ग्रंथ और दो टीकाएँ, संस्करण",
+  "kahan": "https://archive.org/details/FJer_lilavati-vol-1-of-bhaskar-acharya-compiled-by-dattatreya-vishnu-apte-1937-ananda ; GRETIL का पाठ: https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (नीचे के मामलों के श्लोक, दोनों टीकाओं सहित; क्षेत्र-व्यवहार 167-168 का गद्य)",
+  "kya": "112-114 में चुनने का सामान्य नियम। भास्कर कहते हैं कि इसका उपयोग \"छन्दश्चित्युत्तर\" में है, जो ब्रह्मगुप्त के बीसवें अध्याय का नाम है। \"खण्डमेरु\" शब्द भी यहीं है। गणेश लिखते हैं कि इस नियम की वासना केवल गिनकर देखना है।",
+  "uddharan": "\"छन्दश्चित्युत्तरे छन्दस्युपयोगोऽस्य तद्विदाम्\" (लीलावती 113)",
+  "upyog": "क-1.07, क-1.09, क-1.15"
+ },
+ "स-1.42": {
+  "head": "T. L. Heath, \"A History of Greek Mathematics\", 2 खंड, Clarendon Press, Oxford, 1921",
+  "prakar": "इतिहास-ग्रंथ (यूनानी गणित)",
+  "kahan": "https://archive.org/details/historyofgreekm01heat ; https://archive.org/details/historyofgreekm02heat",
+  "sthiti": "अंश पढ़ा (खंड 1: ज़ेनोक्रेटीज़ और पृ. 144-147 \"Theorem of Pythagoras\" और शुल्बसूत्र, पाइथागोरस और विषम संख्याएँ, भिन्न लिखने का यूनानी ढंग; खंड 2: हिप्पार्कस, टॉलेमी की सारणी और 60 के आधार वाला गणित, नौ के शेष; पृष्ठ-संख्याएँ हर उद्धरण के पास नहीं लिखीं)",
+  "kya": "यूनानी पक्ष की तुलना के लिए। ज़ेनोक्रेटीज़ और हिप्पार्कस ने मेलों की बड़ी गिनतियाँ दी थीं, पर उनके नियम नहीं बचे। हीथ हिप्पार्कस की संख्या पर लिखते हैं कि इन अंकों से कुछ निकालना असंभव लगता है।",
+  "uddharan": "\"it seems impossible to make anything of these figures\" (खंड 2, हिप्पार्कस)",
+  "upyog": "क-1.02, क-1.07, क-1.10, ख-1.01"
+ },
+ "स-1.43": {
+  "head": "C. Montelle, \"Counting on the Past: The Birth of Combinatorics in Classical India\", Proc. ICM 2026, खंड 7, 609-625, DOI 10.1137/25M180634X",
+  "prakar": "शोध पत्र",
+  "kahan": "https://api.crossref.org/works/10.1137/25M180634X (केवल सूचना; लेख नहीं)",
+  "sthiti": "केवल सार (crossref की सूचना और खोज-परिणाम का सार देखा; लेख नहीं खुला)",
+  "kya": "सार के अनुसार लेखिका ब्रह्मगुप्त के छंद-अध्याय को अनसुलझा मानती हैं। इससे कोई निष्कर्ष नहीं निकाला गया।",
+  "upyog": "क-1.07"
+ },
+ "स-1.44": {
+  "head": "A. K. Bag, \"Some Features of the Solutions of Kuṭṭaka and Vargaprakṛti\", Indian Journal of History of Science 52(1), 2017, 1-16",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol52_1_2017_Art01.pdf (DOI 10.16943/ijhs/2017/v52i1/41294)",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "कुट्टक और वर्ग-प्रकृति दोनों की विधियाँ मूल श्लोकों से, जयदेव के 8 श्लोक (रोमन में), और चरणों की तुलना: 58, 67 और 97 के लिए चक्रवाल को 6, 6 और 7 चरण लगते हैं, नियमित सतत भिन्न को 13, 9 और 21। लेखक मानते हैं कि विधि सदा क्यों रुकती है, इसकी और परीक्षा होनी चाहिए।",
+  "uddharan": "भास्कर प्रथम का वाक्य, जो यहाँ उद्धृत है: \"समेषु क्षिप्तं विषमेषु शोध्यमिति सम्प्रदायाविच्छेदाद् व्याख्यायते\"",
+  "upyog": "क-1.04, क-1.12"
+ },
+ "स-1.45": {
+  "head": "Amartya Kumar Dutta, \"Nārāyaṇa's Treatment of Varga-Prakṛti\", Indian Journal of History of Science 47(4), 2012, 633-677",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_6_ADutta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "नारायण पण्डित (1356) के सारे वर्ग-प्रकृति नियम और उदाहरण, और एक साफ़ आधुनिक उपपत्ति कि चक्रवाल सदा रुकता है और सबसे छोटा हल देता है। लेखक लिखते हैं कि विधि का असली रचयिता ज्ञात नहीं; जयदेव, भास्कर और नारायण इसे बताते हैं। यूरोप का क्रम भी दिया है: फ़र्मा 1657, ब्राउंकर उसी वर्ष, पहली पक्की उपपत्ति लाग्रांज की।",
+  "uddharan": "\"However, the true originator is not known.\" (चक्रवाल के बारे में)",
+  "upyog": "क-1.04, ख-1.02, ख-1.03"
+ },
+ "स-1.46": {
+  "head": "ब्रह्मगुप्त, \"ब्राह्मस्फुटसिद्धान्त\", सं. राम स्वरूप शर्मा, खंड 4, नई दिल्ली, 1966 (सुधाकर द्विवेदी की और नई संस्कृत टीका, हिंदी व्याख्या सहित)",
+  "prakar": "मूल ग्रंथ का संस्करण, टीकाओं सहित",
+  "kahan": "https://archive.org/details/Brahmasphutasiddhanta_Vol_4 ; मूल पाठ GRETIL से भी मिलाया: https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (अध्याय 18 का पूरा वर्ग-प्रकृति प्रकरण, 18.64 से 18.75, टीकाओं के साथ)",
+  "kya": "भावना का नियम (18.64-65), क्षेप ±4 से 1 तक पहुँचने के नियम (18.67-68) और 92 तथा 83 वाले उदाहरण। दोनों संस्कृत टीकाएँ हर नियम की बीजगणितीय उपपत्ति देती हैं। चक्र वाली पूरी विधि इस ग्रंथ में नहीं है।",
+  "upyog": "क-1.04, क-1.05, ख-1.03"
+ },
+ "स-1.47": {
+  "head": "भास्कर द्वितीय, \"बीजगणित\", GRETIL का इलेक्ट्रॉनिक पाठ (पुराना रूप bijaganu और TEI रूप)",
+  "prakar": "मूल ग्रंथ (इलेक्ट्रॉनिक पाठ)",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (धन-ऋण के छह कर्म, श्लोक 4-15; कुट्टक, वर्ग-प्रकृति और चक्रवाल के प्रकरण, श्लोक 50 से 87)",
+  "kya": "भावना (70-71), भिन्न वाला नियम (73), चक्रवाल (75), 67 और 61 का प्रश्न (76), और \"−1\" वाले समीकरण की शर्त (77)। श्लोकों की संख्या अलग संस्करणों में अलग है: कोलब्रुक में यही चक्रवाल §83-86 है।",
+  "upyog": "क-1.04, क-1.12, क-1.15, ख-1.03, ख-1.06"
+ },
+ "स-1.48": {
+  "head": "T. L. Heath, \"Diophantus of Alexandria\", दूसरा संस्करण, Cambridge, 1910 (पूरक खंड: फ़र्मा और \"Pell\" समीकरण)",
+  "prakar": "इतिहास-ग्रंथ (यूनानी गणित)",
+  "kahan": "https://archive.org/details/diophantusofalex00heatiala",
+  "sthiti": "अंश पढ़ा (पुस्तक 1 की परिभाषाएँ, पृ. 130; पुस्तक 3 का प्रश्न 19, पृ. 167; पूरक खंड का समीकरण 2x²−y²=1 और x²−Ay²=1 वाला भाग, छपे पृष्ठ 277-292; गाय की समस्या, 121-124)",
+  "kya": "यूनानी पक्ष का सबसे पक्का संग्रह: पायथागोरस के अनुयायियों का हल, आर्किमिडीज़ की गाय की समस्या, डायोफ़ैंटस। हीथ को विधि का मूल यूनानी होना अधिक संभव लगता है, पर वे मानते हैं कि नया दस्तावेज़ मिले बिना निर्णय नहीं हो सकता। हैंकेल की प्रशंसा यहीं उद्धृत है। हीथ ने भूल से पूरी चक्र वाली विधि को ब्रह्मगुप्त के समय का बताया।",
+  "uddharan": "\"the Indian method is, remarkably enough, the same as that which was rediscovered and expounded by Lagrange in his memoir of 1768\"",
+  "upyog": "क-1.04, क-1.12, क-1.15, ख-1.03"
+ },
+ "स-1.49": {
+  "head": "Pierre de Fermat, \"Œuvres de Fermat\", सं. P. Tannery और C. Henry, खंड 2 (1894) और खंड 3 (1896), Paris",
+  "prakar": "यूरोपीय मूल पत्र",
+  "kahan": "https://archive.org/details/oeuvresdefermat942ferm ; https://archive.org/details/oeuvresdefermat963ferm",
+  "sthiti": "अंश पढ़ा (खंड 2: Pièce LVII, लगभग 1643, पृ. 236-238; फ़्रेनिकल को पत्र और दूसरी चुनौती, फ़रवरी 1657, पृ. 333-335; खंड 3: वालिस का हल, पृ. 494-496)",
+  "kya": "फ़र्मा हर अवर्ग संख्या के लिए सामान्य नियम माँगते हैं और 61, 109, फिर 149 और 433 देते हैं। दोनों खंडों के पाठ में भारत, हिंदू या अरब शब्द खोजने पर इस प्रश्न के साथ कुछ नहीं मिला। वालिस का हल 109 के लिए 22 चरणों में चलता है और अंतर ±1 या ±2 आते ही छोटा रास्ता लेता है। Pièce LVII: गुणनखण्ड की विधि: पास के मूल के दुगुने और एक में से शेष घटाओ, फिर दो-दो बढ़ती संख्याएँ जोड़ते जाओ जब तक वर्ग न बने (उदाहरण 2027651281 = 46061 × 44021)।",
+  "uddharan": "\"Quel est, par exemple, le plus petit quarré qui, multipliant 61, en prenant l'unité, fasse un quarré?\" (खंड 2, पृ. 334)",
+  "upyog": "क-1.04, क-1.10"
+ },
+ "स-1.50": {
+  "head": "John Wallis, \"A Treatise of Algebra, both Historical and Practical\", London, 1685",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/bim_early-english-books-1641-1700_a-treatise-of-algebra-_wallis-john_1685",
+  "sthiti": "अंश पढ़ा (अध्याय 66, पृ. 264-265; अध्याय 98 और 99; अंकों और बीजगणित के इतिहास वाले अंश)",
+  "kya": "ब्राउंकर के दोनों नियम: भिन्न में हल 2r/(r²−n), जो भास्कर के बीजगणित 73 का ही नियम है, और पूर्णांक के लिए आगे बढ़ते जाने की विधि। इन अध्यायों में भारत का नाम नहीं है। पर दूसरे अध्यायों में वालिस खुलकर लिखते हैं कि अंक, और शायद बीजगणित भी, अरबों को भारत से मिला।",
+  "uddharan": "\"had not their Algebra Originally from the Greeks, but elsewhere, from the Indians, of whom they borrowed their Numeral Figures, as we have done from them\"",
+  "upyog": "क-1.02, क-1.04, क-1.15"
+ },
+ "स-1.51": {
+  "head": "J.-L. Lagrange, \"Solution d'un problème d'arithmétique\", Miscellanea Taurinensia 4, 1766-1769 (Œuvres, खंड 1, पृ. 671-731)",
+  "prakar": "यूरोपीय मूल लेख",
+  "kahan": "https://archive.org/details/oeuvrespublies01lagruoft",
+  "sthiti": "अंश पढ़ा (भूमिका और विधि का आरंभ, पृ. 671-675)",
+  "kya": "लाग्रांज वालिस को अपनी जानकारी में इकलौता हल करने वाला कहते हैं, उनकी विधि को टटोलना बताते हैं, और लिखते हैं कि हल सदा होता है यह बात अब तक पक्के ढंग से सिद्ध नहीं हुई थी। उनका अपना रास्ता सतत भिन्न (continued fraction) का है। भारत का नाम नहीं।",
+  "uddharan": "\"proposition … qui n'a pas encore été établie, que je sache, d'une manière solide et rigoureuse\" (पृ. 671)",
+  "upyog": "क-1.04"
+ },
+ "स-1.52": {
+  "head": "Edward Strachey, \"Bija Ganita: or the Algebra of the Hindus\", London, 1813 (अता-उल्लाह रुश्दी के 1634 के फ़ारसी अनुवाद से, S. Davis के संस्कृत नोट सहित)",
+  "prakar": "अनुवाद और टिप्पणी (औपनिवेशिक काल)",
+  "kahan": "https://archive.org/details/bijaganitaoralge00bhasrich",
+  "sthiti": "अंश पढ़ा (भूमिका; वर्ग-प्रकृति और चक्रवाल के अध्याय; डेविस के नोट)",
+  "kya": "यूरोप की पहली पुस्तक जो इस समीकरण पर भारतीय हल को पूरा सामने रखती है और फ़र्मा, ब्राउंकर, ऑयलर और लाग्रांज से उसकी तुलना करती है। फ़ारसी अनुवाद 1634 का है, यानी फ़र्मा की चुनौती से 23 वर्ष पहले का, पर उसके यूरोप पहुँचने का कोई लेख यहाँ नहीं।",
+  "uddharan": "\"propositions, which in Europe were invented successively by Bachet de Mezeriac, Fermat, Euler, and De La Grange\" (भूमिका)",
+  "upyog": "क-1.04, क-1.12, क-1.15"
+ },
+ "स-1.53": {
+  "head": "J. I. Liberati, \"Pell equation: a generalization of continued fraction and Chakravala algorithms using the LLL-algorithm\", arXiv 2308.02742 (तीसरा रूप, 2024)",
+  "prakar": "शोध पत्र (प्रीप्रिंट, समीक्षा का प्रमाण नहीं देखा)",
+  "kahan": "https://arxiv.org/abs/2308.02742 (पाठ arXiv के सार्वजनिक भंडार से खुला)",
+  "sthiti": "अंश पढ़ा (धारा 1 से 3)",
+  "kya": "चक्रवाल पर आज चल रहा शोध। लेखक सर्वसमिका का श्रेय ब्रह्मगुप्त (628) को और पहली पूरी विधि का श्रेय भास्कर को देते हैं, और नापते हैं कि चक्रवाल को सतत भिन्न की विधि के लगभग 69 प्रतिशत चरण लगते हैं। यह हमारी अपनी गणना (69.6 प्रतिशत) से मिलता है।",
+  "uddharan": "\"In 628, Brahmagupta was the first to discover the identity (1.1)\"",
+  "upyog": "क-1.04"
+ },
+ "स-1.54": {
+  "head": "David Pingree, \"Census of the Exact Sciences in Sanskrit\", Series A, खंड 1-5, American Philosophical Society, Philadelphia, 1970-1994",
+  "prakar": "पांडुलिपियों की सूची",
+  "kahan": "https://archive.org/details/PingreeCESS",
+  "sthiti": "अंश पढ़ा (भास्कर द्वितीय, जयदेव, उदयदिवाकर, आर्यभट (टीकाओं की सूची), नीलकण्ठ और नीचे के मामलों के लेखकों की प्रविष्टियाँ)",
+  "kya": "ग्रंथों की पुरानी पांडुलिपियों की तिथियाँ यहीं से ली गई हैं। बीजगणित की सबसे पुरानी तिथि वाली पांडुलिपि, जो इस सूची में है, संवत् 1645 (1588 ई.) की है (बनारस 35599)। जयदेव का समय 1073 से पहले।",
+  "upyog": "क-1.03, क-1.04, क-1.05, क-1.12, क-1.15, क-1.19, ख-1.02"
+ },
+ "स-1.55": {
+  "head": "SymPy (sympy.solvers.diophantine) का स्रोत-कोड और दस्तावेज़",
+  "prakar": "आज का सॉफ़्टवेयर, दस्तावेज़",
+  "kahan": "https://raw.githubusercontent.com/sympy/sympy/master/sympy/solvers/diophantine/diophantine.py",
+  "sthiti": "अंश पढ़ा (diop_DN और उससे जुड़े फलनों के दस्तावेज़)",
+  "kya": "आज के सबसे अधिक काम में आने वाले खुले गणित-सॉफ़्टवेयर में से एक इस समीकरण को \"generalized Pell equation\" कहता है। ब्रह्मगुप्त, भास्कर या चक्रवाल का नाम नहीं है।",
+  "uddharan": "\"which is the same as the generalized Pell equation\"",
+  "upyog": "क-1.04, क-1.12"
+ },
+ "स-1.56": {
+  "head": "F. Aydin, M. Azarian, A. Khormali, A. Mtimet, \"On the History of the Square-and-Multiply Algorithm\", arXiv:2606.00958v3, 2026",
+  "prakar": "शोध पत्र (प्रीप्रिंट, समीक्षा का प्रमाण नहीं)",
+  "kahan": "https://arxiv.org/abs/2606.00958",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "घात को आधा और वर्ग करके निकालने की विधि का इतिहास: पिंगल, अल-उक़्लीदिसी (952), अल-बीरूनी, अल-काशी (1427, अपना नियम बताते हैं), लेजेंड्र (1798)। क्नुथ (खंड 2, पृ. 461-462) पिंगल का नाम लेते हैं। अल-काशी के नियम 9-16 का अनुवाद, जिनमें चौथी घातों का योग भी है।",
+  "uddharan": "\"not a single continuous line of transmission, but the repeated independent reappearance\"",
+  "upyog": "क-1.03, क-1.08"
+ },
+ "स-1.57": {
+  "head": "John Napier (Ioannes Neperus), \"Rabdologiae … libri duo\", भाग \"Arithmeticae Localis, quae in Scacchiae abaco exercetur, Liber unus\", Edinburgh, 1617",
+  "prakar": "यूरोपीय मूल लेख (लातीनी)",
+  "kahan": "https://archive.org/details/rabdologiaseunu00napi",
+  "sthiti": "अंश पढ़ा (Arithmetica localis: प्रस्तावना और अध्याय 1-4)",
+  "kya": "1, 2, 4, 8… के स्थानों पर गोटी रखकर हर संख्या लिखना, दोनों दिशाओं का बदलना (आधा करना, दूना करना), और बिसात पर जोड़ से वर्गमूल तक। लाइब्निज़ से 86 वर्ष पहले। भारत का नाम नहीं है।",
+  "upyog": "क-1.08"
+ },
+ "स-1.58": {
+  "head": "Marin Mersenne, \"Harmonie universelle\", Livre second des Chants, Paris, 1636",
+  "prakar": "यूरोपीय मूल लेख (फ़्रांसीसी)",
+  "kahan": "https://archive.org/details/imslp-universelle-mersenne-marin",
+  "sthiti": "अंश पढ़ा (Prop. IX का आरंभ, और Prop. XIII-XVI, छपे पृष्ठ 136-144)",
+  "kya": "तान से उसका क्रम और क्रम से तान निकालने के साध्य; विधि 22 स्वरों की, दोहराव वाली सूची के लिए। बिना दोहराव वाली तानों के लिए केवल गिनती और 720 की सूची।",
+  "uddharan": "\"Un chant estant donné trouver le rang et l'ordre qu'il tient entre tous les chants possibles\" (Prop. XIII का आरंभ)",
+  "upyog": "क-1.09"
+ },
+ "स-1.59": {
+  "head": "A. M. Legendre, \"Essai sur la théorie des nombres\", Duprat, Paris, 1798",
+  "prakar": "यूरोपीय मूल लेख (फ़्रांसीसी)",
+  "kahan": "https://archive.org/details/essaisurlathor00lege",
+  "sthiti": "अंश पढ़ा (छपे पृष्ठ 65-66 और 228-230)",
+  "kya": "601 की घात 506 का शेष निकालने के लिए 506 को द्विआधारी में लिखता है, वर्ग करता जाता है और फिर गुणा करता है; कुल 14 गुणा। किसी पुराने स्रोत का नाम नहीं। भाग 1, §VII, (42), पृ. 65-66: यदि a अभाज्य हो और 4 से भाग देने पर 1 बचे, तो x² − ay² = −1 का पूर्णांक हल सदा होता है (उपपत्ति सहित)।",
+  "uddharan": "\"506 exprimé en chiffres de l'arithmétique binaire est 111 111 010\" (छपा पृष्ठ 229)",
+  "upyog": "क-1.08, ख-1.06"
+ },
+ "स-1.60": {
+  "head": "अल-बीरूनी, \"The Chronology of Ancient Nations\" (अल-आसार अल-बाक़िया, लगभग 1000), अनु. E. C. Sachau, London, 1879",
+  "prakar": "मूल ग्रंथ (अरबी) का अनुवाद",
+  "kahan": "https://archive.org/details/chronologyofanci00biru",
+  "sthiti": "अंश पढ़ा (शतरंज के ख़ानों का सवाल, छपे पृष्ठ 134-136)",
+  "kya": "64 ख़ानों पर दूना करते जाने का योग: 2 को बार-बार वर्ग करके 65वें ख़ाने तक, फिर एक घटाना। इस अंश में भारत का नाम नहीं।",
+  "upyog": "क-1.08"
+ },
+ "स-1.61": {
+  "head": "ज्येष्ठदेव, \"Gaṇita-yukti-bhāṣā (Rationales in Mathematical Astronomy)\", सं. और अनु. K. V. Sarma, टिप्पणी K. Ramasubramanian, M. D. Srinivas, M. S. Sriram, 2008",
+  "prakar": "मूल ग्रंथ (मलयालम) का अनुवाद और टिप्पणी",
+  "kahan": "https://archive.org/details/culture-and-history-of-mathematics-k.-v.-sarma-k.-ramasubramanian-m.-d.-srinivas",
+  "sthiti": "अंश पढ़ा (अध्याय 6 \"परिधि और व्यास\" पूरा, पृ. 45-82; अध्याय 7 के खंड 7.1-7.7 और 7.18-7.19, पृ. 83-103 और 140-145; संपादकों की टिप्पणी पृ. 205-207)",
+  "kya": "π, चापीकरण (arctan), ज्या और उत्क्रमज्या की श्रेणियाँ और उनकी पूरी युक्ति: वृत्त को अणु जितने टुकड़ों में बाँटना, घातों के जोड़ का सामान्य नियम, और \"टुकड़े जितने अधिक, मान उतना सूक्ष्म\"।",
+  "uddharan": "\"The more the number of divisions, the more accurate (sūkṣma) would be the (calculated) circumference.\" (पृ. 49)",
+  "upyog": "क-1.03, क-1.05, क-1.12, ख-1.05"
+ },
+ "स-1.62": {
+  "head": "नीलकण्ठ सोमयाजी, \"तन्त्रसंग्रह\", शङ्कर वारियर की युक्तिदीपिका और लघुविवृति सहित, सं. K. V. Sarma, VVBIS, होशियारपुर, 1977",
+  "prakar": "मूल ग्रंथ (संस्कृत) और टीका",
+  "kahan": "https://archive.org/details/tantrasangrahanilakanthasomyajiyuktidipikalaghuvrittiofsankarasarmak.v.vishveshv",
+  "sthiti": "अंश पढ़ा (अध्याय 2 की टीका के श्लोक 195-214, 246-299, 360-375 और 428-470, और मूल 2.10-15)",
+  "kya": "π की श्रेणी और उसका अन्त्य-संस्कार, दूसरी तेज़ श्रेणियाँ, चापीकरण, ज्या और शर की श्रेणी, और कटपयादि में माधव के गुणांक। मूल श्लोक हमने OCR से मिलान कर के लिए हैं।",
+  "upyog": "क-1.03, क-1.05, ख-1.05"
+ },
+ "स-1.63": {
+  "head": "नीलकण्ठ सोमयाजी, \"आर्यभटीयभाष्य\", गणितपाद, सं. के. साम्बशिव शास्त्री, Trivandrum Sanskrit Series 101, 1930",
+  "prakar": "मूल ग्रंथ (संस्कृत) की टीका",
+  "kahan": "https://archive.org/details/aryabhatiyabhashyaofgargyakeralanilakanthasamabasivasastrik.vol1universityoftrav",
+  "sthiti": "अंश पढ़ा (गणित 7 का अंत, 10, 12 और 17 की टीका: छपे पृष्ठ 38-42, 54-58, 113)",
+  "kya": "\"आसन्न\" की व्याख्या (व्यास और परिधि एक ही माप से पूरे-पूरे नहीं नापे जा सकते); माधव का नाम लेकर उनके π का मान, ज्या का दूसरे क्रम वाला नियम, जोड़-घटाव का नियम और ज्या की श्रेणी के गुणांक।",
+  "uddharan": "\"निरवयवत्वं तु क्वापि न लभ्यमिति भावः\" (छपा पृष्ठ 41-42)",
+  "upyog": "क-1.03, क-1.19, ख-1.02"
+ },
+ "स-1.64": {
+  "head": "A. K. Bag, \"Madhava, a Great Kerala Mathematician of Medieval Times\", Indian Journal of History of Science 47(4), 2012, 679-697",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_7_AKBag.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "माधव का काल (लगभग 1340-1425), उनकी बची पुस्तकें, और कौन-सा सूत्र किस बाद के लेखक ने उनके नाम से दिया। माधव के बचे ग्रंथों में ये श्रेणियाँ नहीं हैं।",
+  "upyog": "क-1.03"
+ },
+ "स-1.65": {
+  "head": "C. M. Whish, \"On the Hindú Quadrature of the Circle, and the Infinite Series of the Proportion of the Circumference to the Diameter\", Transactions of the Royal Asiatic Society 3, 1834, 509-523",
+  "prakar": "यूरोपीय मूल लेख (पहली सूचना)",
+  "kahan": "https://archive.org/details/jstor-25581775",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "यूरोप को केरल की श्रेणियों की पहली सूचना: चार ग्रंथ और आठ श्रेणियाँ, मूल श्लोकों के साथ।",
+  "uddharan": "\"it is a fact which I have ascertained beyond a doubt, that the invention of infinite series of these forms has originated in Malabar\" (पृ. 521)",
+  "upyog": "क-1.03"
+ },
+ "स-1.66": {
+  "head": "P. P. Divakaran, \"Birth of Calculus with Special Reference to Yuktibhāṣā\", Indian Journal of History of Science 47(4), 2012, 771-832",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_11_PPDivakaran.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "पक्ष: युक्तिभाषा में कलन (calculus) का जन्म दिखता है। सीमा भी मानता है: केवल वृत्त और उससे जुड़े प्रश्न, सामान्य फलन का विचार नहीं। यूरोप तक पहुँचने का कोई दावा नहीं।",
+  "uddharan": "\"in the limited context of certain 'elementary' questions involving trigonometric functions\"",
+  "upyog": "क-1.03, ख-1.02"
+ },
+ "स-1.67": {
+  "head": "A. K. Bag, \"Mādhava's sine and cosine series\", Indian Journal of History of Science 11(1), 1976, 54-57",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol11_1_5_AKBag.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ज्या की श्रेणी के श्लोक, 24 ज्या-मान और उनकी शुद्धता (आठ से नौ दशमलव)।",
+  "upyog": "क-1.03"
+ },
+ "स-1.68": {
+  "head": "K. V. Sarma, S. Hariharan, \"Yuktibhāṣā of Jyeṣṭhadeva: A Book of Rationales in Indian Mathematics and Astronomy, An Analytical Appraisal\", Indian Journal of History of Science 26(2), 1991, 185-207",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol26_2_6_KVSarma.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "युक्तिभाषा का लेखक और काल; त्रिप्पुनितुरा की प्रति पर 1750 ई. की तिथि; अध्यायों का सार।",
+  "upyog": "क-1.03"
+ },
+ "स-1.69": {
+  "head": "K. V. Sarma, \"A History of the Kerala School of Hindu Astronomy (in perspective)\", VVBIS, होशियारपुर, 1972",
+  "prakar": "शोध पुस्तक",
+  "kahan": "https://archive.org/details/KeralaSchoolOfAstronomy",
+  "sthiti": "अंश पढ़ा (अध्याय 2 \"Anticipation of modern mathematical discoveries by Kerala astronomers\", पृ. 11-28, पूरा)",
+  "kya": "केरल के गणितज्ञों की परंपरा, माधव के नाम से आए सूत्र और उनके मूल श्लोक, और यह कि विश के लेख को सौ साल से अधिक अनदेखा किया गया।",
+  "upyog": "क-1.03, क-1.19, ख-1.02"
+ },
+ "स-1.70": {
+  "head": "P. K. Bondyopadhyay, C. K. Raju की \"Cultural Foundations of Mathematics\" (2007) की समीक्षा, Indian Journal of History of Science 46(1), 2011, 159-165",
+  "prakar": "पुस्तक-समीक्षा",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol46_1_9_Bookreview.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "केरल से यूरोप तक पहुँचने के पक्ष का सबसे ज़ोरदार रूप: जेसुइट पादरी, नौवहन की ज़रूरत, पादुआ के गणितज्ञ। समीक्षक \"intuitively obvious\" कहता है, पर कोई दस्तावेज़ नहीं देता और आगे जाँच की ज़रूरत मानता है।",
+  "uddharan": "\"one should check what mathematical knowledge Stefano degli Angeli … possessed and from where\"",
+  "upyog": "क-1.03"
+ },
+ "स-1.71": {
+  "head": "S. J. Rigaud (सं.), \"Correspondence of Scientific Men of the Seventeenth Century\", vol. 2, Oxford, 1841",
+  "prakar": "यूरोपीय मूल पत्र",
+  "kahan": "https://archive.org/details/correspondences01rigagoog",
+  "sthiti": "अंश पढ़ा (जेम्स ग्रेगरी और कोलिन्स के पत्र, छपे पृष्ठ 174-220)",
+  "kya": "ग्रेगरी के अपने पत्र: इटली से 1668, दिसंबर 1670, और 15 फ़रवरी 1671 का पत्र जिसमें चाप की श्रेणी है। भारत, जेसुइट या किसी पूर्वी स्रोत का नाम नहीं।",
+  "uddharan": "\"I admire much my own dulness\" (19 दिसंबर 1670)",
+  "upyog": "क-1.03, क-1.05"
+ },
+ "स-1.72": {
+  "head": "\"Commercium epistolicum J. Collins et aliorum de analysi promota\", सं. J. B. Biot, F. Lefort, Paris, 1856",
+  "prakar": "यूरोपीय मूल लेख और पत्र (लातीनी)",
+  "kahan": "https://archive.org/details/commerciumepisto00coll",
+  "sthiti": "अंश पढ़ा (न्यूटन की De Analysi, छपे पृष्ठ 51-76; पत्र, पृष्ठ 78-79 और 105-106; न्यूटन का Epistola posterior, 24 अक्टूबर 1676, लाइब्निज़ की श्रेणी पर \"dimidium termini\" वाला वाक्य)",
+  "kya": "न्यूटन की 1669 की अपनी पांडुलिपि: पहले चाप की श्रेणी, फिर उसे उलटकर ज्या की श्रेणी। रास्ता केरल से अलग।",
+  "uddharan": "\"erit x = z − z³/6 + z⁵/120 − z⁷/5040 + z⁹/362880 etc.\"",
+  "upyog": "क-1.03, ख-1.05"
+ },
+ "स-1.73": {
+  "head": "J. M. Child, \"The Early Mathematical Manuscripts of Leibniz\", Open Court, Chicago, 1920",
+  "prakar": "यूरोपीय मूल लेख का अनुवाद",
+  "kahan": "https://archive.org/details/TheEarlyMathematicalManuscriptsOfLeibniz",
+  "sthiti": "अंश पढ़ा (Historia et origo, छपे पृष्ठ 22-57; संपादक की टिप्पणी, पृष्ठ 172-179)",
+  "kya": "लाइब्निज़ का अपना बयान: 1674 में क्षेत्रों को बदलने की विधि से वृत्त की श्रेणी मिली। संपादक को शक है कि कुछ ग्रेगरी से आया; भारत की बात कोई नहीं करता।",
+  "upyog": "क-1.03"
+ },
+ "स-1.74": {
+  "head": "D. Pengelley, \"Dances between continuous and discrete: Euler's summation formula\", arXiv:1912.03527",
+  "prakar": "शोध पत्र (प्रीप्रिंट)",
+  "kahan": "https://arxiv.org/abs/1912.03527",
+  "sthiti": "अंश पढ़ा (पृष्ठ 1-6)",
+  "kya": "घातों के जोड़ का इतिहास: आर्किमिडीज़ (वर्ग), आर्यभट (घन), इब्न अल-हैसम (एक घात से अगली घात का संबंध)।",
+  "uddharan": "\"The first evidence of a general relationship between various exponents is in the further Arabic work of … ibn al-Haytham (965–1039)\"",
+  "upyog": "क-1.03"
+ },
+ "स-1.75": {
+  "head": "Harikrishna V. J., Vittal Rao, S. Bhat, \"Madhava's Pi-series in the modern context\", arXiv:2602.14484, 2026",
+  "prakar": "शोध पत्र (प्रीप्रिंट)",
+  "kahan": "https://arxiv.org/abs/2602.14484",
+  "sthiti": "अंश पढ़ा (पृष्ठ 1-3, 9-10, 15-18)",
+  "kya": "माधव की युक्ति को आज की कड़ी उपपत्ति में पूरा करता है; माधव चाप की लंबाई से चलते हैं, लाइब्निज़ क्षेत्रफल से। सीमा का विचार सहज रूप में था, यह आलोचना भी उद्धृत है।",
+  "upyog": "क-1.03"
+ },
+ "स-1.76": {
+  "head": "OpenStax, \"Calculus, Volume 2\"",
+  "prakar": "पाठ्यपुस्तक (अमेरिका, मुक्त)",
+  "kahan": "https://github.com/openstax/osbooks-calculus-bundle , फ़ाइल modules/m53747/index.cnxml (सार्वजनिक पृष्ठ: https://openstax.org/details/books/calculus-volume-2)",
+  "sthiti": "अंश पढ़ा (खंड \"Ratio and Root Tests\" का भाग \"Series Converging to π and 1/π\")",
+  "kya": "π की श्रेणी \"ग्रेगरी और लाइब्निज़\" के नाम से; केरल या माधव का नाम नहीं, जबकि उसी अनुच्छेद में रामानुजन को पूरा श्रेय है।",
+  "uddharan": "\"was discovered by Gregory and Leibniz in the late 1600s\"",
+  "upyog": "क-1.03"
+ },
+ "स-1.77": {
+  "head": "V. N. Krishnachandran, \"On Mādhava and his correction terms for the Mādhava-Leibniz series for π\", arXiv:2405.11134, 2024",
+  "prakar": "शोध पत्र (प्रीप्रिंट)",
+  "kahan": "https://arxiv.org/abs/2405.11134",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "अन्त्य-संस्कार के तीनों रूप शेषफल के अनंत भिन्न (continued fraction) के पहले तीन अभिसारी हैं; तीसरे की युक्ति ग्रंथों में नहीं मिलती।",
+  "uddharan": "\"This series was later rediscovered in Europe by Leibniz\"",
+  "upyog": "क-1.03, ख-1.05"
+ },
+ "स-1.78": {
+  "head": "A. Sharaf Ali, S. Pavlov, K. Yordzhev, \"The mathematics in middle-aged Arab caliphate and its application to contemporary teaching in high schools\", arXiv:1601.03995",
+  "prakar": "शोध पत्र (प्रीप्रिंट, परिचयात्मक)",
+  "kahan": "https://arxiv.org/abs/1601.03995",
+  "sthiti": "अंश पढ़ा (पृष्ठ 4-6)",
+  "kya": "इब्न अल-हैसम का वह संबंध जिससे एक घात का जोड़ अगली घात से जुड़ता है; अल-करजी और अल-समवाल का पास्कल-त्रिकोण।",
+  "upyog": "क-1.03, क-1.07"
+ },
+ "स-1.79": {
+  "head": "NCERT, \"Mathematics\", कक्षा 12, भाग 1",
+  "prakar": "पाठ्यपुस्तक",
+  "kahan": "https://archive.org/details/ncert-lemh1",
+  "sthiti": "अंश पढ़ा (अध्याय 2 के अंत का \"Historical Note\", छपा पृष्ठ 54; पूरी फ़ाइल में माधव, नीलकण्ठ, Yuktibhasa शब्दों की खोज)",
+  "kya": "युक्तिभाषा का नाम केवल sin(A+B) की उपपत्ति के लिए है; उसकी अनंत श्रेणियों की बात नहीं। माधव और नीलकण्ठ के नाम पुस्तक में नहीं मिले।",
+  "uddharan": "\"A sixteenth century Malayalam work Yuktibhasa … contains a proof for the expansion of sin (A + B).\"",
+  "upyog": "क-1.03"
+ },
+ "स-1.80": {
+  "head": "S. N. Sen, \"Scientific Works in Sanskrit, Translated into Foreign Languages and Vice-versa in the 18th and 19th Century A.D.\", Indian Journal of History of Science 7(1), 1972, 44-70",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol07_1_5_SNSen.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "लेख पृ. 44-57 पूरा पढ़ा; पीछे की ग्रंथ-तालिका OCR में पढ़ने योग्य नहीं थी। 8वीं शताब्दी के अरबी अनुवाद, अल-ख़्वारिज़्मी से अडेलार्ड तक की कड़ी; मध्यकाल के उत्तरार्ध में संपर्क का टूटना; 1687 में ला लूबेर की लाई पहली खगोल-पांडुलिपि; मलाबार के हांक्सलेडेन का 1699 का अप्रकाशित संस्कृत व्याकरण।",
+  "uddharan": "\"During later medieval periods such contacts ceased, and cases of such activities also became few and far between.\"",
+  "upyog": "क-1.02, क-1.03, क-1.05"
+ },
+ "स-1.81": {
+  "head": "C. K. Raju, \"Cultural Foundations of Mathematics: The Nature of Mathematical Proof and the Transmission of the Calculus from India to Europe in the 16th c. CE\", Pearson Longman, 2007",
+  "prakar": "पुस्तक",
+  "kahan": "https://archive.org/details/culturalfoundati0000raju",
+  "sthiti": "नहीं खुला",
+  "kya": "केवल सूची का पन्ना खुला, पुस्तक का पाठ नहीं। इसका तर्क हमने समीक्षा [स-1.70] से जाना; इस पर कोई निष्कर्ष नहीं टिका है।",
+  "upyog": "क-1.03"
+ },
+ "स-1.82": {
+  "head": "V. J. Katz, \"Ideas of Calculus in Islam and India\", Mathematics Magazine 68(3), 1995, 163-174",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://doi.org/10.1080/0025570x.1995.11996307",
+  "sthiti": "नहीं खुला",
+  "kya": "इब्न अल-हैसम के घात-योग और केरल की तुलना पर मानक लेख। खुली प्रति नहीं मिली; पढ़ने योग्य स्रोतों की सूची में रखा गया है।",
+  "upyog": "क-1.03"
+ },
+ "स-1.83": {
+  "head": "H. Suter, \"Die Abhandlung über die Ausmessung des Paraboloides von el-Ḥasan b. el-Ḥasan b. el-Haitham\", Bibliotheca Mathematica (3) 12, 1911-12",
+  "prakar": "मूल अरबी ग्रंथ का जर्मन अनुवाद",
+  "kahan": "archive.org पर शीर्षक और पत्रिका से खोजा",
+  "sthiti": "नहीं खुला",
+  "kya": "घातों के जोड़ का इब्न अल-हैसम वाला नियम इसी में है। हम तक केवल बाद के तीन लेखों [स-1.56, स-1.74, स-1.78] से पहुँचा।",
+  "upyog": "क-1.03"
+ },
+ "स-1.84": {
+  "head": "N. Handa, P. Taneja, \"Methods of Interpolation in Indian Astronomy\", Indian Journal of History of Science 49(3), 2014, 251-259",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol49_3_3_NHanda.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ब्रह्मगुप्त के बराबर और असमान खण्डों के नियम, भास्कर द्वितीय का रूप, तुलना की तालिका। कमज़ोर स्रोत: कुछ हवाले विकिपीडिया के हैं, और \"इतिहास में पहली बार\" वाला वाक्य चीन (600) के कारण ग़लत है।",
+  "uddharan": "\"for the first time in the history of mathematics\"",
+  "upyog": "क-1.05"
+ },
+ "स-1.85": {
+  "head": "R. C. Gupta, \"Munīśvara's Modification of Brahmagupta's Rule for Second Order Interpolation\", Indian Journal of History of Science 14(1), 1979",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol14_1_5_RCGupta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ब्रह्मगुप्त का नियम दूसरे अंतर तक न्यूटन-स्टर्लिंग सूत्र के बराबर; मुनीश्वर (1646) का बार-बार दोहराने वाला रूप; 24° का उदाहरण।",
+  "upyog": "क-1.05"
+ },
+ "स-1.86": {
+  "head": "V. M. Mallayya, \"Sines and Interpolation in India\", Indian Journal of History of Science 47(4), 2012, 737-770",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_10_Malaya.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "आर्यभट से माधव तक ज्या-सारणियाँ; ध्यानग्रहोपदेश और खण्डखाद्यक का नियम; गोविन्दस्वामिन्, वटेश्वर (904, 96 ज्याएँ), भास्कर द्वितीय, गणेश, परमेश्वर के रूप।",
+  "uddharan": "\"exactly the Newton-Stirling's interpolation formula up to second order term\"",
+  "upyog": "क-1.05, क-1.19"
+ },
+ "स-1.87": {
+  "head": "Qu Anjing, \"The Third Approach to the History of Mathematics in China\", ICM 2002, खंड 3; arXiv math/0305024",
+  "prakar": "शोध पत्र (सम्मेलन कार्यवाही)",
+  "kahan": "https://arxiv.org/abs/math/0305024",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "लियू झुओ, हुआंगजी ली (600): बराबर खण्डों का दूसरे अंतर वाला सूत्र; यी-शिंग, दायान ली (724): असमान खण्डों का सूत्र; आधुनिक पहचान याबूती (1944) और ली यान (1957) से। भारत की बात नहीं है।",
+  "upyog": "क-1.05"
+ },
+ "स-1.88": {
+  "head": "J. Hill Williams (अनु.), \"Briggs's Method of Interpolation; being a translation of the 13th chapter and part of the 12th of the preface to the Arithmetica Logarithmica\", Journal of the Institute of Actuaries 14, 1868",
+  "prakar": "मूल यूरोपीय ग्रंथ (1624) का अनुवाद",
+  "kahan": "https://archive.org/details/jstor-41135143",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "दूसरे अंतर बराबर न हों तो दोनों का आधा जोड़; पाँच भाग करने की विधि 20वें अंतर तक; ज्या के दूसरे, चौथे, छठे और आठवें अंतर ज्या के अनुपात में। भारत या अरब का नाम नहीं।",
+  "uddharan": "\"For the Sines and their Second, Fourth, Sixth, and Eighth differences are always proportional\"",
+  "upyog": "क-1.05, क-1.19"
+ },
+ "स-1.89": {
+  "head": "B. Datta, A. N. Singh (संशोधन K. S. Shukla), \"Hindu Trigonometry\", Indian Journal of History of Science 18(1), 1983, 39-108",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol18_1_5_BDatta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ज्या शब्द की यात्रा; सूर्यसिद्धान्त 2.15-16 और आर्यभटीय 2.12 के दो पाठ (परमेश्वर; प्रभाकर आदि); देलाम्ब्र (1817) का लंबा उद्धरण; ब्रह्मगुप्त, मञ्जुल, वटेश्वर, गोविन्दस्वामिन्, भास्कर द्वितीय (कारण सहित) और कमलाकर तक अंतर्वेशन की पूरी परंपरा।",
+  "uddharan": "\"Aryabhata I does not appear to have used this formula consistently to calculate the whole table.\"",
+  "upyog": "क-1.02, क-1.05, क-1.19"
+ },
+ "स-1.90": {
+  "head": "M. Folkerts, D. Launert, A. Thom, \"Jost Bürgi's Method for Calculating Sines\", Historia Mathematica 43, 2016; arXiv 1510.03180",
+  "prakar": "शोध पत्र (समीक्षित), मूल 1592 पांडुलिपि पर",
+  "kahan": "https://arxiv.org/abs/1510.03180",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ब्युर्गी की Fundamentum Astronomiae (22 जुलाई 1592 को सम्राट को दी गई): दूसरे अंतर से बार-बार जोड़कर सारी ज्याएँ; टॉलेमी की विधि का सार; भारत → अरब → टोलेडो ज्या-सारणी की कड़ी (त्रिज्या 150)। आर्यभट के अंतर-नियम का नाम नहीं।",
+  "uddharan": "\"All procedures … described so far are based in principle on the method which Ptolemy had presented\"",
+  "upyog": "क-1.02, क-1.05, क-1.19"
+ },
+ "स-1.91": {
+  "head": "J. Playfair, \"Observations on the Trigonometrical Tables of the Brahmins\", Transactions of the Royal Society of Edinburgh 4, 1798, 83-106 (6 अप्रैल 1795 को पढ़ा)",
+  "prakar": "मूल यूरोपीय लेख",
+  "kahan": "https://archive.org/details/transactionsofro04murr",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "सूर्यसिद्धान्त की ज्या-सारणी का नियम विएत के प्रमेय के बराबर; टॉलेमी और अरबों में नहीं मिला। भूलें: सूर्यसिद्धान्त को लगभग 2000 ई.पू. का मानना, और सब मान आधी कला के भीतर कहना।",
+  "uddharan": "\"this property of the table of sines, which has been so long known in the East, was not observed by the mathematicians of Europe till about two hundred years ago\"",
+  "upyog": "क-1.02, क-1.19"
+ },
+ "स-1.92": {
+  "head": "R. C. Gupta, \"Fractional Parts of Āryabhaṭa's Sines and Certain Rules found in Govindasvāmi's Bhāṣya on the Mahābhāskarīya\", Indian Journal of History of Science 6(1), 1971, 51-59",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol06_1_5_RCGupta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "24 ज्या-अंतरों की पूरी तालिका; गोविन्दस्वामिन् (लगभग 800-850) के सूक्ष्म मान और दूसरे क्रम का अंतर्वेशन।",
+  "upyog": "क-1.05, क-1.19"
+ },
+ "स-1.93": {
+  "head": "ब्रह्मगुप्त, \"खण्डखाद्यक\", चतुर्वेद पृथूदक की टीका सहित, सं. P. C. Sengupta, कलकत्ता विश्वविद्यालय, 1941",
+  "prakar": "मूल ग्रंथ और टीका",
+  "kahan": "https://archive.org/details/dli.calcutta.10628",
+  "sthiti": "अंश पढ़ा (उत्तर भाग, अध्याय 9 का ज्या-संस्कार वाला भाग और भूमिका)",
+  "kya": "श्लोक 9.8 और उस पर पृथूदक की शब्द-शब्द टीका, उदाहरण सहित; 9.12-13 केवल भट्टोत्पल के पाठ से; संपादन बर्लिन, कलकत्ता और डेक्कन कॉलेज की तीन प्रतियों से, जिनकी भूलें एक जैसी हैं।",
+  "upyog": "क-1.05"
+ },
+ "स-1.94": {
+  "head": "P. C. Sengupta (अनु.), \"The Khaṇḍakhādyaka, an Astronomical Treatise of Brahmagupta\", कलकत्ता विश्वविद्यालय, 1934",
+  "prakar": "अनुवाद और टिप्पणी",
+  "kahan": "https://archive.org/details/dli.calcutta.10407",
+  "sthiti": "अंश पढ़ा (भूमिका xx-xxviii; पृ. 137, 141-146)",
+  "kya": "9.8 का अनुवाद और 57° का उदाहरण; भट्टोत्पल के पाठ पर संदेह; पहली आधुनिक व्याख्या इसी लेखक ने 1931 में छापी थी। \"इतिहास में पहले व्यक्ति\" वाला दावा चीन के कारण अब नहीं टिकता।",
+  "uddharan": "\"Bhattotpala's text is also unreliable\"",
+  "upyog": "क-1.05"
+ },
+ "स-1.95": {
+  "head": "भास्कर प्रथम, \"महाभास्करीय\", गोविन्दस्वामिन् का भाष्य और परमेश्वर की सिद्धान्तदीपिका, सं. T. S. Kuppanna Shastri, मद्रास, 1957",
+  "prakar": "मूल ग्रंथ और टीकाएँ",
+  "kahan": "https://archive.org/details/hDJj_mahabhaskariya-of-bhaskaracharya-with-bhashya-of-govinda-swami-and-siddhanta-dip",
+  "sthiti": "अंश पढ़ा (4.22 पर भाष्य और दीपिका, पृ. 201-202)",
+  "kya": "गोविन्दस्वामिन् का दूसरे अंतर वाला नियम (गच्छद्यातगुणान्तराहतवपुः…) और परमेश्वर का सामान्य रूप (चापस्य गतगन्तव्यखण्डसंवर्गताडितात्…)। OCR में कुछ अक्षर संदिग्ध।",
+  "upyog": "क-1.05"
+ },
+ "स-1.96": {
+  "head": "वटेश्वर, \"वटेश्वरसिद्धान्त\" (904), सं. K. S. Shukla, INSA",
+  "prakar": "मूल ग्रंथ",
+  "kahan": "https://archive.org/details/VatesvaraSiddhantaSanskritText",
+  "sthiti": "अंश पढ़ा (स्फुटगत्यधिकार 1.63-73)",
+  "kya": "दूसरे अंतर के कई बराबर नियम; ज्या निकालने और उलटा चाप निकालने, दोनों के लिए। OCR में कुछ अक्षर संदिग्ध।",
+  "upyog": "क-1.05"
+ },
+ "स-1.97": {
+  "head": "J. Needham, \"Science and Civilisation in China\", खंड 3, Cambridge, 1959",
+  "prakar": "मानक इतिहास ग्रंथ",
+  "kahan": "https://archive.org/details/science-and-civilisation-in-china-vol.-3-mathematics-and-the-sciences-of-the-hea",
+  "sthiti": "अंश पढ़ा (पृ. 12, 26, 33-34, 90-91, 108-109, 119-120, 123-125, 146-148, 175, 202-203, 394, शून्य-स्थानमान वाले पन्ने और ग्रंथ-सूची में 新唐書 की प्रविष्टि)",
+  "kya": "लियू झुओ (604) और ली शुन-फेंग के पंचांगों में अंतर-विधि; 718 में गौतम सिद्धार्थ का भारतीय पंचांग और ज्या-सारणी का चीनी अनुवाद, जो वहाँ टिका नहीं; बाबिल की सीधी सारणियाँ।",
+  "uddharan": "\"A thorough study of the method of finite differences as used by the medieval Chinese astronomers is much needed\"",
+  "upyog": "क-1.02, क-1.05, क-1.12, क-1.15, क-1.19, ख-1.01, रिपोर्ट खंड 4 (प-1.51)"
+ },
+ "स-1.98": {
+  "head": "E. T. Whittaker, G. Robinson, \"The Calculus of Observations\", Blackie, 1924",
+  "prakar": "पाठ्यपुस्तक",
+  "kahan": "https://archive.org/details/calculusofobserv031400mbp",
+  "sthiti": "अंश पढ़ा (§1, §8, §23, §41)",
+  "kya": "अंतर्वेशन के नामों का इतिहास: ग्रेगरी 1670, न्यूटन, स्टर्लिंग; ब्रह्मगुप्त का नाम नहीं। पर अंक-दर-अंक वर्गमूल और घनमूल की विधि को भारत का, अरबों के रास्ते यूरोप पहुँचा, लिखता है।",
+  "uddharan": "\"This formula, which was first given by Newton, was afterwards studied by Stirling and is called the Newton-Stirling formula\"",
+  "upyog": "क-1.02, क-1.05"
+ },
+ "स-1.99": {
+  "head": "J. V. Pepper, \"Thomas Harriot and the great mathematical tradition\", R. Fox (सं.), \"Thomas Harriot and His World\", 2012",
+  "prakar": "पुस्तक का अध्याय",
+  "kahan": "https://archive.org/details/0110-thomas-harriot-and-his-world-mathematics-exploration-and-natural-philosophy",
+  "sthiti": "अंश पढ़ा (अंतर्वेशन और द्विआधारी वाले पन्ने)",
+  "kya": "हैरियट (मृत्यु 1621) की पांडुलिपियों में अंतरों से सारणी बनाना, जो ब्रिग्स, ग्रेगरी और न्यूटन से पहले है; और लाइब्निज़ से पहले द्विआधारी अंकगणित के उदाहरण। मूल पांडुलिपि हमने नहीं देखी।",
+  "uddharan": "\"Most sources locate the origin of this in an explicit sense in Leibniz, but again Harriot is the forerunner\"",
+  "upyog": "क-1.05, क-1.08"
+ },
+ "स-1.100": {
+  "head": "B. N. Narahari Achar, \"Āryabhaṭa and the Table of Rsines\", Indian Journal of History of Science 37(2), 2002, 95-99",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol37_2_1_BNNAchar.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "टूमर (1973) के \"हिप्पार्कस से आई सारणी\" वाले मत का खंडन; हायाशी (1997) के हल का सार।",
+  "upyog": "क-1.19"
+ },
+ "स-1.101": {
+  "head": "A. K. Bag, \"A Note on the Sine Table in Ancient India\", Indian Journal of History of Science 7(1), 1972, 71-74",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol07_1_6_Notes_AKBag.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "वराहमिहिर की 24 ज्याएँ (त्रिज्या 120) टॉलेमी की आधी जीवाओं से लगभग विकला तक मिलती हैं: यूनानी संपर्क के पक्ष का सबसे मज़बूत तर्क।",
+  "upyog": "क-1.19"
+ },
+ "स-1.102": {
+  "head": "V. A. Singh, A. Kumar, \"Aryabhata and the Construction of the First Trigonometric Table\", arXiv 2309.13577, 2023",
+  "prakar": "शोध-पूर्व लेख (समीक्षित नहीं)",
+  "kahan": "https://arxiv.org/abs/2309.13577",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "आर्यभटीय 2.12 को आधुनिक finite difference और सरल आवर्त गति से जोड़ता है। सारणी के अंतिम पाँच मान ग्रंथ से एक-एक अलग छपे हैं, इसलिए सावधानी चाहिए।",
+  "upyog": "क-1.19"
+ },
+ "स-1.103": {
+  "head": "SciPy का स्रोत कोड (scipy/interpolate), और \"Fundamentals of Numerical Computation\" (मुक्त पाठ्यपुस्तक)",
+  "prakar": "आज का सॉफ़्टवेयर और पाठ्यपुस्तक",
+  "kahan": "https://github.com/scipy/scipy , https://github.com/fncbook/fnc",
+  "sthiti": "अंश पढ़ा (अंतर्वेशन वाले भाग)",
+  "kya": "बीच का मान निकालने की विधियाँ न्यूटन और लाग्रांज के नाम से; भारत या चीन का नाम नहीं।",
+  "upyog": "क-1.05"
+ },
+ "स-1.104": {
+  "head": "E. S. Kennedy, \"The Motivation of al-Bīrūnī's Second Order Interpolation Scheme\", 1978",
+  "prakar": "सम्मेलन लेख",
+  "kahan": "archive.org और Crossref पर शीर्षक से खोजा, प्रति नहीं मिली",
+  "sthiti": "नहीं खुला",
+  "kya": "केवल खोज-सार से पता है कि अल-बीरूनी की विधि ब्रह्मगुप्त से अलग थी। इस पर कोई निष्कर्ष नहीं टिका है।",
+  "upyog": "क-1.05"
+ },
+ "स-1.105": {
+  "head": "R. Rashed, \"Al-Samawʾal, al-Bīrūnī et Brahmagupta: les méthodes d'interpolation\", Arabic Sciences and Philosophy 1(1), 1991, 101-160",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://doi.org/10.1017/S0957423900001430",
+  "sthiti": "नहीं खुला",
+  "kya": "अरब जगत में ब्रह्मगुप्त की विधि पहुँची या नहीं, इस पर सबसे सीधा लेख। Crossref में केवल सूची-विवरण खुला। यह हमारी सबसे ज़रूरी अधूरी पढ़ाई है।",
+  "upyog": "क-1.05"
+ },
+ "स-1.106": {
+  "head": "Y. Mikami, \"The Development of Mathematics in China and Japan\", Teubner, 1913",
+  "prakar": "मानक इतिहास ग्रंथ",
+  "kahan": "https://archive.org/details/DevelopmentOfMat01MikaUMic",
+  "sthiti": "अंश पढ़ा (पृ. 20-21, 57-61, 89, 103-106)",
+  "kya": "थांग दरबार के भारतीय ज्योतिषी; 733 का आरोप कि यी-शिंग का पंचांग भारतीय पंचांग की नक़ल है, और वेधशाला की जाँच जिसमें आरोप नहीं टिका; 0 का चिह्न चीन में 13वीं शताब्दी से।",
+  "upyog": "क-1.02, क-1.05, क-1.15"
+ },
+ "स-1.107": {
+  "head": "V. A. Singh, \"India and the Calculus of Trigonometric Functions\", arXiv 2304.03684, 2023",
+  "prakar": "शोध-पूर्व लेख (समीक्षित नहीं)",
+  "kahan": "https://arxiv.org/abs/2304.03684",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "भास्कर द्वितीय की तात्कालिक गति को \"calculus\" कहने पर संशय: वे कोण के छोटे पर सीमित अंतर सोच रहे थे, समय के नहीं।",
+  "uddharan": "\"pre-Calculus or proto-Calculus at best\"",
+  "upyog": "open-questions.md (प-1.07, तात्कालिक गति; मामला नहीं लिखा गया)"
+ },
+ "स-1.108": {
+  "head": "F. Viète, \"Ad angularium sectionum analyticen theoremata\", सं. Alexander Anderson, Paris, 1615",
+  "prakar": "मूल यूरोपीय ग्रंथ (लातीनी)",
+  "kahan": "https://archive.org/details/bub_gb_q58_zsoFgzIC",
+  "sthiti": "अंश पढ़ा (प्रमेय 1 से 4)",
+  "kya": "प्रमेय 4: बराबर चापों की जीवाओं में सबसे छोटी का अगली से वही अनुपात जो किसी भी जीवा का अपनी दोनों पड़ोसियों के जोड़ से; यही आर्यभट-सूर्यसिद्धान्त के अंतर-नियम का दूसरा रूप है।",
+  "upyog": "क-1.19"
+ },
+ "स-1.109": {
+  "head": "सूर्यसिद्धान्त (GRETIL पाठ) और E. Burgess (अनु.), \"Translation of the Sûrya-Siddhânta\", Journal of the American Oriental Society 6, 1860",
+  "prakar": "मूल ग्रंथ और अनुवाद",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror (पाठ), https://archive.org/details/jstor-592174 (अनुवाद)",
+  "sthiti": "अंश पढ़ा (2.15-27 और टिप्पणी, पृ. 196-203; अध्याय 1 पर टिप्पणी: \"लिप्ता\" शब्द यूनानी से, और रोमक-नगर वाला श्लोक, पृ. 145-159 के आसपास)",
+  "kya": "ज्या-सारणी बनाने का नियम; देलाम्ब्र के आधार पर टिप्पणी कि ठीक भाजक 233.5 है, 225 नहीं, और हिंदुओं ने इसे शायद सारणी देखकर जाना।",
+  "uddharan": "\"probably known to the Hindus only by observation\"",
+  "upyog": "क-1.19, रिपोर्ट खंड 4 (प-1.51)"
+ },
+ "स-1.110": {
+  "head": "L. Gauckler, E. Hairer, C. Lubich, \"Dynamics, Numerical Analysis, and Some Geometry\", arXiv 1710.03946, 2017",
+  "prakar": "शोध पत्र (सम्मेलन कार्यवाही)",
+  "kahan": "https://arxiv.org/abs/1710.03946",
+  "sthiti": "अंश पढ़ा (§2)",
+  "kya": "Störmer (1907) और Verlet (1967) की विधि आज अणु-गति की गणना का मानक सूत्र; न्यूटन के Principia से संबंध।",
+  "uddharan": "\"The standard integrator of molecular dynamics, introduced to the field by Verlet in 1967 and used ever since\"",
+  "upyog": "क-1.19"
+ },
+ "स-1.111": {
+  "head": "W. E. Clark (अनु.), \"The Āryabhaṭīya of Āryabhaṭa\", University of Chicago Press, 1930",
+  "prakar": "अनुवाद",
+  "kahan": "https://archive.org/details/TheAryabhatiyaOfAryabhata",
+  "sthiti": "अंश पढ़ा (गीतिकापाद 1 और उस पर टिप्पणी, पृ. 9-11; गणितपाद, पृ. 21-50)",
+  "kya": "2.12 का अनुवाद; टिप्पणी कि नियम को कड़ाई से चलाने पर सारणी से थोड़े अंतर आते हैं; 2.10 का π; 2.2 के स्थान-नाम।",
+  "upyog": "क-1.02, क-1.12, क-1.19, ख-1.02"
+ },
+ "स-1.112": {
+  "head": "T. Hayashi, \"Āryabhaṭa's Rule and Table for Sine-Differences\", Historia Mathematica 24(4), 1997, 396-406",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://doi.org/10.1006/hmat.1997.2160",
+  "sthiti": "नहीं खुला",
+  "kya": "2.12 और सारणी पर आज का मानक लेख। हम तक केवल [स-1.100] के सार से पहुँचा।",
+  "upyog": "क-1.19"
+ },
+ "स-1.113": {
+  "head": "OpenStax, \"Calculus, Volume 3\"",
+  "prakar": "पाठ्यपुस्तक (अमेरिका, मुक्त)",
+  "kahan": "https://github.com/openstax/osbooks-calculus-bundle , फ़ाइल modules/m54044/index.cnxml",
+  "sthiti": "अंश पढ़ा (Applications: Simple Harmonic Motion)",
+  "kya": "सरल आवर्त गति का दूसरे अवकलज वाला समीकरण; इतिहास या भारत का नाम नहीं।",
+  "upyog": "क-1.19"
+ },
+ "स-1.114": {
+  "head": "आर्यभटीय, भास्कर प्रथम के भाष्य (629) सहित, GRETIL पाठ (सं. K. S. Shukla, INSA 1976 पर आधारित)",
+  "prakar": "मूल ग्रंथ और टीका",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror (फ़ाइल sa_AryabhaTa-AryabhaTIya-comm)",
+  "sthiti": "अंश पढ़ा (गणितपाद 1-12, 17, 21-22, 32-33 और उन पर भाष्य; 17 पर भाष्य के उदाहरण, बाँस वाला प्रश्न सहित)",
+  "kya": "2.12 पर प्रभाकर की व्याख्या अंकों सहित और भास्कर प्रथम की असहमति (\"अनर्थकम्\"); स्थान-नाम और कुट्टक के भाष्य।",
+  "upyog": "क-1.02, क-1.12, क-1.19, ख-1.02, क-1.03, रिपोर्ट खंड 4 (प-1.51)"
+ },
+ "स-1.115": {
+  "head": "NCERT, \"Mathematics\", कक्षा 10",
+  "prakar": "पाठ्यपुस्तक (भारत)",
+  "kahan": "https://archive.org/details/ncert-jemh1",
+  "sthiti": "अंश पढ़ा (अध्याय 1 का \"Euclid’s division algorithm\"; त्रिकोणमिति का ऐतिहासिक भाग; π और बौधायन वाले अंश)",
+  "kya": "ज्या (sine) का आज वाला रूप आर्यभटीय से; ज्या → जीवा → jaib → sinus की कथा।",
+  "uddharan": "\"The first use of the idea of 'sine' in the way we use it today was in the work Aryabhatiyam by Aryabhata, in A.D. 500.\"",
+  "upyog": "क-1.12, क-1.19, ख-1.01, ख-1.02"
+ },
+ "स-1.116": {
+  "head": "सेवेरस सेबोख़्त, \"Letter to Basil of Cyprus\" (662), अनु. Daniel Knister, 2022",
+  "prakar": "मूल सीरियाई पत्र का अंग्रेज़ी अनुवाद",
+  "kahan": "https://archive.org/details/severus-sebokht-letter-to-basil-662-2022",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "पत्र की अपनी तिथि \"यूनानियों का वर्ष 973\" (661/662)। भारतीयों की गणना और नौ चिह्नों की प्रशंसा; उद्देश्य यूनानी घमंड का उत्तर देना। शून्य का नाम नहीं।",
+  "uddharan": "\"… calculations which surpass description — but I speak of the nine characters.\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.117": {
+  "head": "अल-ख्वारिज़्मी, \"Algoritmi de numero Indorum\" (मूल अरबी लगभग 820; लैटिन 12वीं शताब्दी), सं. B. Boncompagni, रोम 1857",
+  "prakar": "मूल लैटिन अनुवाद (अरबी मूल खोया हुआ)",
+  "kahan": "https://archive.org/details/bub_gb_Jyat9f1pSIYC",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "नौ अंक और शून्य का छोटा वृत्त भारतीयों के नाम से; गुणा, भाग, भिन्न (60 वाली भी भारतीयों के नाम से); नौ निकालने की जाँच (बिना किसी नाम के)। पाठ भिन्नों पर टूट जाता है, इसलिए वर्गमूल का वादा किया अध्याय नहीं मिलता।",
+  "uddharan": "\"posuerunt in ea circulum paruulum in similitudine .o. litere\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.118": {
+  "head": "\"Ioannis Hispalensis liber algorismi de pratica arismetrice\" (12वीं शताब्दी), सं. B. Boncompagni, रोम 1857",
+  "prakar": "मूल लैटिन ग्रंथ",
+  "kahan": "https://archive.org/details/bub_gb_g01ZPE4mLWUC",
+  "sthiti": "अंश पढ़ा (प्रस्तावना, भिन्न, वर्गमूल, नौ की जाँच)",
+  "kya": "प्रस्तावना में भारतीयों का नाम; वर्गमूल का अंक-दर-अंक नियम: दुगुना मूल पंक्ति में, अंत में आधा; नौ से जाँच। लेखक का नाम विवादित है (स-1.122)।",
+  "uddharan": "\"Deinde dimidia duplatas differentias, et qui remanserit numerus, erit radix suprapositi numeri.\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.119": {
+  "head": "F. Woepcke, \"Mémoire sur la propagation des chiffres indiens\", पेरिस 1863",
+  "prakar": "शोध ग्रंथ (फ़्रांसीसी), अरबी मूल के अनुवाद सहित",
+  "kahan": "https://archive.org/details/mmoiresurlaprop00woepgoog",
+  "sthiti": "अंश पढ़ा (पृ. 158-173: अल-नसवी और इब्न सीना)",
+  "kya": "अल-नसवी (11वीं शताब्दी) की \"भारतीय गणना\" वाली पुस्तक के अध्याय: नौ चिह्न, गुणा-भाग, वर्गमूल, घनमूल, भिन्न लिखने का \"भारतीय ढंग\"; इब्न सीना की नौ वाली जाँच।",
+  "uddharan": "\"De la manière d'écrire les fractions à la façon indienne.\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.120": {
+  "head": "R. C. Gupta, \"Spread and Triumph of Indian Numerals\", Indian Journal of History of Science 18(1), 1983, 23-38",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol18_1_4_RCGupta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "अंकों की यात्रा की तिथियाँ: कम्बोडिया और सुमात्रा 683-684, चीन 718, बगदाद 755-775, मिस्र 873, स्पेन 976 और 992, फिबोनाची 1202, प्लानूडीज़ (लगभग 1300) का भारतीय नाम, फ़्लोरेंस का प्रतिबंध 1299।",
+  "upyog": "क-1.02"
+ },
+ "स-1.121": {
+  "head": "D. Howell, \"Carbon dating the Bakhshali manuscript\" (प्रेस वक्तव्य), Bodleian Libraries, 3 जुलाई 2017",
+  "prakar": "संस्था की रिपोर्ट (समीक्षित नहीं)",
+  "kahan": "https://archive.org/details/bakhshali-carbon-dating-report",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "तीन पन्नों की छाल की तिथियाँ: 224-383, 680-868, 885-993। लिखावट की तिथि नहीं। शून्य का बिंदु ख़ाली जगह का चिह्न है, अपने में संख्या नहीं।",
+  "uddharan": "\"not yet a number in its own right\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.122": {
+  "head": "D. E. Smith, L. C. Karpinski, \"The Hindu-Arabic Numerals\", Ginn, 1911",
+  "prakar": "शोध ग्रंथ",
+  "kahan": "https://archive.org/details/hinduarabicnumer00smit",
+  "sthiti": "अंश पढ़ा (अध्याय III, IV और VI पूरे; VII और VIII के अंश)",
+  "kya": "भारतीय मूल के पक्ष और विपक्ष के सारे तर्क; शून्य; बगदाद 773; यूरोप की सबसे पुरानी तिथि वाली पांडुलिपि, स्पेन 976, और 992 की प्रति जिसमें भारत का नाम है।",
+  "uddharan": "\"Scire debemus in Indos subtilissimum ingenium habere …\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.123": {
+  "head": "B. Datta, A. N. Singh, \"History of Hindu Mathematics: A Source Book\", भाग 1, 1935 (एक खंड में पुनर्मुद्रण 1962)",
+  "prakar": "शोध ग्रंथ",
+  "kahan": "https://archive.org/details/history-of-hindu-mathematics-1-bibhutibhusan-datta-avadesh-narayan-singh",
+  "sthiti": "अंश पढ़ा (पृ. 38-52, 73-104, 169-191, 238-246)",
+  "kya": "स्थानमान वाले तिथि-सहित शिलालेखों की सूची; शून्य-चिह्न; वर्गमूल, घनमूल, नौ की जाँच और भिन्न के भारतीय नियम। \"ईसा पूर्व 200\" वाला निष्कर्ष अनुमान पर टिका है, इसलिए नहीं लिया।",
+  "upyog": "क-1.02"
+ },
+ "स-1.124": {
+  "head": "E. Hultzsch, \"The two inscriptions of the Vaillabhattasvamin temple at Gwalior\", Epigraphia Indica I, 1892, 154-162",
+  "prakar": "शिलालेख का मूल पाठ और अनुवाद",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.69993",
+  "sthiti": "अंश पढ़ा (भूमिका और अनुवाद)",
+  "kya": "विक्रम संवत् 933 (876 ई.): 270, 187 और 50 शब्दों में भी, अंकों में भी; शून्य का छोटा वृत्त।",
+  "uddharan": "\"two hundred and seventy royal hastas — hasta 270 — in length\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.125": {
+  "head": "G. R. Kaye, \"Indian Mathematics\", Calcutta 1915",
+  "prakar": "शोध पुस्तक (भारतीय दावों का सबसे तीखा आलोचक)",
+  "kahan": "https://archive.org/details/indianmathematic00kayerich",
+  "sthiti": "अंश पढ़ा (पृ. 27-34)",
+  "kya": "विरोधी पक्ष: 595 के ताम्रपत्र पर संदेह, सेबोख़्त पर अविश्वास, hindasī का अर्थ \"भारतीय\" नहीं, नौ की जाँच भारत की नहीं।",
+  "uddharan": "\"no sound evidence of the employment in India of a place-value system earlier than about the ninth century\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.126": {
+  "head": "\"The Algebra of Mohammed ben Musa\", सं. और अनु. Frederic Rosen, लंदन 1831",
+  "prakar": "मूल अरबी ग्रंथ (लगभग 820) और अंग्रेज़ी अनुवाद",
+  "kahan": "https://archive.org/details/algebraofmohamme00khuwuoft",
+  "sthiti": "अंश पढ़ा (भूमिका; पृ. 21-23 चिह्नों वाले गुणा के नियम; पृ. 71-72; टिप्पणियाँ पृ. 196-200)",
+  "kya": "वृत्त की परिधि के तीन नियम: 3 1/7; √(10 × व्यास²); और \"खगोलविदों\" का 62832/20000। हाशिए की टिप्पणी: यह लगभग है, ठीक मान कोई नहीं जानता।",
+  "uddharan": "\"… multiply the diameter by sixty-two thousand eight hundred and thirty-two and then divide the product by twenty thousand\"",
+  "upyog": "क-1.02, क-1.15, ख-1.02"
+ },
+ "स-1.127": {
+  "head": "आर्यभट (द्वितीय), \"महासिद्धान्त\", सं. सुधाकर द्विवेदी, बनारस 1910",
+  "prakar": "मूल संस्कृत ग्रंथ, संपादक की टीका और भूमिका सहित",
+  "kahan": "https://archive.org/details/mahasiddhantah00ryabuoft",
+  "sthiti": "अंश पढ़ा (भूमिका का संबंधित भाग; अध्याय 18, श्लोक 64-72 और टीका)",
+  "kya": "नौ से जाँच का सबसे पुराना उपलब्ध संस्कृत नियम (18.67-70): गुणा, भाग, वर्ग, घन। पाठ दो OCR प्रतियों से मिलाकर बनाया गया।",
+  "upyog": "क-1.02"
+ },
+ "स-1.128": {
+  "head": "पतञ्जलि, \"योगसूत्र\", व्यासभाष्य सहित (GRETIL)",
+  "prakar": "मूल संस्कृत ग्रंथ (डिजिटल पाठ)",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (सूत्र 3.13 और उसका भाष्य)",
+  "kya": "एक ही रेखा सौ के स्थान में सौ, दस के स्थान में दस, एक के स्थान में एक: स्थानमान की उपमा।",
+  "upyog": "क-1.02"
+ },
+ "स-1.129": {
+  "head": "सुबन्धु, \"वासवदत्ता\" (GRETIL)",
+  "prakar": "मूल संस्कृत काव्य (डिजिटल पाठ)",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (चंद्रोदय का वर्णन)",
+  "kya": "तारे = \"शून्यबिन्दवः\", स्लेट जैसे काले आकाश पर विधाता की खड़िया से बने।",
+  "upyog": "क-1.02"
+ },
+ "स-1.130": {
+  "head": "NCERT, \"Mathematics\", कक्षा 6",
+  "prakar": "पाठ्यपुस्तक (भारत)",
+  "kahan": "https://archive.org/details/ncert-femh1",
+  "sthiti": "अंश पढ़ा (संख्या वाला अध्याय)",
+  "kya": "\"हिंदू-अरबी\" अंक पद्धति का नाम आता है।",
+  "uddharan": "\"We have been using the Hindu-Arabic numeral system so far.\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.131": {
+  "head": "NCERT, \"Mathematics\", कक्षा 8",
+  "prakar": "पाठ्यपुस्तक (भारत)",
+  "kahan": "https://archive.org/details/ncert-hemh1",
+  "sthiti": "अंश पढ़ा (वर्गमूल की भाग विधि)",
+  "kya": "वर्गमूल की \"division method\" पढ़ाई जाती है; विधि कहाँ से आई, यह नहीं लिखा।",
+  "upyog": "क-1.02"
+ },
+ "स-1.132": {
+  "head": "OpenStax, \"Contemporary Mathematics\"",
+  "prakar": "मुक्त पाठ्यपुस्तक (कॉलेज)",
+  "kahan": "https://github.com/openstax/osbooks-contemporary-mathematics",
+  "sthiti": "अंश पढ़ा (शून्य और संख्या पद्धतियों के भाग)",
+  "kya": "\"हिंदू-अरबी\" अंकों की कथा; आर्यभट को स्थानमान, ब्रह्मगुप्त को शून्य के नियम। एक वाक्य (ब्रह्मगुप्त ने 0 का चिह्न चलाया) हमारे पाठ से सिद्ध नहीं होता।",
+  "upyog": "क-1.02, ख-1.01"
+ },
+ "स-1.133": {
+  "head": "अल-मसऊदी, \"Meadows of Gold and Mines of Gems\" (लगभग 943), अनु. A. Sprenger, लंदन 1841",
+  "prakar": "मूल अरबी इतिहास का अंग्रेज़ी अनुवाद",
+  "kahan": "https://archive.org/details/elmasdshistoric00unkngoog",
+  "sthiti": "अंश पढ़ा (पृ. 152-159)",
+  "kya": "सिंद-हिंद, आर्यभट और नौ अंकों का श्रेय भारत को। कथा का रंग भी है (एक पौराणिक राजा का युग)।",
+  "uddharan": "\"They invented the nine figures which form the numeric system of the Hindus.\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.134": {
+  "head": "Sushma Zadoo, \"Critical Study of the Bakhshali Manuscript\", शोध प्रबंध, कश्मीर विश्वविद्यालय, 1992",
+  "prakar": "शोध प्रबंध",
+  "kahan": "https://archive.org/details/criticalstudyofthebakhshalimanuscriptphdthesisuniversityofkashmir1992sushmazadoo",
+  "sthiti": "अंश पढ़ा (चिह्न, भिन्न और शून्य के भाग)",
+  "kya": "बख्शाली में शून्य बिंदु है, अज्ञात राशि भी उसी बिंदु से; भिन्न खाने में ऊपर-नीचे, रेखा के बिना।",
+  "upyog": "क-1.02"
+ },
+ "स-1.135": {
+  "head": "T. Hayashi, \"The Bakhshālī Manuscript\", Groningen/Leiden 1995",
+  "prakar": "शोध ग्रंथ (मूल पाठ का मानक संस्करण)",
+  "kahan": "https://doi.org/10.1163/9789004646643",
+  "sthiti": "नहीं खुला (archive.org की प्रति का पाठ पढ़ने योग्य नहीं)",
+  "kya": "सार भी नहीं पढ़ा; केवल दूसरे स्रोतों से मालूम कि वे पाठ को लगभग 7वीं शताब्दी का मानते हैं।",
+  "upyog": "क-1.02 (किसी निष्कर्ष का आधार नहीं)"
+ },
+ "स-1.136": {
+  "head": "K. Plofker, A. Keller, T. Hayashi, C. Montelle, D. Wujastyk, \"The Bakhshālī Manuscript: A Response to the Bodleian Library's Radiocarbon Dating\", History of Science in South Asia 5(1), 2017",
+  "prakar": "शोध पत्र",
+  "kahan": "https://doi.org/10.18732/h2xt07",
+  "sthiti": "नहीं खुला",
+  "kya": "बोडलियन की तिथियों पर विद्वानों का उत्तर; Crossref में केवल शीर्षक और लेखक देखे।",
+  "upyog": "क-1.02 (किसी निष्कर्ष का आधार नहीं)"
+ },
+ "स-1.137": {
+  "head": "A. S. Saidan, \"The Earliest Extant Arabic Arithmetic: Kitab al-Fusul fi al Hisab al-Hindi of … al-Uqlidisi\", Isis 57(4), 1966",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://doi.org/10.1086/350163",
+  "sthiti": "नहीं खुला",
+  "kya": "952/953 की सबसे पुरानी बची अरबी \"भारतीय गणना\" पुस्तक पर; हमने केवल शीर्षक देखा, तिथि स-1.120 से।",
+  "upyog": "क-1.02 (किसी निष्कर्ष का आधार नहीं)"
+ },
+ "स-1.138": {
+  "head": "L. E. Dickson, \"History of the Theory of Numbers\", खंड 1, Carnegie Institution, Washington, 1919",
+  "prakar": "शोध ग्रंथ (संख्या-सिद्धांत का मानक इतिहास)",
+  "kahan": "https://archive.org/details/historyoftheoryo01dick_1",
+  "sthiti": "अंश पढ़ा (अध्याय XIV \"Methods of factoring\" का आरंभ)",
+  "kya": "गुणनखण्ड की विधियों का इतिहास फ़र्मा के लगभग 1643 के अंश से शुरू होता है; 1638 के पत्र के समय फ़र्मा के पास यह विधि नहीं थी। भारत का नाम नहीं।",
+  "uddharan": "\"Instead of 11 additions, the ordinary method of factoring would require the division by all the numbers from 7 to 44021.\"",
+  "upyog": "क-1.10"
+ },
+ "स-1.139": {
+  "head": "W. Stein, \"Elementary Number Theory: Primes, Congruences, and Secrets\" (Springer 2009 की पुस्तक का मुक्त पाठ, GitHub)",
+  "prakar": "पाठ्यपुस्तक (विश्वविद्यालय)",
+  "kahan": "https://github.com/williamstein/ent",
+  "sthiti": "अंश पढ़ा (RSA वाला भाग \"When p and q are Close\")",
+  "kya": "\"Fermat Factorization Method\": यदि RSA की दो अभाज्य संख्याएँ पास-पास हों तो कुंजी इसी विधि से टूटती है। भारत का नाम नहीं।",
+  "uddharan": "\"it is easy to factor n using a factorization method of Fermat called the Fermat Factorization Method\"",
+  "upyog": "क-1.10"
+ },
+ "स-1.140": {
+  "head": "आपस्तम्ब शुल्बसूत्र, कपर्दिस्वामी के भाष्य और करविन्द की व्याख्या सहित (GRETIL)",
+  "prakar": "मूल संस्कृत ग्रंथ, दो टीकाओं सहित (डिजिटल पाठ)",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (1.4-1.7 और उन पर दोनों टीकाएँ)",
+  "kya": "आयत के कर्ण का सामान्य नियम (1.4), वर्ग का कर्ण दुगुना क्षेत्र (1.5), √2 का \"सविशेष\" मान (1.6)। टीका: 3-4-5 का उदाहरण देकर \"एवं सर्वत्र द्रष्टव्यम्\"; सविशेष का अर्थ \"थोड़े अधिक के साथ\"।",
+  "uddharan": "\"नीवारशूकार्धमात्रमप्यतिरिक्तं भवति\"",
+  "upyog": "ख-1.01"
+ },
+ "स-1.141": {
+  "head": "G. Thibaut, \"On the Sulvasutras\", Journal of the Asiatic Society of Bengal 44, 1875",
+  "prakar": "शोध लेख (शुल्बसूत्रों का पहला आधुनिक अध्ययन)",
+  "kahan": "https://archive.org/details/biostor-281230",
+  "sthiti": "अंश पढ़ा (कर्ण-नियम और सविशेष वाले भाग)",
+  "kya": "बौधायन, आपस्तम्ब और कात्यायन के कर्ण-नियम का अनुवाद और पाइथागोरस से तुलना; √2 के मान की व्याख्या; 577 × 577 और 2 × 408 × 408 का अंतर 1।",
+  "uddharan": "\"The cord stretched in the diagonal of an oblong produces both (areas) which the cords forming the longer and the shorter side of an oblong produce separately.\"",
+  "upyog": "ख-1.01"
+ },
+ "स-1.142": {
+  "head": "NCERT, \"Mathematics\", कक्षा 9",
+  "prakar": "पाठ्यपुस्तक (भारत)",
+  "kahan": "https://archive.org/details/ncert-iemh1",
+  "sthiti": "अंश पढ़ा (अध्याय 1, अपरिमेय संख्याएँ; π और √2 के ऐतिहासिक वाक्य)",
+  "kya": "शुल्बसूत्रों का √2 मान \"पहले पाँच दशमलव स्थान तक\" ठीक; π को अपरिमेय \"लैम्बर्ट और लजांद्र ने 1700 के उत्तरार्ध में\" सिद्ध किया।",
+  "uddharan": "\"it was proved to be irrational by Lambert and Legendre only in the late 1700s\"",
+  "upyog": "ख-1.01, ख-1.02"
+ },
+ "स-1.143": {
+  "head": "Bibhutibhusan Datta, \"The Science of the Sulba: A Study in Early Hindu Geometry\", University of Calcutta, 1932",
+  "prakar": "शोध ग्रंथ",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.62092",
+  "sthiti": "अंश पढ़ा (कर्ण-प्रमेय का अध्याय पृ. 104-106; √2 की अपरिमेयता और \"सविशेष\" का अर्थ, पृ. 195-202)",
+  "kya": "बौधायन के कर्ण-नियम का अनुवाद; कपर्दिस्वामी और करविन्दस्वामी की टीकाओं का अंग्रेज़ी अनुवाद (577² और 2 × 408² में 1 का अंतर); लेखक का मत कि टीकाकार इसे \"थोड़ा अधिक\" वाला अनुमान मानते थे।",
+  "uddharan": "\"no really trustworthy evidence exists that it was actually discovered by him\" (पाइथागोरस के बारे में)",
+  "upyog": "ख-1.01"
+ },
+ "स-1.144": {
+  "head": "बौधायन शुल्बसूत्र, टीका सहित, सं. विभूतिभूषण भट्टाचार्य, सम्पूर्णानन्द संस्कृत विश्वविद्यालय, वाराणसी, 1979",
+  "prakar": "मूल संस्कृत ग्रंथ (मुद्रित संस्करण, OCR पाठ)",
+  "kahan": "https://archive.org/details/lbof-baudhayana-sulba-sutram-by-bodhayanacarya-edited-b",
+  "sthiti": "अंश पढ़ा (अध्याय 1, सूत्र 35-50 और टीका; OCR में सूत्र 1.37 के बीच के शब्द टूटे, पन्ने की छवि नहीं खुली)",
+  "kya": "आयत के कर्ण वाला सूत्र (इस संस्करण में 1.37) और √2 वाला सूत्र (1.50, \"सविशेष\"); टीका आयत के कर्ण का अर्थ खोलती है।",
+  "upyog": "ख-1.01"
+ },
+ "स-1.145": {
+  "head": "S. G. Dani, \"Cognition of the circle in ancient India\", arXiv:1703.09645, 2017",
+  "prakar": "शोध लेख (प्रीप्रिंट)",
+  "kahan": "https://arxiv.org/abs/1703.09645",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "शुल्ब के √2 मान (1.4142157) की बेबीलोनी मान (1.4142129, लगभग हज़ार साल पहले) से तुलना और दोनों में \"organic link\" न होने का तर्क; आर्यभट का 3.1416 और 384 भुजाओं वाला बहुभुज (गणेश की टीका); माधव का 11 अंकों वाला मान।",
+  "uddharan": "\"rule out any organic link between the values\"",
+  "upyog": "ख-1.01, ख-1.02"
+ },
+ "स-1.146": {
+  "head": "S. G. Dani, \"Kātyāyana Śulvasūtra: Some Observations\", arXiv:2006.10285, 2020",
+  "prakar": "शोध लेख (प्रीप्रिंट)",
+  "kahan": "https://arxiv.org/abs/2006.10285",
+  "sthiti": "अंश पढ़ा (पृ. 1-8)",
+  "kya": "शुल्बसूत्रों की तिथियाँ (Kashikar: बौधायन 800-500 ई.पू., आपस्तम्ब 650-300 ई.पू., कात्यायन 300 ई.पू.-400 ई.) और यह कि सब तिथियाँ अटकल हैं; टीकाकारों की तिथि भी तय नहीं; बौधायन के पाँच मूल त्रिक; कथन आयत के लिए है, समकोण त्रिभुज के लिए नहीं।",
+  "uddharan": "\"all dates seem to be quite speculative\"",
+  "upyog": "ख-1.01"
+ },
+ "स-1.147": {
+  "head": "T. A. Sarasvati Amma, \"Geometry in Ancient and Medieval India\", Motilal Banarsidass, दिल्ली, 1979 (दूसरा सं. 1999)",
+  "prakar": "शोध ग्रंथ",
+  "kahan": "https://archive.org/details/geometry-in-ancient-and-medieval-india-t.-a.-sarasvati-amma",
+  "sthiti": "अंश पढ़ा (अध्याय 2: शुल्बसूत्रों की तिथि, समकोण त्रिभुज और √2; वृत्त वाले अध्याय में आर्यभट का \"आसन्न\" और नीलकण्ठ की टीका का अनुवाद)",
+  "kya": "तिथि पर Keith और Bühler के मत, लेखिका का अनुमान \"c. 800 b.c.\"; आपस्तम्ब 1.4 का अंग्रेज़ी अनुवाद; शुल्ब के त्रिक और √2 का \"सविशेष\" नियम।",
+  "upyog": "ख-1.01, ख-1.02"
+ },
+ "स-1.148": {
+  "head": "David Pouvreau, \"Sur l'accélération de la convergence de la « série de Mādhava-Leibniz »\", Quadrature, अंक 97, 2015, पृ. 17-25 (arXiv:2104.00522)",
+  "prakar": "शोध लेख (फ्रांसीसी)",
+  "kahan": "https://arxiv.org/abs/2104.00522",
+  "sthiti": "अंश पढ़ा (सार और खंड 2-4, पृ. 3-13)",
+  "kya": "शङ्कर वारियर के तीनों सुधार; शेषफल का अनंत भिन्न (continued fraction) और यह कि केरल के सुधार उसके पहले अभिसारी हैं; तेज़ श्रेणियों को शेषफल के asymptotic अनुमान से निकालने की सामान्य विधि; पहली तेज़ श्रेणी Aitken की Δ² विधि के बराबर; ब्राउंकर (1655) के भिन्न से समानता। Euler संख्याओं या बोर्वाइन का नाम नहीं।",
+  "uddharan": "\"Śāṇkara Vāriyar ne les justifia pas (aucun auteur indien de l'époque ne le fit d'ailleurs)\"",
+  "upyog": "ख-1.05"
+ },
+ "स-1.149": {
+  "head": "J. M. Borwein, P. B. Borwein, K. Dilcher, \"Pi, Euler Numbers, and Asymptotic Expansions\", American Mathematical Monthly 96(8), 1989, पृ. 681-687, doi:10.1080/00029890.1989.11972263",
+  "prakar": "शोध लेख",
+  "kahan": "https://doi.org/10.1080/00029890.1989.11972263",
+  "sthiti": "नहीं खुला",
+  "kya": "केवल Crossref का रिकॉर्ड देखा। लेख archive.org पर नहीं मिला और दूसरे hosts यहाँ से नहीं खुलते। इसलिए इसकी किसी बात पर निष्कर्ष नहीं टिकाया; आधुनिक श्रेणी इस शोध ने स्वयं निकाली।",
+  "upyog": "ख-1.05"
+ },
+ "स-1.150": {
+  "head": "Peter Koymans, Carlo Pagano, \"On Stevenhagen's conjecture\", arXiv:2201.13424, 2022",
+  "prakar": "शोध लेख (प्रीप्रिंट)",
+  "kahan": "https://arxiv.org/abs/2201.13424",
+  "sthiti": "अंश पढ़ा (भूमिका, पृ. 1-3)",
+  "kya": "ऋण-एक वाले वर्ग-प्रकृति समीकरण x² − dy² = −1 का आधुनिक शोध: पहला चरण यह कि परिमेय हल तभी और तभी है जब d का हर अभाज्य गुणनखंड 4 से भाग देने पर 1 या 2 बचाए (वर्ग-रहित d के लिए यही \"दो वर्गों का जोड़\" है); फिर Stevenhagen का अनुमान कि ऐसे d में से लगभग 58% में पूर्णांक हल होता है, जिसे यह लेख सिद्ध करता है। ब्रह्मगुप्त और भास्कर द्वितीय को साधारण वर्ग-प्रकृति का श्रेय।",
+  "uddharan": "\"This equation was extensively studied by the Indian mathematicians Brahmagupta and Bhaskara II, who gave an algorithm to find a non-trivial solution\"",
+  "upyog": "ख-1.06"
+ },
+ "स-1.151": {
+  "head": "B. Datta, A. N. Singh, \"History of Hindu Mathematics: A Source Book\", भाग 2 (बीजगणित), Asia Publishing House, 1938 (पुनर्मुद्रण)",
+  "prakar": "शोध ग्रंथ",
+  "kahan": "https://archive.org/details/history-of-hindu-mathematics-2-bibhutibhushan-datta-avadesh-narayan-singh",
+  "sthiti": "अंश पढ़ा (पृ. 20-24 चिह्नों के नियम; पृ. 87-92 कुट्टक का आरंभ; पृ. 133-134 शेष-प्रश्न; पृ. 178-180)",
+  "kya": "भास्कर द्वितीय और नारायण का नियम कि ऋण-एक वाले प्रश्न में गुणक दो वर्गों का जोड़ न हो तो हल असंभव; लेखक इसे परिमेय (भिन्न वाले) हल की शर्त मानकर उपपत्ति देते हैं; 13 वाला उदाहरण।",
+  "uddharan": "\"When unity is the subtractive the solution of the problem is impossible unless the multiplier is the sum of two squares.\"",
+  "upyog": "क-1.12, क-1.15, ख-1.06"
+ },
+ "स-1.152": {
+  "head": "भारत सरकार, शिक्षा मंत्रालय, Indian Knowledge Systems (IKS) Division",
+  "prakar": "संस्था (PROMPT.md खंड 6)",
+  "kahan": "https://iksindia.org",
+  "sthiti": "देखा, नहीं मिला",
+  "kya": "साइट खुली: मुख्य पृष्ठ, researchprojects.php, newresearchprojects.php और ikstextbooks.php पढ़े। गणित पर केवल एक विभाग का नाम मिला (\"गणित-भौत-ज्यौतिष विभाग / Mathematical, Physical and Astronomical Sciences\"); इस क्षेत्र के किसी मामले पर कोई लेख, परियोजना-रिपोर्ट या पाठ नहीं मिला (जाँच की तिथि 23-12-2026)",
+  "upyog": "संस्था-जाँच, सभी मामले"
+ },
+ "स-1.153": {
+  "head": "CSIR-NIScPR (पहले NISCAIR) और उसकी पत्रिकाओं का भंडार NOPR/NSDL",
+  "prakar": "संस्था (PROMPT.md खंड 6)",
+  "kahan": "https://nopr.niscpr.res.in",
+  "sthiti": "देखा, नहीं मिला",
+  "kya": "साइट इस कंप्यूटर के नेटवर्क से नहीं खुली (\"नेटवर्क की अनुमति नहीं\", research/institutions.md); इसलिए इस क्षेत्र के किसी मामले पर यहाँ से कुछ नहीं लिया जा सका (जाँच की तिथि 23-12-2026)",
+  "upyog": "संस्था-जाँच, सभी मामले"
+ },
+ "स-1.154": {
+  "head": "CSIR, Traditional Knowledge Digital Library (TKDL)",
+  "prakar": "संस्था (PROMPT.md खंड 6)",
+  "kahan": "https://www.tkdl.res.in",
+  "sthiti": "देखा, नहीं मिला",
+  "kya": "साइट इस कंप्यूटर के नेटवर्क से नहीं खुली (\"नेटवर्क की अनुमति नहीं\", research/institutions.md); इसलिए इस क्षेत्र के किसी मामले पर यहाँ से कुछ नहीं लिया जा सका (जाँच की तिथि 23-12-2026)",
+  "upyog": "संस्था-जाँच, सभी मामले"
+ },
+ "स-1.155": {
+  "head": "राष्ट्रीय पांडुलिपि मिशन (अब ज्ञान भारतम् मिशन)",
+  "prakar": "संस्था (PROMPT.md खंड 6)",
+  "kahan": "https://namami.gov.in",
+  "sthiti": "देखा, नहीं मिला",
+  "kya": "साइट इस कंप्यूटर के नेटवर्क से नहीं खुली (\"नेटवर्क की अनुमति नहीं\", research/institutions.md); इसलिए इस क्षेत्र के किसी मामले पर यहाँ से कुछ नहीं लिया जा सका; केरल और गणितकौमुदी की पांडुलिपियों की सूची यहीं से मिल सकती थी (जाँच की तिथि 23-12-2026)",
+  "upyog": "संस्था-जाँच, सभी मामले"
+ },
+ "स-1.156": {
+  "head": "शोधगंगा (INFLIBNET), भारतीय विश्वविद्यालयों के शोध प्रबंध",
+  "prakar": "संस्था (PROMPT.md खंड 6)",
+  "kahan": "https://shodhganga.inflibnet.ac.in",
+  "sthiti": "देखा, नहीं मिला",
+  "kya": "साइट इस कंप्यूटर के नेटवर्क से नहीं खुली (\"नेटवर्क की अनुमति नहीं\", research/institutions.md); इसलिए इस क्षेत्र के किसी मामले पर यहाँ से कुछ नहीं लिया जा सका; एक शोध प्रबंध (बख्शाली पर, स-1.134) archive.org से मिला (जाँच की तिथि 23-12-2026)",
+  "upyog": "संस्था-जाँच, सभी मामले"
+ },
+ "स-1.157": {
+  "head": "IIT खड़गपुर, Centre of Excellence for Indian Knowledge Systems",
+  "prakar": "संस्था (PROMPT.md खंड 6)",
+  "kahan": "https://www.iitkgp.ac.in",
+  "sthiti": "देखा, नहीं मिला",
+  "kya": "साइट इस कंप्यूटर के नेटवर्क से नहीं खुली (\"नेटवर्क की अनुमति नहीं\", research/institutions.md); इसलिए इस क्षेत्र के किसी मामले पर यहाँ से कुछ नहीं लिया जा सका (जाँच की तिथि 23-12-2026)",
+  "upyog": "संस्था-जाँच, सभी मामले"
+ },
+ "स-1.158": {
+  "head": "IIT मद्रास, Centre for Indian Knowledge Systems",
+  "prakar": "संस्था (PROMPT.md खंड 6)",
+  "kahan": "https://hss.iitm.ac.in",
+  "sthiti": "देखा, नहीं मिला",
+  "kya": "साइट इस कंप्यूटर के नेटवर्क से नहीं खुली (\"नेटवर्क की अनुमति नहीं\", research/institutions.md); इसलिए इस क्षेत्र के किसी मामले पर यहाँ से कुछ नहीं लिया जा सका (जाँच की तिथि 23-12-2026)",
+  "upyog": "संस्था-जाँच, सभी मामले"
+ },
+ "स-1.159": {
+  "head": "IIT गुवाहाटी, Centre for Indian Knowledge Systems",
+  "prakar": "संस्था (PROMPT.md खंड 6)",
+  "kahan": "https://www.iitg.ac.in",
+  "sthiti": "देखा, नहीं मिला",
+  "kya": "साइट इस कंप्यूटर के नेटवर्क से नहीं खुली (\"नेटवर्क की अनुमति नहीं\", research/institutions.md); इसलिए इस क्षेत्र के किसी मामले पर यहाँ से कुछ नहीं लिया जा सका (जाँच की तिथि 23-12-2026)",
+  "upyog": "संस्था-जाँच, सभी मामले"
+ },
+ "स-1.160": {
+  "head": "Centre for Indian Knowledge Systems (CIKS), चेन्नई",
+  "prakar": "संस्था (PROMPT.md खंड 6)",
+  "kahan": "https://ciks.org",
+  "sthiti": "देखा, नहीं मिला",
+  "kya": "साइट इस कंप्यूटर के नेटवर्क से नहीं खुली (\"नेटवर्क की अनुमति नहीं\", research/institutions.md); इसलिए इस क्षेत्र के किसी मामले पर यहाँ से कुछ नहीं लिया जा सका (जाँच की तिथि 23-12-2026)",
+  "upyog": "संस्था-जाँच, सभी मामले"
+ },
+ "स-1.161": {
+  "head": "L. E. Dickson, \"History of the Theory of Numbers\", खंड 2 (Diophantine Analysis), Carnegie Institution, Washington, 1920",
+  "prakar": "मानक इतिहास ग्रंथ",
+  "kahan": "https://archive.org/details/historyoftheoryo02dick_0",
+  "sthiti": "अंश पढ़ा (भूमिका पृ. v-vi; अध्याय 2, पृ. 41-45 और 57-59, पृ. 59 इब्न अल-हैथम; अध्याय 6, पृ. 225-226; अध्याय 12, पृ. 351-356: वालिस 1657, यूलर 1753)",
+  "kya": "ax + by = c के हल का इतिहास: भारतीय विधि (आर्यभट, ब्रह्मगुप्त, महावीर, भास्कर द्वितीय) पहले, फिर यूरोप में बाशे (पहला संस्करण 1612 में कथन, दूसरा संस्करण 1624 में उपपत्ति, 67 और 60 वाला उदाहरण), फिर सॉन्डरसन (1740) और लाग्रांज (1767) का सतत भिन्न वाला रूप; चीनी शेष-प्रश्न (सुन-त्सू, यी-शिंग) और यह टिप्पणी कि हैंकेल ने चीनी नियम को कुट्टक मानकर भूल की",
+  "uddharan": "\"Essentially the same method was rediscovered in Europe by Bachet de Méziriac in 1612\"",
+  "upyog": "क-1.12, ख-1.03"
+ },
+ "स-1.162": {
+  "head": "C. G. Bachet de Méziriac, \"Problèmes plaisants et délectables qui se font par les nombres\", पाँचवाँ संस्करण, सं. A. Labosne, Gauthier-Villars, Paris, 1884 (पहला संस्करण 1612, दूसरा 1624)",
+  "prakar": "मूल ग्रंथ (बाद का संपादित संस्करण)",
+  "kahan": "https://archive.org/details/problmesplaisan00labogoog",
+  "sthiti": "अंश पढ़ा (संपादक की भूमिका, पृ. 11-12; पृ. 34-36 का शेष वाला खेल; अंत की टिप्पणियाँ I और II, पृ. 223-233)",
+  "kya": "बाशे का शेष-प्रश्न 3, 4, 5 के लिए 36, 45, 40 वाली संख्याओं सहित बाशे के शब्दों में मिला। संपादक भूमिका में लिखते हैं कि बाशे के आरंभ के 26 प्रस्ताव बदले गए और जो रखे गए वे \"avec de nouvelles démonstrations\" अंत की टिप्पणियों में हैं; टिप्पणी II में दो संख्याओं वाला प्रश्न आपसी भाग और \"en remontant de proche en proche\" (एक-एक सीढ़ी ऊपर लौटकर) हल है, पर यह संपादक की भाषा है। इसलिए बाशे की 1624 की अपनी उपपत्ति के लिए डिक्सन का विवरण लिया",
+  "upyog": "क-1.12"
+ },
+ "स-1.163": {
+  "head": "SymPy, sympy/core/intfunc.py (igcdex और mod_inverse का स्रोत-कोड और दस्तावेज़)",
+  "prakar": "आज का सॉफ़्टवेयर, दस्तावेज़",
+  "kahan": "https://raw.githubusercontent.com/sympy/sympy/master/sympy/core/intfunc.py",
+  "sthiti": "अंश पढ़ा (igcd, igcdex और mod_inverse के दस्तावेज़)",
+  "kya": "महत्तम समापवर्तक वाला फलन igcd \"the well known Euclid's algorithm\" पर आधारित बताया गया है; ax + by = gcd(a, b) के x, y देने वाले igcdex के दस्तावेज़ में किसी विधि का नाम नहीं; मॉड्यूलर व्युत्क्रम (modular inverse) वाले mod_inverse के संदर्भों में \"Extended Euclidean algorithm\" है; किसी भारतीय का नाम नहीं (23-12-2026 को देखा)",
+  "upyog": "क-1.12"
+ },
+ "स-1.164": {
+  "head": "Francis Maseres, \"A Dissertation on the Use of the Negative Sign in Algebra\", London, 1758",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/bim_eighteenth-century_a-dissertation-on-the-us_maseres-francis_1758",
+  "sthiti": "अंश पढ़ा (पृ. 1-2, §1-3; पृ. 26-44 के बीच द्विघात समीकरणों वाले भाग का अंत)",
+  "kya": "ऋण चिह्न को केवल किसी दूसरी राशि से घटाने का निशान माना; अकेली ऋण राशि का वर्ग कहना \"mere nonsense and unintelligible jargon\" कहा; और लिखा कि अच्छा होता यदि ऋण मूल बीजगणित में कभी लिए ही न जाते",
+  "uddharan": "\"It were to be wished therefore that negative roots had never been admitted into algebra, or were again discarded from it\"",
+  "upyog": "क-1.15"
+ },
+ "स-1.165": {
+  "head": "William Frend, \"The Principles of Algebra\", London, 1796",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/bim_eighteenth-century_the-principles-of-algebr_frend-william_1796",
+  "sthiti": "अंश पढ़ा (भूमिका के आरंभ के पन्ने; OCR बहुत ख़राब, केवल कुछ वाक्य पढ़ने योग्य)",
+  "kya": "ऋण संख्याओं को कर्ज़ के उदाहरण से समझाने और ऋण गुणा ऋण को धन कहने को ठुकराया; पढ़ने योग्य वाक्यांश: \"This is all jargon, at which common sense recoils\"",
+  "upyog": "क-1.15"
+ },
+ "स-1.166": {
+  "head": "OpenStax, \"World History\", खंड 1 (2022)",
+  "prakar": "आज की पाठ्यपुस्तक",
+  "kahan": "https://openstax.org/details/books/world-history-volume-1",
+  "sthiti": "अंश पढ़ा (गुप्त काल के विज्ञान वाला अनुच्छेद; पाठ S/lib/textbooks/openstax-world-history-volume-1.txt से)",
+  "kya": "ब्रह्मगुप्त के बारे में लिखा है कि उन्होंने सातवीं शताब्दी में \"pioneered the use of multiplication and division and the idea of negative numbers\"; गुणा-भाग इससे बहुत पुराने हैं और ऋण संख्याएँ चीन में पहले थीं, इसलिए यह वाक्य बढ़ा-चढ़ाकर है",
+  "upyog": "क-1.15"
+ },
+ "स-1.167": {
+  "head": "NCERT, \"Mathematics\", कक्षा 7 (पुरानी पाठ्यपुस्तक)",
+  "prakar": "आज की पाठ्यपुस्तक",
+  "kahan": "https://archive.org/details/ncert-gemh1",
+  "sthiti": "अंश पढ़ा (अध्याय 1, पूर्णांक: गुणा और भाग के चिह्न-नियम, यूलर वाला बक्सा)",
+  "kya": "ऋण संख्याओं के गुणा-भाग के नियम बिना किसी के नाम के सिखाए गए; एक बक्से में लिखा है कि यूलर (1770) \"was one of the first mathematicians to attempt to prove (−1)×(−1)=1\"; किसी भारतीय का नाम नहीं",
+  "upyog": "क-1.15"
+ },
+ "स-1.168": {
+  "head": "L. Euler, \"Elements of Algebra\", अनु. J. Hewlett, तीसरा संस्करण, London, 1822 (मूल जर्मन 1770)",
+  "prakar": "यूरोपीय मूल ग्रंथ (अनुवाद)",
+  "kahan": "https://archive.org/details/elementsofalgebr00euleuoft",
+  "sthiti": "अंश पढ़ा (भाग 1, खंड 1, §16-33, पृ. 4-8)",
+  "kya": "ऋण को कर्ज़ मानकर −a × 3 = −3a; फिर तर्क कि −a × −b का फल −a × +b से उलटा होना चाहिए, इसलिए +ab; पाद-टिप्पणी में बाँटने वाले नियम (distributive law) से वही बात",
+  "uddharan": "\"−a by −b cannot produce the same result as −a by +b; but must produce a contrary result\"",
+  "upyog": "क-1.15, ख-1.03"
+ },
+ "स-1.169": {
+  "head": "Lalitha Sarma R, Nagendra Pavana R. N., K. Ramasubramanian, \"The conception of negative numbers: A study of Kṛṣṇa Daivajña's Bījapallava\", Indian Journal of History of Science 59 (2024) 245-258",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/IJHS_59_3_2.pdf (DOI 10.1007/s43539-024-00136-1)",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ब्राह्मस्फुटसिद्धान्त 18.30-35 के नियम, लेखकों के अनुसार शून्य ÷ शून्य को छोड़कर, आज के नियमों जैसे हैं; लीलावती 168 की \"ऋणगता आबाधा दिग्वैपरीत्येन\" और उस पर डेविड मम्फ़र्ड (2010) की टिप्पणी कि यूरोप में यह विचार वालिस से पहले नहीं मिलता; कृष्ण दैवज्ञ के बीजपल्लव (16वीं शताब्दी का अंत) में ऋण के तीन प्रकार (स्थान, काल, स्वामित्व), \"वैपरीत्य\" की परिभाषा, एक रेखा पर पूर्व-पश्चिम का उदाहरण और 15 − (−8) = 23",
+  "uddharan": "\"with the sole exception of zero divided by zero being zero, these are identical to their counterparts in modern algebra\"",
+  "upyog": "क-1.15"
+ },
+ "स-1.170": {
+  "head": "L. E. Dickson, \"History of the Theory of Numbers\", खंड 3 (Quadratic and Higher Forms), Carnegie Institution of Washington, 1923",
+  "prakar": "इतिहास-ग्रंथ (मानक संदर्भ)",
+  "kahan": "https://archive.org/details/historyoftheoryo03dick_0",
+  "sthiti": "अंश पढ़ा (अध्याय 3, \"Composition of binary quadratic forms\", पृ. 60-61)",
+  "kya": "द्विघात रूपों के संयोजन (composition) का इतिहास दिओफ़न्तस के दो वर्गों वाले सूत्र से शुरू होता है; फिर: \"The Hindu Brahmegupta (born 598 A. D.) and L. Euler employed the composition (x² − ey²)(x′² − ey′²) = X² − eY²\"; और \"Gauss was the first to treat the general problem\"",
+  "uddharan": "\"Gauss was the first to treat the general problem\"",
+  "upyog": "ख-1.03"
+ },
+ "स-1.171": {
+  "head": "C. F. Gauss, \"Disquisitiones arithmeticae\", Leipzig, 1801 (लातिन मूल)",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/disquisitionesa00gaus",
+  "sthiti": "अंश पढ़ा (अनुच्छेद 234-235, रूपों का संयोजन; OCR में अनुच्छेद संख्याएँ 254, 255 पढ़ी गई हैं)",
+  "kya": "अनुच्छेद 234 से \"formarum compositio\" (रूपों का संयोजन) शुरू होता है; अनुच्छेद 235 की परिभाषा: जब रूप F, दो रूपों f और f′ के गुणनफल में बदल जाए (कुछ शर्तों के साथ), तो \"formam F e formis f, f′ compositam vocabimus\" (F को f और f′ से बना हुआ कहेंगे)",
+  "upyog": "ख-1.03"
+ },
+ "स-1.172": {
+  "head": "Gautam Chinta, Ajith Nair, \"Explicit composition identities for higher composition laws\", arXiv:2602.06898 (2026)",
+  "prakar": "शोध पत्र (प्रीप्रिंट; समीक्षा हुई या नहीं, पता नहीं)",
+  "kahan": "https://arxiv.org/abs/2602.06898",
+  "sthiti": "अंश पढ़ा (सार और भूमिका, पृ. 1-2)",
+  "kya": "मंजुल भार्गव (2001 में सिद्ध, 2004 में छपा) के 2 × 2 × 2 घन वाले संयोजन-नियम गाउस के संयोजन को आगे बढ़ाते हैं; इस श्रेणी की सर्वसमिकाओं का \"simplest and oldest example is the Brahmagupta-Fibonacci-Diophantus identity\" बताया गया है",
+  "uddharan": "\"The simplest and oldest example is the Brahmagupta-Fibonacci-Diophantus identity\"",
+  "upyog": "ख-1.03"
+ },
+ "स-1.173": {
+  "head": "Nicolas Chuquet, \"Le Triparty en la science des nombres\" (ल्यों, 1484 की पांडुलिपि), सं. A. Marre, Rome, 1881",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/TripartyEnLaScienceDesNombres",
+  "sthiti": "अंश पढ़ा (धन-ऋण के जोड़, घटाव, गुणा के नियम और विषय-सूची में भाग का नियम)",
+  "kya": "चारों क्रियाओं के चिह्न-नियम: \"Plus et plus, moins et moins, adioustons. Plus et moins soustrayons\"; \"Qui multiplie plus par plus et moins par moins Il en vient plus. Et qui multiplie plus par moins … Il en vient tousiours moins\"; भाग का वैसा ही नियम; अकेली ऋण संख्याओं के उदाहरण (−9 में से −12 घटाने पर +3); पांडुलिपि 1881 तक छपी नहीं",
+  "upyog": "क-1.15"
+ },
+ "स-1.174": {
+  "head": "Simon Stevin, \"Les œuvres mathématiques\" (सं. A. Girard), Leiden, 1634 (L'Arithmétique मूल 1585)",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/yuvresmathemati00stev",
+  "sthiti": "अंश पढ़ा (गुणा के चिह्न वाला प्रमेय और उसकी दोनों उपपत्तियाँ)",
+  "kya": "\"Plus multiplié par plus, donne produit plus, & moins multiplié par moins, donne produit plus …\" को प्रमेय कहकर (8 − 5) × (9 − 7) = 6 से सिद्ध किया, फिर एक ज्यामितीय उपपत्ति (\"Autre démonstration géométrique\")",
+  "upyog": "क-1.15"
+ },
+ "स-1.175": {
+  "head": "François Viète, \"In artem analyticem isagoge\", Tours, 1591",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/bub_gb_BWTyywN39KEC",
+  "sthiti": "अंश पढ़ा (बहुपदों के गुणन और चिह्नों वाला अनुच्छेद)",
+  "kya": "(A − B) × (D − G) में दो ऋण पदों का गुणा \"in compensationem\" धन होता है, क्योंकि पहले अधिक घटा दिया गया था; OCR ख़राब, अर्थ साफ़",
+  "upyog": "क-1.15"
+ },
+ "स-1.176": {
+  "head": "Albert Girard, \"Invention nouvelle en l'algèbre\", Amsterdam, 1629",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/bub_gb_JMQoAAAAcAAJ",
+  "sthiti": "अंश पढ़ा (ऋण हलों की ज्यामितीय व्याख्या वाला अंश)",
+  "kya": "\"La solution par moins s'explique en Géométrie en rétrogradant, & le moins recule, là où le + avance\"; उसके बाद एक चित्र जिसमें दो ऋण हल रेखा पर पीछे की ओर नापे गए हैं",
+  "upyog": "क-1.15"
+ },
+ "स-1.177": {
+  "head": "\"九章算術\" (नौ अध्याय), अध्याय 8 (方程) और 9 (句股), लियू हुई (263) की टीका सहित, Sibu congkan पाठ, Kanseki Repository KR3f0032",
+  "prakar": "मूल ग्रंथ (चीनी)",
+  "kahan": "https://github.com/kanripo/KR3f0032",
+  "sthiti": "अंश पढ़ा (अध्याय 8 का 正負術, धन-ऋण का नियम, टीका सहित; अध्याय 9 के टूटे बाँस और तालाब के पौधे वाले प्रश्न, फ़ाइल KR3f0032_009 की पंक्तियाँ 53-66, 136-150)",
+  "kya": "\"同名相除，異名相益，正無入負之，負無入正之 …\"; टीका: \"無入爲無對也\" (सामने कुछ न हो); लाल छड़ धन, काली ऋण। ख़ाली स्थान सहित धन-ऋण का जोड़-घटाव; गुणा-भाग का नियम नहीं",
+  "upyog": "क-1.15, क-1.02, रिपोर्ट खंड 4 (प-1.51)"
+ },
+ "स-1.178": {
+  "head": "\"Āryabhaṭīya\" परमेश्वर की टीका (भटदीपिका) सहित, सं. H. Kern, Leiden, 1874",
+  "prakar": "मूल ग्रंथ, छपा संस्करण",
+  "kahan": "https://archive.org/details/aryabhatiyawithc00arya",
+  "sthiti": "अंश पढ़ा (गणितपाद 32-33 का छपा पाठ; OCR में कई अक्षर बिगड़े)",
+  "kya": "कुट्टक के श्लोक 32-33 का संधि वाला छपा पाठ, जो दूसरे दो छपे संस्करणों से मिलता है",
+  "upyog": "क-1.12"
+ },
+ "स-1.179": {
+  "head": "\"Āryabhaṭīya of Āryabhaṭa\", तीन भाग: भास्कर प्रथम और सोमेश्वर की टीका (सं. K. S. Shukla) और सूर्यदेव यज्वन् की टीका (सं. K. V. Sarma), INSA, New Delhi, 1976",
+  "prakar": "मूल ग्रंथ और टीकाएँ, छपा संस्करण",
+  "kahan": "https://archive.org/details/Aryabhatiya1976",
+  "sthiti": "अंश पढ़ा (गणितपाद 22 और 32-33 का छपा पाठ; उन पर भास्कर प्रथम की टीका के उदाहरण 1-4; सूर्यदेव की टीका, भाग 2, पृ. 73)",
+  "kya": "श्लोक 32-33 का संधि वाला पाठ; भास्कर प्रथम का चौथा उदाहरण \"द्व्याद्यैः षट्पर्यन्तैरेकाग्रः …\" उत्तर ३०१ के साथ; सूर्यदेव भी वही प्रश्न हल करते हैं: 2 से 6 तक के भाजकों को पहले मिलाकर 60 (उनका लघुत्तम समापवर्त्य) बनाते हैं, फिर 7 के साथ कुट्टक से \"सर्वेषां भाज्यराशिः 301\"; आर्यभटीय 2.22 का छपा पाठ",
+  "upyog": "क-1.12, क-1.03"
+ },
+ "स-1.180": {
+  "head": "C.-G. Bachet de Méziriac, \"Problèmes plaisans et delectables, qui se font par les nombres\", पहला संस्करण, Lyon, 1612",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/bub_gb_Zy0PAAAAQAAJ",
+  "sthiti": "अंश पढ़ा (अंडों की टोकरी वाला प्रश्न और उसके आगे के पन्ने)",
+  "kya": "सामान्य प्रश्न \"Deux nombres premiers entre eux estant donnez, treuver un multiple …\" की घोषणा, पर \"la démonstration trop longue je ne la veux apporter icy\"; 301 अंदाज़े से (60 × 5 + 1); 1612 में विधि छपी नहीं",
+  "uddharan": "\"la construction de ce problème est assez difficile, & la démonstration trop longue je ne la veux apporter icy\"",
+  "upyog": "क-1.12"
+ },
+ "स-1.181": {
+  "head": "F. Rudio, \"Archimedes, Huygens, Lambert, Legendre. Vier Abhandlungen über die Kreismessung\", Leipzig, 1892",
+  "prakar": "इतिहास और मूल लेखों का जर्मन अनुवाद",
+  "kahan": "https://archive.org/details/archimedeshuygen00rudiuoft",
+  "sthiti": "अंश पढ़ा (भूमिका का इतिहास-भाग पृ. 18, 22, 52-56 और लैम्बर्ट के लेख का § 10 पृ. 145-146 टिप्पणियों सहित)",
+  "kya": "लैम्बर्ट की अपनी भूमिका: निबंध \"im Jahre 1766\" लिखा, अकादमी का लेख \"lu 1767\"; 1761 वाला वर्ष लेजांड्र से चली भूल; Sturm की Mathesis enucleata (1689) Prop. XLIII \"Area circuli est quadrato diametri incommensurabilis\", और लैम्बर्ट: \"sein Beweis ist mangelhaft\"; सत्रहवीं शताब्दी के अंत से बड़े गणितज्ञ π को अपरिमेय मानते थे (ऑयलर 1748, Introductio I, पृ. 93); पृ. 22 पर भारतीय अंक-प्रणाली के बिना Ludolph की π-गणना की कल्पना नहीं",
+  "uddharan": "\"Wie wollte man sich etwa die Ludolf'sche Berechnung der Zahl π ohne das indische Ziffersystem vorstellen!\"",
+  "upyog": "ख-1.02, क-1.02"
+ },
+ "स-1.182": {
+  "head": "E. W. Hobson, \"Squaring the circle: a history of the problem\", Cambridge, 1913",
+  "prakar": "इतिहास की पुस्तक",
+  "kahan": "https://archive.org/details/squaringcirclehi00hobsuoft",
+  "sthiti": "अंश पढ़ा (पृ. 43-48: Stifel, लैम्बर्ट, लेजांड्र)",
+  "kya": "लैम्बर्ट का लेख अकादमी के 1761 वाले खंड में, 1768 में छपा; 1766 का जर्मन निबंध; लेजांड्र (1794) ने उपपत्ति फिर दी और π² को अपरिमेय सिद्ध किया; Pringsheim (1898) के अनुसार लैम्बर्ट की उपपत्ति मूल रूप से कठोर थी; Stifel (1544) वृत्त के वर्ग को असंभव मानते थे",
+  "upyog": "ख-1.02"
+ },
+ "स-1.183": {
+  "head": "मैमोनिडीज़ (मोशे बेन मैमोन), मिश्ना पर टीका, सेदेर मोएद (Erubin सहित), लातीनी अनुवाद: G. Surenhusius, \"Mischna … Ordo Festorum\", Amsterdam, 1699",
+  "prakar": "मूल ग्रंथ का लातीनी अनुवाद (मूल अरबी)",
+  "kahan": "https://archive.org/details/india.history.resource.75086",
+  "sthiti": "अंश पढ़ा (Erubin 1:5 और 2:5 पर टीका)",
+  "kya": "व्यास और परिधि का अनुपात \"incognita\", ठीक कहा ही नहीं जा सकता, कमी \"non est ex parte nostri … sed est ex natura ipsius rei\"; पास का मान 3 1/7; 5000 के वर्गमूल पर: \"non propter defectum scientiae nostrae, sed propter naturam hujus numeri\"",
+  "uddharan": "\"proportio diametri Circuli ad circumferentiam sit incognita; nec fieri possit, ut loquamur de hac unquam accurate\"",
+  "upyog": "ख-1.02"
+ },
+ "स-1.184": {
+  "head": "मैमोनिडीज़, मिश्ना पर टीका, Erubin, हिब्रू अनुवाद (Vilna संस्करण), Sefaria का सार्वजनिक पाठ-निर्यात",
+  "prakar": "मूल ग्रंथ का मध्यकालीन हिब्रू अनुवाद",
+  "kahan": "https://storage.googleapis.com/sefaria-export/txt/Mishnah/Rishonim%20on%20Mishnah/Rambam/Seder%20Moed/Rambam%20on%20Mishnah%20Eruvin/Hebrew/Vilna%20Edition.txt",
+  "sthiti": "अंश पढ़ा (Erubin 1:5 और 2:5)",
+  "kya": "Erubin 1:5: \"יחוס אלכסון העגולה אל המסבב אותה בלי ידוע … וחסרון זו ההשגה אינה מאתנו … אבל הוא בטבעי זה הדבר\" (अनुपात अज्ञात; कमी हमारी नहीं, वस्तु के स्वभाव में); लातीनी अनुवाद संभवतः इसी हिब्रू से बना, इसलिए स्वतंत्र गवाह नहीं",
+  "upyog": "ख-1.02"
+ },
+ "स-1.185": {
+  "head": "J. C. Sturm, \"Mathesis enucleata: or, the elements of the mathematicks\", अंग्रेज़ी अनुवाद, London, 1700 (लातीनी मूल Nürnberg 1689)",
+  "prakar": "यूरोपीय मूल ग्रंथ (अनुवाद)",
+  "kahan": "https://archive.org/details/bim_early-english-books-1641-1700_mathesis-enucleata-or-_sturm-johann-christoph_1700",
+  "sthiti": "अंश पढ़ा (Prop. XLIII और उसका परिणाम, पृ. 127-128)",
+  "kya": "\"The Area of a Circle is Incommensurable to the Square of the Diameter\", अविभाज्यों (indivisibles) से एक उपपत्ति, जो दोषपूर्ण है; आगे परिधि और व्यास के लिए भी यही",
+  "upyog": "ख-1.02"
+ },
+ "स-1.186": {
+  "head": "D. E. Smith, \"History of Mathematics\", खंड 1, Boston, 1923",
+  "prakar": "इतिहास की पुस्तक",
+  "kahan": "https://archive.org/details/historyofmathema01smit",
+  "sthiti": "अंश पढ़ा (पृ. 208 के आसपास, बारहवीं शताब्दी के यहूदी विद्वान)",
+  "kya": "मैमोनिडीज़ (1135-1204), कोर्डोबा के, सुल्तान के चिकित्सक और खगोलविद",
+  "upyog": "ख-1.02"
+ },
+ "स-1.187": {
+  "head": "B. Tsaban और D. Garber, \"On the rabbinical approximation of π\", Historia Mathematica 25 (1998), 75-84",
+  "prakar": "समीक्षित लेख",
+  "kahan": "https://doi.org/10.1006/hmat.1997.2185",
+  "sthiti": "नहीं खुला",
+  "kya": "मैमोनिडीज़ और तल्मूद के π-मान पर आधुनिक अध्ययन; शीर्षक, लेखक, वर्ष और DOI api.crossref.org से जाँचे; लेख प्रकाशक की साइट पर है, जो हमारे नेटवर्क से नहीं खुलती",
+  "upyog": "ख-1.02"
+ },
+ "स-1.188": {
+  "head": "J. Ozanam और J. E. Montucla, \"Recreations in Mathematics and Natural Philosophy\", अनु. और सं. C. Hutton, खंड 1, London, 1803",
+  "prakar": "यूरोपीय पुस्तक (अनुवाद)",
+  "kahan": "https://archive.org/details/recreationsinma08montgoog",
+  "sthiti": "अंश पढ़ा (जादुई वर्गों वाला भाग; OCR बिगड़ा है)",
+  "kya": "विधि \"according to M. de la Loubere\" सूरत के लोगों की; दूसरी विधि \"somewhat more complex than the Indian method\"",
+  "upyog": "क-1.01"
+ },
+ "स-1.189": {
+  "head": "W. Ahrens, \"Mathematische Unterhaltungen und Spiele\", Leipzig, 1901",
+  "prakar": "यूरोपीय पुस्तक",
+  "kahan": "https://archive.org/details/mathunterhaltung00ahrerich",
+  "sthiti": "अंश पढ़ा (जादुई वर्गों का अध्याय, \"Eine Methode der Inder\")",
+  "kya": "\"im Besitz der Inder von Surate gewesen sein soll\", स्रोत ला लूबेर 1691, खंड 2, पृ. 237; सम संख्या वाले वर्गों की भारतीय विधि ला लूबेर के सूचक को ज्ञात नहीं थी",
+  "upyog": "क-1.01"
+ },
+ "स-1.190": {
+  "head": "W. Ahrens, \"Mathematische Unterhaltungen und Spiele\", खंड 2, दूसरा संस्करण, Leipzig, 1918",
+  "prakar": "यूरोपीय पुस्तक",
+  "kahan": "https://archive.org/details/mathematischeun00ahregoog",
+  "sthiti": "अंश पढ़ा (मॉस्कोपुलोस और \"Methode der Inder\" की तुलना)",
+  "kya": "भारतीय नियम और मॉस्कोपुलोस की दूसरी विधि एक ही खाने से आरंभ; अंतर: मॉस्कोपुलोस \"Springerzug\" (घोड़े की चाल)",
+  "upyog": "क-1.01"
+ },
+ "स-1.191": {
+  "head": "瞿曇悉達 (गौतम सिद्धार्थ), 唐開元占經 (लगभग 718-729), अध्याय 104: 九執曆 (नवग्रह पंचांग का चीनी अनुवाद, 718), सिकु (文淵閣) प्रति, Kanseki Repository KR3g0018",
+  "prakar": "मूल ग्रंथ (चीनी)",
+  "kahan": "https://github.com/kanripo/KR3g0018",
+  "sthiti": "अंश पढ़ा (अध्याय 104 की पंक्तियाँ 10-30, 75-130, 148-183, 217-236, 246-264; बाकी अध्याय में 差, 損益, 半 और 段 वाले सारे स्थान खोजकर देखे; पूरा अध्याय 361 पंक्ति)",
+  "kya": "\"右天竺筭法用上件九箇字乗除 … 凡數至十進入前位毎空位處恒安一㸃\": भारतीय गणना, नौ चिह्न, स्थानमान, हर ख़ाली स्थान पर बिंदु; सूर्य और चंद्र की सारणियाँ (35, 32, 27, 22, 13, 5 और 77, 71, 61, 47, 30, 10) और बीच का मान सीधे अनुपात से; आर्यभट के 24 ज्या-अंतर (जोड़ 3438), लिपिक की छह भूलों सहित; दूसरे अंतर का नियम नहीं",
+  "uddharan": "\"凡數至十進入前位毎空位處恒安一㸃\"",
+  "upyog": "क-1.02, क-1.05, क-1.19"
+ },
+ "स-1.192": {
+  "head": "隋書 (सुई वंश का इतिहास), अध्याय 34 (經籍志, ग्रंथ-सूची), सिकु प्रति, Kanseki Repository KR2a0023",
+  "prakar": "मूल ग्रंथ (चीनी)",
+  "kahan": "https://github.com/kanripo/KR2a0023",
+  "sthiti": "अंश पढ़ा (खगोल और गणित की पुस्तकों की सूची वाली पंक्तियाँ)",
+  "kya": "\"婆羅門天文經二十一卷\", \"婆羅門竭伽仙人天文説三十卷\", \"婆羅門筭法三卷\", \"婆羅門陰陽筭歴一卷\", \"婆羅門筭經三卷\": ब्राह्मण गणित और खगोल की पुस्तकें; सब खोई, केवल नाम",
+  "upyog": "क-1.02"
+ },
+ "स-1.193": {
+  "head": "新唐書 (नया तांग इतिहास, 1061, Needham की ग्रंथ-सूची के अनुसार), अध्याय 28下 (पंचांग), सिकु प्रति, Kanseki Repository KR2a0027",
+  "prakar": "मूल ग्रंथ (चीनी)",
+  "kahan": "https://github.com/kanripo/KR2a0027",
+  "sthiti": "अंश पढ़ा (九執曆 वाला अनुच्छेद)",
+  "kya": "718 में गौतम सिद्धार्थ को अनुवाद का आदेश; \"其算皆以字書不用籌策其術繁碎或幸而中不可以為法名數詭異初莫之辯也\": लिखी गणना, छड़ें नहीं; विधि को नियम बनाने लायक नहीं माना",
+  "upyog": "क-1.02"
+ },
+ "स-1.194": {
+  "head": "M. Z. van Boxhorn, \"Antwoord … op de Vraegen\", Leiden, 1647 (डच)",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/boxhorn-1647",
+  "sthiti": "अंश पढ़ा (अंकों की उत्पत्ति वाला अनुच्छेद)",
+  "kya": "\"Men gelooft tot noch toe … dat de Arabiers die hebben van de Oost-Indianen\"; बॉक्सहॉर्न इसे \"verkeerde wech\" कहते हैं और अंकों को सीथियन या फ़ारसी अक्षर मानते हैं",
+  "upyog": "क-1.02"
+ },
+ "स-1.195": {
+  "head": "P.-S. Laplace, \"Exposition du système du monde\", दूसरा संस्करण, Paris, 1799",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/b28760165",
+  "sthiti": "अंश पढ़ा (भारतीय खगोल वाला अनुच्छेद; साथ में पहले संस्करण 1796, खंड 2, https://archive.org/details/bnf-bpt6k1050382f, में यही अनुच्छेद देखा: दस अंकों वाला वाक्य वहाँ नहीं)",
+  "kya": "\"C'est de l'Inde, que nous vient l'ingénieuse méthode d'exprimer tous les nombres, avec dix chiffres\"; आर्किमिडीज़ के पास विचार था, पर इतने सरल रूप में नहीं",
+  "upyog": "क-1.02"
+ },
+ "स-1.196": {
+  "head": "P.-S. Laplace, \"Exposition du système du monde\", तीसरा संस्करण, Paris, 1808",
+  "prakar": "यूरोपीय मूल ग्रंथ",
+  "kahan": "https://archive.org/details/india.history.resource.100031",
+  "sthiti": "अंश पढ़ा (भारतीय खगोल वाला अनुच्छेद)",
+  "kya": "\"idée fine et importante, qui nous paraît maintenant si simple, que nous en sentons à peine, le mérite\"; यह विचार आर्किमिडीज़ और अपोलोनियस से \"छूट गया\"",
+  "upyog": "क-1.02"
+ },
+ "स-1.197": {
+  "head": "D. E. Knuth, \"Johann Faulhaber and Sums of Powers\", Mathematics of Computation 61 (1993), 277-294 (arXiv: math/9207222)",
+  "prakar": "समीक्षित लेख",
+  "kahan": "https://arxiv.org/abs/math/9207222",
+  "sthiti": "अंश पढ़ा (पृ. 1-3: फ़ाउलहाबर के 1631 के सूत्र और उनका सामान्य कथन)",
+  "kya": "Academia Algebrae (Augsburg 1631) में Σn¹ से Σn¹⁷ तक विषम घातों के सूत्र; \"he states only that the leading coefficient in Σn^(2m−1) will be 2^(m−1)/m\"; उपपत्ति नहीं",
+  "uddharan": "\"Other mathematicians had studied Σn1, Σn2, …, Σn7 and he had previously gotten as far as Σn12\"",
+  "upyog": "क-1.03"
+ },
+ "स-1.198": {
+  "head": "T. L. Heath (सं. और अनु.), \"The Works of Archimedes\", Cambridge, 1897",
+  "prakar": "मूल ग्रंथ का अनुवाद, भूमिका सहित",
+  "kahan": "https://archive.org/details/worksofarchimede00arch",
+  "sthiti": "अंश पढ़ा (भूमिका में On Spirals 10-11 और 24 का सार)",
+  "kya": "h² + (2h)² + … + (nh)² > ⅓ n (nh)² > h² + … + ((n−1)h)²; इससे सर्पिल का क्षेत्रफल वृत्त का एक-तिहाई",
+  "upyog": "क-1.03"
+ },
+ "स-1.199": {
+  "head": "M. Chasles, \"Note sur les équations indéterminées du second degré. Formules d'Euler … Leur identité avec celles des algébristes indiens et arabes …\", Journal de mathématiques pures et appliquées 2 (1837), 37-50",
+  "prakar": "यूरोपीय मूल लेख",
+  "kahan": "https://archive.org/details/s1journaldemat02liou",
+  "sthiti": "अंश पढ़ा (पृ. 37-39 और 44-45: यूलर के सूत्र, भारतीय पूर्वता का कथन, अरबों के रास्ते संचरण का प्रस्ताव; ज्यामितीय उपपत्ति वाला भाग नहीं पढ़ा)",
+  "kya": "\"cette solution … se trouve dans les ouvrages indiens, depuis plus de douze siècles\"; संचरण का प्रस्ताव: भारत → अरब → फ़िबोनाची → पाचोली, कार्दानो, तीन तर्कों सहित",
+  "uddharan": "\"cette solution, dont aucune trace ne s'est trouvée dans Diophante, … se trouve dans les ouvrages indiens, depuis plus de douze siècles\"",
+  "upyog": "ख-1.03, क-1.04"
+ },
+ "स-1.200": {
+  "head": "R. B. McClenon, \"Leonardo of Pisa and his Liber Quadratorum\", American Mathematical Monthly 26 (1919), 1-8",
+  "prakar": "लेख",
+  "kahan": "https://archive.org/details/jstor-2974039",
+  "sthiti": "अंश पढ़ा (पृ. 4-5, प्रस्ताव VI)",
+  "kya": "दो वर्गों वाले गुणनफल-प्रमेय को \"Leonardo's Theorem\" कहने का प्रस्ताव; ब्रह्मगुप्त और दिओफ़न्तस का नाम नहीं",
+  "uddharan": "\"This very important theorem should be called Leonardo's Theorem\"",
+  "upyog": "ख-1.03"
+ },
+ "स-1.201": {
+  "head": "Leonardo Pisano, \"Liber quadratorum\" (1225), Scritti di Leonardo Pisano, खंड 2, सं. B. Boncompagni, Roma, 1862",
+  "prakar": "यूरोपीय मूल ग्रंथ (लातीनी)",
+  "kahan": "https://archive.org/details/bub_gb_RUvn55EoS3AC",
+  "sthiti": "अंश पढ़ा (दो वर्गों के गुणनफल वाला प्रस्ताव और उसकी रेखाखंडों वाली उपपत्ति का आरंभ; OCR बिगड़ा)",
+  "kya": "\"Si quatuor numeri non proportionales ponuntur … egredietur numerus, qui duobus modis equabitur duobus quadratis numeris\"",
+  "upyog": "ख-1.03"
+ }
+}

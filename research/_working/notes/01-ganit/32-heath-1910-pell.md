@@ -1,0 +1,9 @@
+# T. L. Heath, Diophantus of Alexandria, 2nd ed., Cambridge 1910, Supplement II (pp. 277-292) + pp. 121-124
+file S/lib/ia/diophantusofalex00heatiala.txt lines 16840-17600, 6690-6760 | https://archive.org/details/diophantusofalex00heatiala | अंश पढ़ा (पूरक खंड 2 का यह भाग)
+- यूनान: पायथागोरसवादी 2x²-y²=±1 के सारे हल; आर्किमिडीज़ √3 के मान (ज़्यूथन और टैनरी का अनुमान); "गाय की समस्या" x²-4729494y²=1 तक जाती है, सबसे छोटा हल 46 और 41 अंक; "Whether Archimedes was actually able to solve … difference of opinion".
+- डायोफ़ैंटस VI.15 उपप्रमेय: ax²+b=□ का एक हल मिले तो और मिलते हैं.
+- p. 281: "Whether this method was evolved by the Indians themselves, or was due to Greek influence and inspiration, is disputed. Hankel held the former view; Tannery held the latter … The question presumably cannot be finally decided unless by the discovery of fresh documents; but … they are, I think, rather in favour of the hypothesis of ultimate Greek origin."
+- p. 284-285: Hankel: "It is above all praise; it is certainly the finest thing which was achieved in the theory of numbers before Lagrange"; Heath: "the Indian method is, remarkably enough, the same as that which was rediscovered and expounded by Lagrange in his memoir of 1768. Nothing is wanting to the cyclic method except the proof that it will in every case lead to the desired result … it was this proof which Lagrange first supplied."
+- गलती: Heath चक्रवाल को ब्रह्मगुप्त के समय का बताते हैं; ब्रह्मगुप्त में केवल भावना है, चक्रवाल जयदेव (1073 से पहले) में मिलता है (1954 में पता चला).
+- p. 285: फ़र्मा, फ़रवरी 1657, फ़्रेनिकल को पत्र; 61 और 109. p. 286: ब्राउंकर; वालिस के पत्र 17 दिसंबर 1657, 30 जनवरी 1658; Algebra ch. 98; Euler ने भूल से Pell कहा; Pell का इस समीकरण से कोई संबंध नहीं (Eneström 1902, Wertheim).
+- p. 287: फ़र्मा ने बाद में लिखा कि फ़्रेनिकल और वालिस ने सामान्य उपपत्ति नहीं दी; वह "descente" से सिद्ध करता है.

@@ -1,0 +1,304 @@
+[
+ {
+  "id": "स-1.84",
+  "head": "N. Handa, P. Taneja, \"Methods of Interpolation in Indian Astronomy\", Indian Journal of History of Science 49(3), 2014, 251-259",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol49_3_3_NHanda.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ब्रह्मगुप्त के बराबर और असमान खण्डों के नियम, भास्कर द्वितीय का रूप, तुलना की तालिका। कमज़ोर स्रोत: कुछ हवाले विकिपीडिया के हैं, और \"इतिहास में पहली बार\" वाला वाक्य चीन (600) के कारण ग़लत है।",
+  "uddharan": "\"for the first time in the history of mathematics\"",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.85",
+  "head": "R. C. Gupta, \"Munīśvara's Modification of Brahmagupta's Rule for Second Order Interpolation\", Indian Journal of History of Science 14(1), 1979",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol14_1_5_RCGupta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ब्रह्मगुप्त का नियम दूसरे अंतर तक न्यूटन-स्टर्लिंग सूत्र के बराबर; मुनीश्वर (1646) का बार-बार दोहराने वाला रूप; 24° का उदाहरण।",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.86",
+  "head": "V. M. Mallayya, \"Sines and Interpolation in India\", Indian Journal of History of Science 47(4), 2012, 737-770",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_10_Malaya.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "आर्यभट से माधव तक ज्या-सारणियाँ; ध्यानग्रहोपदेश और खण्डखाद्यक का नियम; गोविन्दस्वामिन्, वटेश्वर (904, 96 ज्याएँ), भास्कर द्वितीय, गणेश, परमेश्वर के रूप।",
+  "uddharan": "\"exactly the Newton-Stirling's interpolation formula up to second order term\"",
+  "upyog": "क-1.05, क-1.19"
+ },
+ {
+  "id": "स-1.87",
+  "head": "Qu Anjing, \"The Third Approach to the History of Mathematics in China\", ICM 2002, खंड 3; arXiv math/0305024",
+  "prakar": "शोध पत्र (सम्मेलन कार्यवाही)",
+  "kahan": "https://arxiv.org/abs/math/0305024",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "लियू झुओ, हुआंगजी ली (600): बराबर खण्डों का दूसरे अंतर वाला सूत्र; यी-शिंग, दायान ली (724): असमान खण्डों का सूत्र; आधुनिक पहचान याबूती (1944) और ली यान (1957) से। भारत की बात नहीं है।",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.88",
+  "head": "J. Hill Williams (अनु.), \"Briggs's Method of Interpolation; being a translation of the 13th chapter and part of the 12th of the preface to the Arithmetica Logarithmica\", Journal of the Institute of Actuaries 14, 1868",
+  "prakar": "मूल यूरोपीय ग्रंथ (1624) का अनुवाद",
+  "kahan": "https://archive.org/details/jstor-41135143",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "दूसरे अंतर बराबर न हों तो दोनों का आधा जोड़; पाँच भाग करने की विधि 20वें अंतर तक; ज्या के दूसरे, चौथे, छठे और आठवें अंतर ज्या के अनुपात में। भारत या अरब का नाम नहीं।",
+  "uddharan": "\"For the Sines and their Second, Fourth, Sixth, and Eighth differences are always proportional\"",
+  "upyog": "क-1.05, क-1.19"
+ },
+ {
+  "id": "स-1.89",
+  "head": "B. Datta, A. N. Singh (संशोधन K. S. Shukla), \"Hindu Trigonometry\", Indian Journal of History of Science 18(1), 1983, 39-108",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol18_1_5_BDatta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ज्या शब्द की यात्रा; सूर्यसिद्धान्त 2.15-16 और आर्यभटीय 2.12 के दो पाठ (परमेश्वर; प्रभाकर आदि); देलाम्ब्र (1817) का लंबा उद्धरण; ब्रह्मगुप्त, मञ्जुल, वटेश्वर, गोविन्दस्वामिन्, भास्कर द्वितीय (कारण सहित) और कमलाकर तक अंतर्वेशन की पूरी परंपरा।",
+  "uddharan": "\"Aryabhata I does not appear to have used this formula consistently to calculate the whole table.\"",
+  "upyog": "क-1.02, क-1.05, क-1.19"
+ },
+ {
+  "id": "स-1.90",
+  "head": "M. Folkerts, D. Launert, A. Thom, \"Jost Bürgi's Method for Calculating Sines\", Historia Mathematica 43, 2016; arXiv 1510.03180",
+  "prakar": "शोध पत्र (समीक्षित), मूल 1592 पांडुलिपि पर",
+  "kahan": "https://arxiv.org/abs/1510.03180",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "ब्युर्गी की Fundamentum Astronomiae (22 जुलाई 1592 को सम्राट को दी गई): दूसरे अंतर से बार-बार जोड़कर सारी ज्याएँ; टॉलेमी की विधि का सार; भारत → अरब → टोलेडो ज्या-सारणी की कड़ी (त्रिज्या 150)। आर्यभट के अंतर-नियम का नाम नहीं।",
+  "uddharan": "\"All procedures … described so far are based in principle on the method which Ptolemy had presented\"",
+  "upyog": "क-1.02, क-1.05, क-1.19"
+ },
+ {
+  "id": "स-1.91",
+  "head": "J. Playfair, \"Observations on the Trigonometrical Tables of the Brahmins\", Transactions of the Royal Society of Edinburgh 4, 1798, 83-106 (6 अप्रैल 1795 को पढ़ा)",
+  "prakar": "मूल यूरोपीय लेख",
+  "kahan": "https://archive.org/details/transactionsofro04murr",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "सूर्यसिद्धान्त की ज्या-सारणी का नियम विएत के प्रमेय के बराबर; टॉलेमी और अरबों में नहीं मिला। भूलें: सूर्यसिद्धान्त को लगभग 2000 ई.पू. का मानना, और सब मान आधी कला के भीतर कहना।",
+  "uddharan": "\"this property of the table of sines, which has been so long known in the East, was not observed by the mathematicians of Europe till about two hundred years ago\"",
+  "upyog": "क-1.02, क-1.19"
+ },
+ {
+  "id": "स-1.92",
+  "head": "R. C. Gupta, \"Fractional Parts of Āryabhaṭa's Sines and Certain Rules found in Govindasvāmi's Bhāṣya on the Mahābhāskarīya\", Indian Journal of History of Science 6(1), 1971, 51-59",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol06_1_5_RCGupta.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "24 ज्या-अंतरों की पूरी तालिका; गोविन्दस्वामिन् (लगभग 800-850) के सूक्ष्म मान और दूसरे क्रम का अंतर्वेशन।",
+  "upyog": "क-1.05, क-1.19"
+ },
+ {
+  "id": "स-1.93",
+  "head": "ब्रह्मगुप्त, \"खण्डखाद्यक\", चतुर्वेद पृथूदक की टीका सहित, सं. P. C. Sengupta, कलकत्ता विश्वविद्यालय, 1941",
+  "prakar": "मूल ग्रंथ और टीका",
+  "kahan": "https://archive.org/details/dli.calcutta.10628",
+  "sthiti": "अंश पढ़ा (उत्तर भाग, अध्याय 9 का ज्या-संस्कार वाला भाग और भूमिका)",
+  "kya": "श्लोक 9.8 और उस पर पृथूदक की शब्द-शब्द टीका, उदाहरण सहित; 9.12-13 केवल भट्टोत्पल के पाठ से; संपादन बर्लिन, कलकत्ता और डेक्कन कॉलेज की तीन प्रतियों से, जिनकी भूलें एक जैसी हैं।",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.94",
+  "head": "P. C. Sengupta (अनु.), \"The Khaṇḍakhādyaka, an Astronomical Treatise of Brahmagupta\", कलकत्ता विश्वविद्यालय, 1934",
+  "prakar": "अनुवाद और टिप्पणी",
+  "kahan": "https://archive.org/details/dli.calcutta.10407",
+  "sthiti": "अंश पढ़ा (भूमिका xx-xxviii; पृ. 137, 141-146)",
+  "kya": "9.8 का अनुवाद और 57° का उदाहरण; भट्टोत्पल के पाठ पर संदेह; पहली आधुनिक व्याख्या इसी लेखक ने 1931 में छापी थी। \"इतिहास में पहले व्यक्ति\" वाला दावा चीन के कारण अब नहीं टिकता।",
+  "uddharan": "\"Bhattotpala's text is also unreliable\"",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.95",
+  "head": "भास्कर प्रथम, \"महाभास्करीय\", गोविन्दस्वामिन् का भाष्य और परमेश्वर की सिद्धान्तदीपिका, सं. T. S. Kuppanna Shastri, मद्रास, 1957",
+  "prakar": "मूल ग्रंथ और टीकाएँ",
+  "kahan": "https://archive.org/details/hDJj_mahabhaskariya-of-bhaskaracharya-with-bhashya-of-govinda-swami-and-siddhanta-dip",
+  "sthiti": "अंश पढ़ा (4.22 पर भाष्य और दीपिका, पृ. 201-202)",
+  "kya": "गोविन्दस्वामिन् का दूसरे अंतर वाला नियम (गच्छद्यातगुणान्तराहतवपुः…) और परमेश्वर का सामान्य रूप (चापस्य गतगन्तव्यखण्डसंवर्गताडितात्…)। OCR में कुछ अक्षर संदिग्ध।",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.96",
+  "head": "वटेश्वर, \"वटेश्वरसिद्धान्त\" (904), सं. K. S. Shukla, INSA",
+  "prakar": "मूल ग्रंथ",
+  "kahan": "https://archive.org/details/VatesvaraSiddhantaSanskritText",
+  "sthiti": "अंश पढ़ा (स्फुटगत्यधिकार 1.63-73)",
+  "kya": "दूसरे अंतर के कई बराबर नियम; ज्या निकालने और उलटा चाप निकालने, दोनों के लिए। OCR में कुछ अक्षर संदिग्ध।",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.97",
+  "head": "J. Needham, \"Science and Civilisation in China\", खंड 3, Cambridge, 1959",
+  "prakar": "मानक इतिहास ग्रंथ",
+  "kahan": "https://archive.org/details/science-and-civilisation-in-china-vol.-3-mathematics-and-the-sciences-of-the-hea",
+  "sthiti": "अंश पढ़ा (पृ. 12, 108-109, 123-125, 148, 175, 202-203, 394 और शून्य-स्थानमान वाले पन्ने)",
+  "kya": "लियू झुओ (604) और ली शुन-फेंग के पंचांगों में अंतर-विधि; 718 में गौतम सिद्धार्थ का भारतीय पंचांग और ज्या-सारणी का चीनी अनुवाद, जो वहाँ टिका नहीं; बाबिल की सीधी सारणियाँ।",
+  "uddharan": "\"A thorough study of the method of finite differences as used by the medieval Chinese astronomers is much needed\"",
+  "upyog": "क-1.02, क-1.05, क-1.19"
+ },
+ {
+  "id": "स-1.98",
+  "head": "E. T. Whittaker, G. Robinson, \"The Calculus of Observations\", Blackie, 1924",
+  "prakar": "पाठ्यपुस्तक",
+  "kahan": "https://archive.org/details/calculusofobserv031400mbp",
+  "sthiti": "अंश पढ़ा (§1, §8, §23, §41)",
+  "kya": "अंतर्वेशन के नामों का इतिहास: ग्रेगरी 1670, न्यूटन, स्टर्लिंग; ब्रह्मगुप्त का नाम नहीं। पर अंक-दर-अंक वर्गमूल और घनमूल की विधि को भारत का, अरबों के रास्ते यूरोप पहुँचा, लिखता है।",
+  "uddharan": "\"This formula, which was first given by Newton, was afterwards studied by Stirling and is called the Newton-Stirling formula\"",
+  "upyog": "क-1.02, क-1.05"
+ },
+ {
+  "id": "स-1.99",
+  "head": "J. V. Pepper, \"Thomas Harriot and the great mathematical tradition\", R. Fox (सं.), \"Thomas Harriot and His World\", 2012",
+  "prakar": "पुस्तक का अध्याय",
+  "kahan": "https://archive.org/details/0110-thomas-harriot-and-his-world-mathematics-exploration-and-natural-philosophy",
+  "sthiti": "अंश पढ़ा (अंतर्वेशन और द्विआधारी वाले पन्ने)",
+  "kya": "हैरियट (मृत्यु 1621) की पांडुलिपियों में अंतरों से सारणी बनाना, जो ब्रिग्स, ग्रेगरी और न्यूटन से पहले है; और लाइब्निज़ से पहले द्विआधारी अंकगणित के उदाहरण। मूल पांडुलिपि हमने नहीं देखी।",
+  "uddharan": "\"Most sources locate the origin of this in an explicit sense in Leibniz, but again Harriot is the forerunner\"",
+  "upyog": "क-1.05, क-1.08"
+ },
+ {
+  "id": "स-1.100",
+  "head": "B. N. Narahari Achar, \"Āryabhaṭa and the Table of Rsines\", Indian Journal of History of Science 37(2), 2002, 95-99",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol37_2_1_BNNAchar.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "टूमर (1973) के \"हिप्पार्कस से आई सारणी\" वाले मत का खंडन; हायाशी (1997) के हल का सार।",
+  "upyog": "क-1.19"
+ },
+ {
+  "id": "स-1.101",
+  "head": "A. K. Bag, \"A Note on the Sine Table in Ancient India\", Indian Journal of History of Science 7(1), 1972, 71-74",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol07_1_6_Notes_AKBag.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "वराहमिहिर की 24 ज्याएँ (त्रिज्या 120) टॉलेमी की आधी जीवाओं से लगभग विकला तक मिलती हैं: यूनानी संपर्क के पक्ष का सबसे मज़बूत तर्क।",
+  "upyog": "क-1.19"
+ },
+ {
+  "id": "स-1.102",
+  "head": "V. A. Singh, A. Kumar, \"Aryabhata and the Construction of the First Trigonometric Table\", arXiv 2309.13577, 2023",
+  "prakar": "शोध-पूर्व लेख (समीक्षित नहीं)",
+  "kahan": "https://arxiv.org/abs/2309.13577",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "आर्यभटीय 2.12 को आधुनिक finite difference और सरल आवर्त गति से जोड़ता है। सारणी के अंतिम पाँच मान ग्रंथ से एक-एक अलग छपे हैं, इसलिए सावधानी चाहिए।",
+  "upyog": "क-1.19"
+ },
+ {
+  "id": "स-1.103",
+  "head": "SciPy का स्रोत कोड (scipy/interpolate), और \"Fundamentals of Numerical Computation\" (मुक्त पाठ्यपुस्तक)",
+  "prakar": "आज का सॉफ़्टवेयर और पाठ्यपुस्तक",
+  "kahan": "https://github.com/scipy/scipy , https://github.com/fncbook/fnc",
+  "sthiti": "अंश पढ़ा (अंतर्वेशन वाले भाग)",
+  "kya": "बीच का मान निकालने की विधियाँ न्यूटन और लाग्रांज के नाम से; भारत या चीन का नाम नहीं।",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.104",
+  "head": "E. S. Kennedy, \"The Motivation of al-Bīrūnī's Second Order Interpolation Scheme\", 1978",
+  "prakar": "सम्मेलन लेख",
+  "kahan": "archive.org और Crossref पर शीर्षक से खोजा, प्रति नहीं मिली",
+  "sthiti": "नहीं खुला",
+  "kya": "केवल खोज-सार से पता है कि अल-बीरूनी की विधि ब्रह्मगुप्त से अलग थी। इस पर कोई निष्कर्ष नहीं टिका है।",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.105",
+  "head": "R. Rashed, \"Al-Samawʾal, al-Bīrūnī et Brahmagupta: les méthodes d'interpolation\", Arabic Sciences and Philosophy 1(1), 1991, 101-160",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://doi.org/10.1017/S0957423900001430",
+  "sthiti": "नहीं खुला",
+  "kya": "अरब जगत में ब्रह्मगुप्त की विधि पहुँची या नहीं, इस पर सबसे सीधा लेख। Crossref में केवल सूची-विवरण खुला। यह हमारी सबसे ज़रूरी अधूरी पढ़ाई है।",
+  "upyog": "क-1.05"
+ },
+ {
+  "id": "स-1.106",
+  "head": "Y. Mikami, \"The Development of Mathematics in China and Japan\", Teubner, 1913",
+  "prakar": "मानक इतिहास ग्रंथ",
+  "kahan": "https://archive.org/details/DevelopmentOfMat01MikaUMic",
+  "sthiti": "अंश पढ़ा (पृ. 57-61, 103-106)",
+  "kya": "थांग दरबार के भारतीय ज्योतिषी; 733 का आरोप कि यी-शिंग का पंचांग भारतीय पंचांग की नक़ल है, और वेधशाला की जाँच जिसमें आरोप नहीं टिका; 0 का चिह्न चीन में 13वीं शताब्दी से।",
+  "upyog": "क-1.02, क-1.05"
+ },
+ {
+  "id": "स-1.107",
+  "head": "V. A. Singh, \"India and the Calculus of Trigonometric Functions\", arXiv 2304.03684, 2023",
+  "prakar": "शोध-पूर्व लेख (समीक्षित नहीं)",
+  "kahan": "https://arxiv.org/abs/2304.03684",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "भास्कर द्वितीय की तात्कालिक गति को \"calculus\" कहने पर संशय: वे कोण के छोटे पर सीमित अंतर सोच रहे थे, समय के नहीं।",
+  "uddharan": "\"pre-Calculus or proto-Calculus at best\"",
+  "upyog": "क-1.17"
+ },
+ {
+  "id": "स-1.108",
+  "head": "F. Viète, \"Ad angularium sectionum analyticen theoremata\", सं. Alexander Anderson, Paris, 1615",
+  "prakar": "मूल यूरोपीय ग्रंथ (लातीनी)",
+  "kahan": "https://archive.org/details/bub_gb_q58_zsoFgzIC",
+  "sthiti": "अंश पढ़ा (प्रमेय 1 से 4)",
+  "kya": "प्रमेय 4: बराबर चापों की जीवाओं में सबसे छोटी का अगली से वही अनुपात जो किसी भी जीवा का अपनी दोनों पड़ोसियों के जोड़ से; यही आर्यभट-सूर्यसिद्धान्त के अंतर-नियम का दूसरा रूप है।",
+  "upyog": "क-1.19"
+ },
+ {
+  "id": "स-1.109",
+  "head": "सूर्यसिद्धान्त (GRETIL पाठ) और E. Burgess (अनु.), \"Translation of the Sûrya-Siddhânta\", Journal of the American Oriental Society 6, 1860",
+  "prakar": "मूल ग्रंथ और अनुवाद",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror (पाठ), https://archive.org/details/jstor-592174 (अनुवाद)",
+  "sthiti": "अंश पढ़ा (2.15-27 और टिप्पणी, पृ. 196-203)",
+  "kya": "ज्या-सारणी बनाने का नियम; देलाम्ब्र के आधार पर टिप्पणी कि ठीक भाजक 233.5 है, 225 नहीं, और हिंदुओं ने इसे शायद सारणी देखकर जाना।",
+  "uddharan": "\"probably known to the Hindus only by observation\"",
+  "upyog": "क-1.19"
+ },
+ {
+  "id": "स-1.110",
+  "head": "L. Gauckler, E. Hairer, C. Lubich, \"Dynamics, Numerical Analysis, and Some Geometry\", arXiv 1710.03946, 2017",
+  "prakar": "शोध पत्र (सम्मेलन कार्यवाही)",
+  "kahan": "https://arxiv.org/abs/1710.03946",
+  "sthiti": "अंश पढ़ा (§2)",
+  "kya": "Störmer (1907) और Verlet (1967) की विधि आज अणु-गति की गणना का मानक सूत्र; न्यूटन के Principia से संबंध।",
+  "uddharan": "\"The standard integrator of molecular dynamics, introduced to the field by Verlet in 1967 and used ever since\"",
+  "upyog": "क-1.19"
+ },
+ {
+  "id": "स-1.111",
+  "head": "W. E. Clark (अनु.), \"The Āryabhaṭīya of Āryabhaṭa\", University of Chicago Press, 1930",
+  "prakar": "अनुवाद",
+  "kahan": "https://archive.org/details/TheAryabhatiyaOfAryabhata",
+  "sthiti": "अंश पढ़ा (गणितपाद, पृ. 21-50)",
+  "kya": "2.12 का अनुवाद; टिप्पणी कि नियम को कड़ाई से चलाने पर सारणी से थोड़े अंतर आते हैं; 2.10 का π; 2.2 के स्थान-नाम।",
+  "upyog": "क-1.02, क-1.12, क-1.19, ख-1.02"
+ },
+ {
+  "id": "स-1.112",
+  "head": "T. Hayashi, \"Āryabhaṭa's Rule and Table for Sine-Differences\", Historia Mathematica 24(4), 1997, 396-406",
+  "prakar": "शोध पत्र (समीक्षित)",
+  "kahan": "https://doi.org/10.1006/hmat.1997.2160",
+  "sthiti": "नहीं खुला",
+  "kya": "2.12 और सारणी पर आज का मानक लेख। हम तक केवल [स-1.100] के सार से पहुँचा।",
+  "upyog": "क-1.19"
+ },
+ {
+  "id": "स-1.113",
+  "head": "OpenStax, \"Calculus, Volume 3\"",
+  "prakar": "पाठ्यपुस्तक (अमेरिका, मुक्त)",
+  "kahan": "https://github.com/openstax/osbooks-calculus-bundle , फ़ाइल modules/m54044/index.cnxml",
+  "sthiti": "अंश पढ़ा (Applications: Simple Harmonic Motion)",
+  "kya": "सरल आवर्त गति का दूसरे अवकलज वाला समीकरण; इतिहास या भारत का नाम नहीं।",
+  "upyog": "क-1.19"
+ },
+ {
+  "id": "स-1.114",
+  "head": "आर्यभटीय, भास्कर प्रथम के भाष्य (629) सहित, GRETIL पाठ (सं. K. S. Shukla, INSA 1976 पर आधारित)",
+  "prakar": "मूल ग्रंथ और टीका",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror (फ़ाइल sa_AryabhaTa-AryabhaTIya-comm)",
+  "sthiti": "अंश पढ़ा (गणितपाद 1-12, 32-33 और उन पर भाष्य)",
+  "kya": "2.12 पर प्रभाकर की व्याख्या अंकों सहित और भास्कर प्रथम की असहमति (\"अनर्थकम्\"); स्थान-नाम और कुट्टक के भाष्य।",
+  "upyog": "क-1.02, क-1.12, क-1.19, ख-1.02"
+ },
+ {
+  "id": "स-1.115",
+  "head": "NCERT, \"Mathematics\", कक्षा 10",
+  "prakar": "पाठ्यपुस्तक (भारत)",
+  "kahan": "https://archive.org/details/ncert-jemh1",
+  "sthiti": "अंश पढ़ा (त्रिकोणमिति का ऐतिहासिक भाग; π और बौधायन वाले अंश)",
+  "kya": "ज्या (sine) का आज वाला रूप आर्यभटीय से; ज्या → जीवा → jaib → sinus की कथा।",
+  "uddharan": "\"The first use of the idea of 'sine' in the way we use it today was in the work Aryabhatiyam by Aryabhata, in A.D. 500.\"",
+  "upyog": "क-1.19, ख-1.01, ख-1.02"
+ }
+]

@@ -1,0 +1,15 @@
+title:(asia de joao de barros) AND title:(decada primeira)
+creator:(barros, joao) AND year:[1550 TO 1800]
+title:(da asia de joao de barros)
+creator:(barros) AND title:(dos feitos que os portuguezes)
+creator:(tibbetts) AND title:(arab navigation)
+title:(geography of strabo) AND year:1917
+title:(strabo) AND title:(vol 1 OR vol_1 OR volume 1) AND (jones OR hamilton)
+creator:(pliny) AND title:(natural history) AND creator:(bostock)
+creator:(krishnaswami OR kosambi) AND title:(monsoon)
+creator:(congreve) AND (mariners OR coromandel)
+creator:(rawlinson) AND title:(intercourse between india and the western world)
+creator:(mookerji) AND title:(indian shipping)
+creator:(hornell) AND title:(boat designs OR indian boat)
+creator:(edye) AND (vessels OR ceylon)
+creator:(solvyns) AND title:(hindous)

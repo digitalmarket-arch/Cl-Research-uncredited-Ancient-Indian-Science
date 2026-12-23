@@ -1,0 +1,11 @@
+title:(chemical essays) AND creator:(watson)
+title:(alloy OR zinc) AND title:(history) AND (champion OR zawar)
+creator:(heath) AND title:(steel) AND date:[1830 TO 1860]
+creator:(voysey) AND title:(steel)
+title:(damas OR damascus) AND title:(acier OR steel) AND date:[1800 TO 1900]
+creator:(breant)
+creator:(anossow OR anosov)
+creator:(raynal) AND title:(histoire philosophique)
+title:(physical and chemical essays) AND creator:(bergman)
+creator:(craddock) AND title:(zinc OR metallurgy)
+title:(zawar OR jawar) AND (mines OR zinc)

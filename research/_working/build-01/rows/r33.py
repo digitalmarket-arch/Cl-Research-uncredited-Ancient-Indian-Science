@@ -1,0 +1,3 @@
+V=[dict(i='श-1.66',m='अष्टादशकोच्छ्रायः वंशः वातेन पातितः मूलात् । षड्गत्वा असौ पतितः त्रिभुजम् कृत्वा क्व भग्नः स्यात् ॥ ४ ॥ (GRETIL का पद-विभक्त पाठ)'),
+   dict(i='श-1.64',t='शब्दशः (इस शोध का): पदों की संख्या, उसमें एक जोड़कर, और (दुगुनी संख्या में) एक जोड़कर, इन तीनों के गुणनफल का छठा भाग वर्गों का जोड़ है; (1 से n तक के) जोड़ का वर्ग घनों का जोड़ है। प्रकाशित अनुवाद (Clark 1930): "The sixth part of the product of three quantities consisting of the number of terms, the number of terms plus one, and twice the number of terms plus one is the sum of the squares. The square of the sum of the (original) series is the sum of the cubes" [स-1.111]। पाठ 1976 के छपे संस्करण से मिलाया [स-1.179]')]
+C=[]; K=[]; H=[]

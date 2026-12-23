@@ -1,0 +1,20 @@
+title:(mathematics textbook class XI) 
+title:(ncert mathematics class 11)
+title:(ncert class 9 mathematics textbook)
+title:(ncert) AND year:[2023 TO 2026]
+title:(mathematics) AND creator:(ncert)
+title:(ganita prakash) OR (ncert ganita prakash)
+creator:(NCERT)
+title:(works of john playfair)
+title:(encyclopaedia britannica) AND year:[1970 TO 2010]
+title:(britannica) AND title:(mathematics)
+title:(calculus) AND creator:(thomas OR stewart) AND year:[1990 TO 2016]
+title:(history of mathematics) AND creator:(boyer OR katz OR eves OR burton)
+title:(brahmins astronomy) OR title:(astronomie indienne)
+title:(journal of the royal asiatic society) AND year:[1907 TO 1912]
+title:(sridharacarya OR sridharacharya) AND title:(patiganita)
+title:(lilavati) AND title:(kriyakramakari OR ganesa OR buddhivilasini)
+title:(manava sulba OR baudhayana srauta)
+title:(satapatha brahmana) AND creator:(eggeling)
+title:(plimpton) OR title:(mathematical cuneiform texts)
+title:(nine chapters mathematical art)

@@ -1,0 +1,51 @@
+== 1502 Oct 1
+   Trivandrum                   first 13:01 (alt 68.5, shadow 2.8 ft)  greatest 14:50 (alt 45.1) magnitude 0.914, partial;  last 16:24 (alt 22.5)
+        sunrise to first contact 17.37 gh, sunrise to last contact 25.83 gh, last contact to sunset 3.83 gh
+   Trkkantiyur                  first 12:49 (alt 68.7, shadow 2.7 ft)  greatest 14:38 (alt 46.9) magnitude 0.881, partial;  last 16:14 (alt 24.4)
+        sunrise to first contact 16.81 gh, sunrise to last contact 25.37 gh, last contact to sunset 4.20 gh
+   Rameswaram                   first 13:15 (alt 65.5, shadow 3.2 ft)  greatest 15:02 (alt 42.0) magnitude 0.870, partial;  last 16:34 (alt 19.9)
+        sunrise to first contact 17.92 gh, sunrise to last contact 26.24 gh, last contact to sunset 3.39 gh
+   Kanyakumari                  first 13:06 (alt 67.9, shadow 2.8 ft)  greatest 14:54 (alt 44.1) magnitude 0.914, partial;  last 16:28 (alt 21.6)
+        sunrise to first contact 17.58 gh, sunrise to last contact 25.99 gh, last contact to sunset 3.68 gh
+   Tirunelveli                  first 13:06 (alt 67.5, shadow 2.9 ft)  greatest 14:54 (alt 44.0) magnitude 0.899, partial;  last 16:28 (alt 21.6)
+        sunrise to first contact 17.56 gh, sunrise to last contact 25.98 gh, last contact to sunset 3.68 gh
+   Thanjavur                    first 13:10 (alt 65.3, shadow 3.2 ft)  greatest 14:58 (alt 42.5) magnitude 0.842, partial;  last 16:30 (alt 20.5)
+        sunrise to first contact 17.71 gh, sunrise to last contact 26.05 gh, last contact to sunset 3.52 gh
+   central line: longitude, latitude, southern and northern limit, Moon/Sun size
+      74.0 E    7.94     6.04 ..   9.94   0.927   (0.00)
+      75.0 E    7.24     5.34 ..   9.14   0.926   (0.00)
+      76.0 E    6.59     4.69 ..   8.49   0.926   (0.00)
+      77.0 E    5.99     4.19 ..   7.89   0.926   (0.00)
+      78.0 E    5.42     3.62 ..   7.32   0.926   (0.00)
+      79.0 E    4.90     3.10 ..   6.70   0.925   (0.00)
+      80.0 E    4.42     2.62 ..   6.22   0.925   (0.00)
+      81.0 E    3.97     2.27 ..   5.77   0.925   (0.00)
+== 1517 Jun 19
+   Harihar                      first 07:57 (alt 32.2, shadow 11.1 ft)  greatest 09:31 (alt 53.7) magnitude 0.937, partial;  last 11:28 (alt 78.4)
+        sunrise to first contact 5.94 gh, sunrise to last contact 14.74 gh, last contact to sunset 17.40 gh
+   Trkkantiyur                  first 07:53 (alt 30.2, shadow 12.0 ft)  greatest 09:27 (alt 51.5) magnitude 0.916, partial;  last 11:25 (alt 75.0)
+        sunrise to first contact 5.51 gh, sunrise to last contact 14.34 gh, last contact to sunset 17.25 gh
+   Alattur                      first 07:57 (alt 31.1, shadow 11.6 ft)  greatest 09:32 (alt 52.6) magnitude 0.905, partial;  last 11:31 (alt 75.8)
+        sunrise to first contact 5.68 gh, sunrise to last contact 14.60 gh, last contact to sunset 16.99 gh
+   Trivandrum                   first 07:56 (alt 30.0, shadow 12.1 ft)  greatest 09:30 (alt 51.2) magnitude 0.838, partial;  last 11:30 (alt 73.5)
+        sunrise to first contact 5.47 gh, sunrise to last contact 14.36 gh, last contact to sunset 16.88 gh
+   Hampi                        first 08:01 (alt 33.5, shadow 10.6 ft)  greatest 09:36 (alt 55.2) magnitude 0.923, partial;  last 11:34 (alt 79.9)
+        sunrise to first contact 6.19 gh, sunrise to last contact 15.05 gh, last contact to sunset 17.22 gh
+   central line: longitude, latitude, southern and northern limit, Moon/Sun size
+      74.0 E   12.13    11.23 ..  13.03   0.952   (0.00)
+      75.0 E   12.64    11.74 ..  13.54   0.952   (0.00)
+      76.0 E   13.14    12.24 ..  14.04   0.953   (0.00)
+      77.0 E   13.63    12.73 ..  14.53   0.953   (0.00)
+      78.0 E   14.11    13.21 ..  15.01   0.953   (0.00)
+      79.0 E   14.57    13.67 ..  15.47   0.954   (0.00)
+      80.0 E   15.02    14.12 ..  15.92   0.954   (0.00)
+      81.0 E   15.46    14.56 ..  16.36   0.954   (0.00)
+7:def poly(c,T): return sum(a*T**i for i,a in enumerate(c))
+8:def rows(mod): return mod.ORBITAL_ELEM   # L,a,e,i,Omega,pi : mean equinox of date
+9:def Lmean(mod,jd):
+11:def sun(jd):
+13:def kepler_true(mod,jd):
+20:def vsop_L(mod,jd):
+25:def wrap(x): return (x+180)%360-180
+
+[exited with code 0]

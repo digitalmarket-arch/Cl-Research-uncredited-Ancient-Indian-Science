@@ -1,0 +1,24 @@
+title:(china review) AND year:[1873 TO 1876]
+creator:(giles, herbert) AND title:(historic china OR chinese sketches)
+title:(record for the washing away) OR title:(washing away of wrongs)
+creator:(nadkarni OR modi) AND title:(medical jurisprudence)
+creator:(chevers) AND title:(medical jurisprudence)
+creator:(gribble) AND title:(medical jurisprudence)
+title:(royal navy) AND title:(teak OR bombay built)
+creator:(low, charles rathbone) AND title:(indian navy)
+creator:(lambert OR phipps) AND title:(ship-building in india OR shipping)
+creator:(phipps, john) AND title:(ship building)
+title:(collection of papers) AND title:(ship building) AND india
+creator:(marre OR ferrand) AND title:(navigation)
+creator:(thomas, f w) AND title:(tibetan)
+creator:(hutton) AND title:(theory of rain)
+creator:(perrault) AND title:(origine des fontaines)
+creator:(halley) AND title:(evaporation OR vapour)
+creator:(mariotte) AND title:(eaux)
+title:(krishi) AND language:(san)
+creator:(howard, albert) AND year:[1905 TO 1945]
+creator:(howard, louise) AND title:(howard in india)
+creator:(balfour, francis) AND title:(cyclopaedia of india)
+creator:(tytler) AND india AND agriculture
+creator:(luthra) AND (smut OR wheat)
+creator:(butler, e j) AND title:(fungi and disease in plants)

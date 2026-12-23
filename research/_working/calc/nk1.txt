@@ -1,0 +1,32 @@
+A. Indian motion in 365 days, sidereal, and with 54" precession a year
+  SS           Saturn   12°12'19.25"  +prec 12°13'13.21"
+  SS           Jupiter  30°19'48.59"  +prec 30°20'42.56"
+  Aryabhata    Saturn   12°12'18.06"  +prec 12°13'12.02"
+  Aryabhata    Jupiter  30°19'49.82"  +prec 30°20'43.78"
+  Brahmagupta  Saturn   12°12'19.08"  +prec 12°13'13.04"
+  Brahmagupta  Jupiter  30°19'50.62"  +prec 30°20'44.59"
+B. modern: apparent mean motion in 365 days (tropical, mean equinox of date), Saturn and Jupiter
+===== Mercury n = 7305  largest real elongation from the mean Sun: 26.4 / -25.8
+(a) own constants, own means:  TS new rule, TS means : rms 2.46  median 1.38  95% 5.15  max 8.89
+                               old rule, Aryabhata means : rms 2.83  median 1.73  95% 5.72  max 10.30
+(c) modern means:              TS new rule            : rms 2.12  median 1.50  95% 4.38  max 6.14
+                               TS new rule, no mandakarna: rms 2.76  median 2.18  95% 5.04  max 6.49
+                               old rule (Aryabhata const.): rms 2.29  median 1.74  95% 4.39  max 6.72
+                               old rule without the half step: rms 2.37  median 1.88  95% 4.35  max 6.57
+    old rule with TS means     : rms 2.59  median 1.60  95% 5.21  max 8.84
+    no manda at all (circle)   : rms 4.34  median 3.37  95% 8.83  max 11.87
+(b) best constants, new form                 apogee 45, manda -0.2302, sighra 0.3668 : rms 1.72  median 1.42  95% 3.02  max 4.10
+(b) best constants, old form, no half step   apogee 225, manda 0.0924, sighra 0.3789 : rms 1.83  median 1.48  95% 3.21  max 3.58
+(b) best constants, old form with half step  apogee 225, manda 0.0941, sighra 0.3788 : rms 1.67  median 1.41  95% 2.78  max 3.73
+===== Venus n = 7305  largest real elongation from the mean Sun: 48.0 / -48.3
+(a) own constants, own means:  TS new rule, TS means : rms 1.14  median 0.48  95% 2.56  max 6.44
+                               old rule, Aryabhata means : rms 6.85  median 3.53  95% 18.21  max 29.55
+(c) modern means:              TS new rule            : rms 1.05  median 0.35  95% 2.21  max 6.92
+                               TS new rule, no mandakarna: rms 1.05  median 0.60  95% 2.09  max 4.02
+                               old rule (Aryabhata const.): rms 0.70  median 0.37  95% 1.28  max 3.91
+                               old rule without the half step: rms 0.78  median 0.35  95% 1.68  max 4.61
+    old rule with TS means     : rms 0.83  median 0.41  95% 1.54  max 5.32
+    no manda at all (circle)   : rms 1.46  median 0.76  95% 3.34  max 5.75
+(b) best constants, new form                 apogee 69, manda 0.0320, sighra 0.7219 : rms 0.38  median 0.25  95% 0.77  max 0.97
+(b) best constants, old form, no half step   apogee 249, manda -0.0268, sighra 0.7228 : rms 0.40  median 0.13  95% 0.95  max 1.36
+(b) best constants, old form with half step  apogee 69, manda 0.0278, sighra 0.7227 : rms 0.16  median 0.10  95% 0.31  max 0.73

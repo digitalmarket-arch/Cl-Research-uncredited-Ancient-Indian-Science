@@ -1,0 +1,21 @@
+A. Indian motion in 365 days, sidereal, and with 54" precession a year
+  SS           Saturn   12°12'19.25"  +prec 12°13'13.21"
+  SS           Jupiter  30°19'48.59"  +prec 30°20'42.56"
+  Aryabhata    Saturn   12°12'18.06"  +prec 12°13'12.02"
+  Aryabhata    Jupiter  30°19'49.82"  +prec 30°20'43.78"
+  Brahmagupta  Saturn   12°12'19.08"  +prec 12°13'13.04"
+  Brahmagupta  Jupiter  30°19'50.62"  +prec 30°20'44.59"
+B. modern: apparent mean motion in 365 days (tropical, mean equinox of date), Saturn and Jupiter
+zero point of the Tantrasangraha zodiac in 1500: tropical minus its own = 15.91 deg
+   Mercury real aphelion in 1500 in that zodiac: 234 ;  Tantrasangraha apogee 220, Aryabhata 210 ; e = 0.2055
+   Venus real aphelion in 1500 in that zodiac: 289 ;  Tantrasangraha apogee 80, Aryabhata 90 ; e = 0.0070
+   Mars real aphelion in 1500 in that zodiac: 131 ;  Tantrasangraha apogee 127, Aryabhata 118 ; e = 0.0929
+   Jupiter real aphelion in 1500 in that zodiac: 170 ;  Tantrasangraha apogee 172, Aryabhata 180 ; e = 0.0477
+   Saturn real aphelion in 1500 in that zodiac: 247 ;  Tantrasangraha apogee 240, Aryabhata 236 ; e = 0.0573
+   Sun: largest equation of centre 1.95 ; real apogee in 1500 in that zodiac 83 ; Indian apogee 78
+Mercury new rule, own constants, TRUE Sun as centre: rms 3.15  median 2.14  95% 6.76  max 9.30
+Mercury new form, best constants, mean Sun as centre : apogee 225 manda 0.2302 sighra 0.3668 rms 1.72  median 1.42  95% 3.02  max 4.10
+Mercury new form, best constants, TRUE Sun as centre : apogee 233 manda 0.2906 sighra 0.3588 rms 1.93  median 1.44  95% 3.75  max 5.28
+Venus new rule, own constants, TRUE Sun as centre: rms 2.20  median 1.11  95% 4.94  max 8.26
+Venus new form, best constants, mean Sun as centre : apogee 69 manda 0.0320 sighra 0.7219 rms 0.38  median 0.25  95% 0.77  max 0.97
+Venus new form, best constants, TRUE Sun as centre : apogee 319 manda 0.0061 sighra 0.7227 rms 0.53  median 0.20  95% 1.28  max 1.68
