@@ -166,9 +166,9 @@
 ### स-1.22 Carl B. Boyer, "A History of Mathematics", Wiley
 - प्रकार: पाठ्यपुस्तक (विश्वविद्यालय स्तर का इतिहास)
 - कहाँ खुला: https://archive.org/details/boyer-history-of-mathematics
-- स्थिति: अंश पढ़ा (भारत का अध्याय, फिबोनाची, पास्कल त्रिकोण और कैलकुलस से जुड़े पृष्ठ)
+- स्थिति: अंश पढ़ा (भारत का अध्याय, फिबोनाची, पास्कल त्रिकोण और कैलकुलस से जुड़े पृष्ठ; जिरार वाला पृष्ठ 306)
 - क्या मिला: फिबोनाची के अनुक्रम पर भारत का नाम नहीं है। पेल समीकरण और अंकों पर भारत का उल्लेख है।
-- किसमें प्रयोग: क-1.02, क-1.03, क-1.04, क-1.05, क-1.06, क-1.19, ख-1.01, ख-1.02
+- किसमें प्रयोग: क-1.02, क-1.03, क-1.04, क-1.05, क-1.06, क-1.19, ख-1.01, ख-1.02, क-1.15
 
 ### स-1.23 "Ganita Prakash" (NCERT, कक्षा 7) का निजी सार-संग्रह (vision-7)
 - प्रकार: पाठ्यपुस्तक का सार (पुस्तक स्वयं नहीं)
@@ -361,10 +361,10 @@
 ### स-1.48 T. L. Heath, "Diophantus of Alexandria", दूसरा संस्करण, Cambridge, 1910 (पूरक खंड: फ़र्मा और "Pell" समीकरण)
 - प्रकार: इतिहास-ग्रंथ (यूनानी गणित)
 - कहाँ खुला: https://archive.org/details/diophantusofalex00heatiala
-- स्थिति: अंश पढ़ा (पुस्तक 1 की परिभाषाएँ, पृ. 130; पूरक खंड का समीकरण 2x²−y²=1 और x²−Ay²=1 वाला भाग, छपे पृष्ठ 277-292; गाय की समस्या, 121-124)
+- स्थिति: अंश पढ़ा (पुस्तक 1 की परिभाषाएँ, पृ. 130; पुस्तक 3 का प्रश्न 19, पृ. 167; पूरक खंड का समीकरण 2x²−y²=1 और x²−Ay²=1 वाला भाग, छपे पृष्ठ 277-292; गाय की समस्या, 121-124)
 - क्या मिला: यूनानी पक्ष का सबसे पक्का संग्रह: पायथागोरस के अनुयायियों का हल, आर्किमिडीज़ की गाय की समस्या, डायोफ़ैंटस। हीथ को विधि का मूल यूनानी होना अधिक संभव लगता है, पर वे मानते हैं कि नया दस्तावेज़ मिले बिना निर्णय नहीं हो सकता। हैंकेल की प्रशंसा यहीं उद्धृत है। हीथ ने भूल से पूरी चक्र वाली विधि को ब्रह्मगुप्त के समय का बताया।
 - सीधा उद्धरण: "the Indian method is, remarkably enough, the same as that which was rediscovered and expounded by Lagrange in his memoir of 1768"
-- किसमें प्रयोग: क-1.04, क-1.12, क-1.15
+- किसमें प्रयोग: क-1.04, क-1.12, क-1.15, ख-1.03
 
 ### स-1.49 Pierre de Fermat, "Œuvres de Fermat", सं. P. Tannery और C. Henry, खंड 2 (1894) और खंड 3 (1896), Paris
 - प्रकार: यूरोपीय मूल पत्र
@@ -404,7 +404,7 @@
 - स्थिति: अंश पढ़ा (धारा 1 से 3)
 - क्या मिला: चक्रवाल पर आज चल रहा शोध। लेखक सर्वसमिका का श्रेय ब्रह्मगुप्त (628) को और पहली पूरी विधि का श्रेय भास्कर को देते हैं, और नापते हैं कि चक्रवाल को सतत भिन्न की विधि के लगभग 69 प्रतिशत चरण लगते हैं। यह हमारी अपनी गणना (69.6 प्रतिशत) से मिलता है।
 - सीधा उद्धरण: "In 628, Brahmagupta was the first to discover the identity (1.1)"
-- किसमें प्रयोग: क-1.04, ख-1.03
+- किसमें प्रयोग: क-1.04
 
 ### स-1.54 David Pingree, "Census of the Exact Sciences in Sanskrit", Series A, खंड 1-5, American Philosophical Society, Philadelphia, 1970-1994
 - प्रकार: पांडुलिपियों की सूची
@@ -472,7 +472,7 @@
 - कहाँ खुला: https://archive.org/details/tantrasangrahanilakanthasomyajiyuktidipikalaghuvrittiofsankarasarmak.v.vishveshv
 - स्थिति: अंश पढ़ा (अध्याय 2 की टीका के श्लोक 195-214, 246-299, 360-375 और 428-470, और मूल 2.10-15)
 - क्या मिला: π की श्रेणी और उसका अन्त्य-संस्कार, दूसरी तेज़ श्रेणियाँ, चापीकरण, ज्या और शर की श्रेणी, और कटपयादि में माधव के गुणांक। मूल श्लोक हमने OCR से मिलान कर के लिए हैं।
-- किसमें प्रयोग: क-1.03, क-1.05, क-1.18, ख-1.05
+- किसमें प्रयोग: क-1.03, क-1.05, ख-1.05
 
 ### स-1.63 नीलकण्ठ सोमयाजी, "आर्यभटीयभाष्य", गणितपाद, सं. के. साम्बशिव शास्त्री, Trivandrum Sanskrit Series 101, 1930
 - प्रकार: मूल ग्रंथ (संस्कृत) की टीका
@@ -503,7 +503,7 @@
 - स्थिति: पूरा पढ़ा
 - क्या मिला: पक्ष: युक्तिभाषा में कलन (calculus) का जन्म दिखता है। सीमा भी मानता है: केवल वृत्त और उससे जुड़े प्रश्न, सामान्य फलन का विचार नहीं। यूरोप तक पहुँचने का कोई दावा नहीं।
 - सीधा उद्धरण: "in the limited context of certain 'elementary' questions involving trigonometric functions"
-- किसमें प्रयोग: क-1.03, क-1.17, ख-1.02
+- किसमें प्रयोग: क-1.03, ख-1.02
 
 ### स-1.67 A. K. Bag, "Mādhava's sine and cosine series", Indian Journal of History of Science 11(1), 1976, 54-57
 - प्रकार: शोध पत्र (समीक्षित)
@@ -809,7 +809,7 @@
 - स्थिति: पूरा पढ़ा
 - क्या मिला: भास्कर द्वितीय की तात्कालिक गति को "calculus" कहने पर संशय: वे कोण के छोटे पर सीमित अंतर सोच रहे थे, समय के नहीं।
 - सीधा उद्धरण: "pre-Calculus or proto-Calculus at best"
-- किसमें प्रयोग: क-1.17
+- किसमें प्रयोग: open-questions.md (प-1.07, तात्कालिक गति; मामला नहीं लिखा गया)
 
 ### स-1.108 F. Viète, "Ad angularium sectionum analyticen theoremata", सं. Alexander Anderson, Paris, 1615
 - प्रकार: मूल यूरोपीय ग्रंथ (लातीनी)
@@ -923,14 +923,14 @@
 - स्थिति: अंश पढ़ा (अध्याय III, IV और VI पूरे; VII और VIII के अंश)
 - क्या मिला: भारतीय मूल के पक्ष और विपक्ष के सारे तर्क; शून्य; बगदाद 773; यूरोप की सबसे पुरानी तिथि वाली पांडुलिपि, स्पेन 976, और 992 की प्रति जिसमें भारत का नाम है।
 - सीधा उद्धरण: "Scire debemus in Indos subtilissimum ingenium habere …"
-- किसमें प्रयोग: क-1.02, क-1.18
+- किसमें प्रयोग: क-1.02
 
 ### स-1.123 B. Datta, A. N. Singh, "History of Hindu Mathematics: A Source Book", भाग 1, 1935 (एक खंड में पुनर्मुद्रण 1962)
 - प्रकार: शोध ग्रंथ
 - कहाँ खुला: https://archive.org/details/history-of-hindu-mathematics-1-bibhutibhusan-datta-avadesh-narayan-singh
 - स्थिति: अंश पढ़ा (पृ. 38-52, 73-104, 169-191, 238-246)
 - क्या मिला: स्थानमान वाले तिथि-सहित शिलालेखों की सूची; शून्य-चिह्न; वर्गमूल, घनमूल, नौ की जाँच और भिन्न के भारतीय नियम। "ईसा पूर्व 200" वाला निष्कर्ष अनुमान पर टिका है, इसलिए नहीं लिया।
-- किसमें प्रयोग: क-1.02, क-1.12, क-1.15, क-1.18
+- किसमें प्रयोग: क-1.02
 
 ### स-1.124 E. Hultzsch, "The two inscriptions of the Vaillabhattasvamin temple at Gwalior", Epigraphia Indica I, 1892, 154-162
 - प्रकार: शिलालेख का मूल पाठ और अनुवाद
@@ -1264,7 +1264,7 @@
 - स्थिति: अंश पढ़ा (भाग 1, खंड 1, §16-33, पृ. 4-8)
 - क्या मिला: ऋण को कर्ज़ मानकर −a × 3 = −3a; फिर तर्क कि −a × −b का फल −a × +b से उलटा होना चाहिए, इसलिए +ab; पाद-टिप्पणी में बाँटने वाले नियम (distributive law) से वही बात
 - सीधा उद्धरण: "−a by −b cannot produce the same result as −a by +b; but must produce a contrary result"
-- किसमें प्रयोग: क-1.15
+- किसमें प्रयोग: क-1.15, ख-1.03
 
 ### स-1.169 Lalitha Sarma R, Nagendra Pavana R. N., K. Ramasubramanian, "The conception of negative numbers: A study of Kṛṣṇa Daivajña's Bījapallava", Indian Journal of History of Science 59 (2024) 245-258
 - प्रकार: शोध पत्र (समीक्षित)
@@ -1272,5 +1272,63 @@
 - स्थिति: पूरा पढ़ा
 - क्या मिला: ब्राह्मस्फुटसिद्धान्त 18.30-35 के नियम, लेखकों के अनुसार शून्य ÷ शून्य को छोड़कर, आज के नियमों जैसे हैं; लीलावती 168 की "ऋणगता आबाधा दिग्वैपरीत्येन" और उस पर डेविड मम्फ़र्ड (2010) की टिप्पणी कि यूरोप में यह विचार वालिस से पहले नहीं मिलता; कृष्ण दैवज्ञ के बीजपल्लव (16वीं शताब्दी का अंत) में ऋण के तीन प्रकार (स्थान, काल, स्वामित्व), "वैपरीत्य" की परिभाषा, एक रेखा पर पूर्व-पश्चिम का उदाहरण और 15 − (−8) = 23
 - सीधा उद्धरण: "with the sole exception of zero divided by zero being zero, these are identical to their counterparts in modern algebra"
+- किसमें प्रयोग: क-1.15
+
+### स-1.170 L. E. Dickson, "History of the Theory of Numbers", खंड 3 (Quadratic and Higher Forms), Carnegie Institution of Washington, 1923
+- प्रकार: इतिहास-ग्रंथ (मानक संदर्भ)
+- कहाँ खुला: https://archive.org/details/historyoftheoryo03dick_0
+- स्थिति: अंश पढ़ा (अध्याय 3, "Composition of binary quadratic forms", पृ. 60-61)
+- क्या मिला: द्विघात रूपों के संयोजन (composition) का इतिहास दिओफ़न्तस के दो वर्गों वाले सूत्र से शुरू होता है; फिर: "The Hindu Brahmegupta (born 598 A. D.) and L. Euler employed the composition (x² − ey²)(x′² − ey′²) = X² − eY²"; और "Gauss was the first to treat the general problem"
+- सीधा उद्धरण: "Gauss was the first to treat the general problem"
+- किसमें प्रयोग: ख-1.03
+
+### स-1.171 C. F. Gauss, "Disquisitiones arithmeticae", Leipzig, 1801 (लातिन मूल)
+- प्रकार: यूरोपीय मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/disquisitionesa00gaus
+- स्थिति: अंश पढ़ा (अनुच्छेद 234-235, रूपों का संयोजन; OCR में अनुच्छेद संख्याएँ 254, 255 पढ़ी गई हैं)
+- क्या मिला: अनुच्छेद 234 से "formarum compositio" (रूपों का संयोजन) शुरू होता है; अनुच्छेद 235 की परिभाषा: जब रूप F, दो रूपों f और f′ के गुणनफल में बदल जाए (कुछ शर्तों के साथ), तो "formam F e formis f, f′ compositam vocabimus" (F को f और f′ से बना हुआ कहेंगे)
+- किसमें प्रयोग: ख-1.03
+
+### स-1.172 Gautam Chinta, Ajith Nair, "Explicit composition identities for higher composition laws", arXiv:2602.06898 (2026)
+- प्रकार: शोध पत्र (प्रीप्रिंट; समीक्षा की स्थिति ज्ञात नहीं)
+- कहाँ खुला: https://arxiv.org/abs/2602.06898
+- स्थिति: अंश पढ़ा (सार और भूमिका, पृ. 1-2)
+- क्या मिला: मंजुल भार्गव (2001 में सिद्ध, 2004 में छपा) के 2 × 2 × 2 घन वाले संयोजन-नियम गाउस के संयोजन को आगे बढ़ाते हैं; इस श्रेणी की सर्वसमिकाओं का "simplest and oldest example is the Brahmagupta-Fibonacci-Diophantus identity" बताया गया है
+- सीधा उद्धरण: "The simplest and oldest example is the Brahmagupta-Fibonacci-Diophantus identity"
+- किसमें प्रयोग: ख-1.03
+
+### स-1.173 Nicolas Chuquet, "Le Triparty en la science des nombres" (ल्यों, 1484 की पांडुलिपि), सं. A. Marre, Rome, 1881
+- प्रकार: यूरोपीय मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/TripartyEnLaScienceDesNombres
+- स्थिति: अंश पढ़ा (धन-ऋण के जोड़, घटाव, गुणा के नियम और विषय-सूची में भाग का नियम)
+- क्या मिला: चारों क्रियाओं के चिह्न-नियम: "Plus et plus, moins et moins, adioustons. Plus et moins soustrayons"; "Qui multiplie plus par plus et moins par moins Il en vient plus. Et qui multiplie plus par moins … Il en vient tousiours moins"; भाग का वैसा ही नियम; अकेली ऋण संख्याओं के उदाहरण (−9 में से −12 घटाने पर +3); पांडुलिपि 1881 तक छपी नहीं
+- किसमें प्रयोग: क-1.15
+
+### स-1.174 Simon Stevin, "Les œuvres mathématiques" (सं. A. Girard), Leiden, 1634 (L'Arithmétique मूल 1585)
+- प्रकार: यूरोपीय मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/yuvresmathemati00stev
+- स्थिति: अंश पढ़ा (गुणा के चिह्न वाला प्रमेय और उसकी दोनों उपपत्तियाँ)
+- क्या मिला: "Plus multiplié par plus, donne produit plus, & moins multiplié par moins, donne produit plus …" को प्रमेय कहकर (8 − 5) × (9 − 7) = 6 से सिद्ध किया, फिर एक ज्यामितीय उपपत्ति ("Autre démonstration géométrique")
+- किसमें प्रयोग: क-1.15
+
+### स-1.175 François Viète, "In artem analyticem isagoge", Tours, 1591
+- प्रकार: यूरोपीय मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/bub_gb_BWTyywN39KEC
+- स्थिति: अंश पढ़ा (बहुपदों के गुणन और चिह्नों वाला अनुच्छेद)
+- क्या मिला: (A − B) × (D − G) में दो ऋण पदों का गुणा "in compensationem" धन होता है, क्योंकि पहले अधिक घटा दिया गया था; OCR ख़राब, अर्थ साफ़
+- किसमें प्रयोग: क-1.15
+
+### स-1.176 Albert Girard, "Invention nouvelle en l'algèbre", Amsterdam, 1629
+- प्रकार: यूरोपीय मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/bub_gb_JMQoAAAAcAAJ
+- स्थिति: अंश पढ़ा (ऋण हलों की ज्यामितीय व्याख्या वाला अंश)
+- क्या मिला: "La solution par moins s'explique en Géométrie en rétrogradant, & le moins recule, là où le + avance"; उसके बाद एक चित्र जिसमें दो ऋण हल रेखा पर पीछे की ओर नापे गए हैं
+- किसमें प्रयोग: क-1.15
+
+### स-1.177 "九章算術" (नौ अध्याय), अध्याय 8 (方程), लियू हुई (263) की टीका सहित, Sibu congkan पाठ, Kanseki Repository KR3f0032
+- प्रकार: मूल ग्रंथ (चीनी)
+- कहाँ खुला: https://github.com/kanripo/KR3f0032
+- स्थिति: अंश पढ़ा (अध्याय 8 का 正負術, धन-ऋण का नियम, टीका सहित)
+- क्या मिला: "同名相除，異名相益，正無入負之，負無入正之 …"; टीका: "無入爲無對也" (सामने कुछ न हो); लाल छड़ धन, काली ऋण। ख़ाली स्थान सहित धन-ऋण का जोड़-घटाव; गुणा-भाग का नियम नहीं
 - किसमें प्रयोग: क-1.15
 
