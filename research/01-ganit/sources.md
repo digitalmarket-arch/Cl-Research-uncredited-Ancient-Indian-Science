@@ -74,7 +74,7 @@
 
 ### स-1.10 Ludwig Alsdorf, "The Pratyayas: Indian Contribution to Combinatorics", अनु. S. R. Sarma, Indian Journal of History of Science 26(1), 1991, 17-61 (जर्मन मूल 1933)
 - प्रकार: शोध पत्र
-- कहाँ खुला: https://insa.nic.in (INSA पत्रिका का अभिलेखागार, फ़ाइल Vol26_1_3_SRSarma)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol26_1_3_SRSarma.pdf
 - स्थिति: पूरा पढ़ा
 - क्या मिला: पिंगल, हेमचंद्र और केदार के प्रत्यय-सूत्रों का पाठ, अनुवाद और टीका। लेखक ने मेरु को पास्कल के त्रिकोण से मिलाया और लिखा कि इस ओर तब तक किसी का ध्यान नहीं गया था। वही यह भी कहते हैं कि पिंगल का दोहराया हुआ सूत्र और पूरा आठवाँ अध्याय बाद का जोड़ा हो सकता है।
 - सीधा उद्धरण: "to which no attention has been paid so far" (छपा पृष्ठ 19)
@@ -90,14 +90,14 @@
 
 ### स-1.12 A. K. Bag, "Binomial Theorem in Ancient India", Indian Journal of History of Science 1(1), 1966, 68-74
 - प्रकार: शोध पत्र
-- कहाँ खुला: https://insa.nic.in (INSA पत्रिका का अभिलेखागार, फ़ाइल Vol01_1_8_AKBag)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol01_1_8_AKBag.pdf
 - स्थिति: पूरा पढ़ा
 - क्या मिला: हलायुध का मेरु वाला गद्य और उसका अनुवाद; यूरोप में एपियन (1527) से पास्कल (1665) तक, और चीन में जिया शियान (लगभग 1100) से झू शिजिए (1303) तक की सूची। विरोधी मत (Luckey 1948) भी दिया कि मेरु का द्विपद-गुणांकों से संबंध नहीं।
 - किसमें प्रयोग: क-1.07
 
 ### स-1.13 Parmanand Singh, "Varga-prakṛti: The Cakravāla Method of its Solution and the Regular Continued Fractions", Indian Journal of History of Science 19(1), 1984, 1-17
 - प्रकार: शोध पत्र
-- कहाँ खुला: https://insa.nic.in (INSA पत्रिका का अभिलेखागार, फ़ाइल Vol19_1_1_PSingh)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol19_1_1_PSingh.pdf
 - स्थिति: पूरा पढ़ा
 - क्या मिला: चक्रवाल के चरणों की वितत भिन्न (continued fraction) से तुलना; दिखाया कि चक्रवाल कभी-कभी दो कदम एक साथ लेता है। सदा हल मिलने की उपपत्ति आधुनिक है, ग्रंथ में नहीं। 61, 67 और 97 के हल अंकों सहित।
 - किसमें प्रयोग: क-1.04
@@ -111,7 +111,7 @@
 
 ### स-1.15 Raja Sridharan, R. Sridharan और M. D. Srinivas, "Nārāyaṇa Paṇḍita's Enumeration of Combinations and Associated Representation of Numbers as Sums of Binomial Coefficients", Indian Journal of History of Science 47.4, 2012, 607-631
 - प्रकार: शोध पत्र
-- कहाँ खुला: https://insa.nic.in (INSA पत्रिका का अभिलेखागार, फ़ाइल Vol47_4_5_RSridhan)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_5_RSridhan.pdf
 - स्थिति: पूरा पढ़ा
 - क्या मिला: बृहत्संहिता 76.20 और 76.22 का अर्थ, भट्टोत्पल की पूरी तालिका (16, 120, 560, 1820) और उनका लोष्टक-प्रस्तार; नारायण का लड्डुक-चालन। शार्ङ्गदेव के प्रस्तार के बारे में लिखा कि उससे संख्या का factorial निरूपण निकलता है।
 - सीधा उद्धरण: "the so-called factorial representation of integers"
@@ -179,7 +179,7 @@
 
 ### स-1.24 B. Datta और A. N. Singh (संशोधन K. S. Shukla), "Use of Permutations and Combinations in India", Indian Journal of History of Science 27(3), 1992, 231-249
 - प्रकार: शोध पत्र
-- कहाँ खुला: https://insa.nic.in (INSA पत्रिका का अभिलेखागार, फ़ाइल Vol27_3_2_BDatta)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol27_3_2_BDatta.pdf
 - स्थिति: पूरा पढ़ा
 - क्या मिला: सुश्रुत के 63 रस-भेद, जैन आगम, शीलाङ्क (862) का भाग देने वाला नियम, श्रीधर और महावीर का सामान्य सूत्र, भास्कर, और नेमिचन्द्र (लगभग 975) का नष्ट-उद्दिष्ट। लेखक स्वयं मानते हैं कि पिंगल के सूत्र टीका के बिना नहीं खुलते।
 - किसमें प्रयोग: क-1.07, क-1.09
@@ -312,4 +312,19 @@
 - क्या मिला: 112-114 में चुनने का सामान्य नियम। भास्कर कहते हैं कि इसका उपयोग "छन्दश्चित्युत्तर" में है, जो ब्रह्मगुप्त के बीसवें अध्याय का नाम है। "खण्डमेरु" शब्द भी यहीं है। गणेश लिखते हैं कि इस नियम की वासना केवल गिनकर देखना है।
 - सीधा उद्धरण: "छन्दश्चित्युत्तरे छन्दस्युपयोगोऽस्य तद्विदाम्" (लीलावती 113)
 - किसमें प्रयोग: क-1.07, क-1.09
+
+### स-1.42 T. L. Heath, "A History of Greek Mathematics", 2 खंड, Clarendon Press, Oxford, 1921
+- प्रकार: इतिहास-ग्रंथ (यूनानी गणित)
+- कहाँ खुला: https://archive.org/details/historyofgreekm01heat ; https://archive.org/details/historyofgreekm02heat
+- स्थिति: अंश पढ़ा (खंड 1: ज़ेनोक्रेटीज़; खंड 2: हिप्पार्कस, और नीचे के मामलों में तुलना वाले भाग)
+- क्या मिला: यूनानी पक्ष की तुलना के लिए। ज़ेनोक्रेटीज़ और हिप्पार्कस ने मेलों की बड़ी गिनतियाँ दी थीं, पर उनके नियम नहीं बचे। हीथ हिप्पार्कस की संख्या पर लिखते हैं कि इन अंकों से कुछ निकालना असंभव लगता है।
+- सीधा उद्धरण: "it seems impossible to make anything of these figures" (खंड 2, हिप्पार्कस)
+- किसमें प्रयोग: क-1.07
+
+### स-1.43 C. Montelle, "Counting on the Past: The Birth of Combinatorics in Classical India", Proc. ICM 2026, खंड 7, 609-625, DOI 10.1137/25M180634X
+- प्रकार: शोध पत्र
+- कहाँ खुला: https://api.crossref.org/works/10.1137/25M180634X (केवल सूचना; लेख नहीं)
+- स्थिति: केवल सार (crossref की सूचना और खोज-परिणाम का सार देखा; लेख नहीं खुला)
+- क्या मिला: सार के अनुसार लेखिका ब्रह्मगुप्त के छंद-अध्याय को अनसुलझा मानती हैं। इससे कोई निष्कर्ष नहीं निकाला गया।
+- किसमें प्रयोग: क-1.07
 
