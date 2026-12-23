@@ -595,3 +595,40 @@
 - क्या मिला: इब्न अल-हैसम का वह संबंध जिससे एक घात का जोड़ अगली घात से जुड़ता है; अल-करजी और अल-समवाल का पास्कल-त्रिकोण।
 - किसमें प्रयोग: क-1.03, क-1.07
 
+### स-1.79 NCERT, "Mathematics", कक्षा 12, भाग 1
+- प्रकार: पाठ्यपुस्तक
+- कहाँ खुला: https://archive.org/details/ncert-lemh1
+- स्थिति: अंश पढ़ा (अध्याय 2 के अंत का "Historical Note", छपा पृष्ठ 54; पूरी फ़ाइल में माधव, नीलकण्ठ, Yuktibhasa शब्दों की खोज)
+- क्या मिला: युक्तिभाषा का नाम केवल sin(A+B) की उपपत्ति के लिए है; उसकी अनंत श्रेणियों की बात नहीं। माधव और नीलकण्ठ के नाम पुस्तक में नहीं मिले।
+- सीधा उद्धरण: "A sixteenth century Malayalam work Yuktibhasa … contains a proof for the expansion of sin (A + B)."
+- किसमें प्रयोग: क-1.03
+
+### स-1.80 S. N. Sen, "Scientific Works in Sanskrit, Translated into Foreign Languages and Vice-versa in the 18th and 19th Century A.D.", Indian Journal of History of Science 7(1), 1972, 44-70
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol07_1_5_SNSen.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: लेख पृ. 44-57 पूरा पढ़ा; पीछे की ग्रंथ-तालिका OCR में पढ़ने योग्य नहीं थी। 8वीं शताब्दी के अरबी अनुवाद, अल-ख़्वारिज़्मी से अडेलार्ड तक की कड़ी; मध्यकाल के उत्तरार्ध में संपर्क का टूटना; 1687 में ला लूबेर की लाई पहली खगोल-पांडुलिपि; मलाबार के हांक्सलेडेन का 1699 का अप्रकाशित संस्कृत व्याकरण।
+- सीधा उद्धरण: "During later medieval periods such contacts ceased, and cases of such activities also became few and far between."
+- किसमें प्रयोग: क-1.02, क-1.03
+
+### स-1.81 C. K. Raju, "Cultural Foundations of Mathematics: The Nature of Mathematical Proof and the Transmission of the Calculus from India to Europe in the 16th c. CE", Pearson Longman, 2007
+- प्रकार: पुस्तक
+- कहाँ खुला: https://archive.org/details/culturalfoundati0000raju
+- स्थिति: नहीं खुला
+- क्या मिला: केवल सूची का पन्ना खुला, पुस्तक का पाठ नहीं। इसका तर्क हमने समीक्षा [स-1.70] से जाना; इस पर कोई निष्कर्ष नहीं टिका है।
+- किसमें प्रयोग: क-1.03
+
+### स-1.82 V. J. Katz, "Ideas of Calculus in Islam and India", Mathematics Magazine 68(3), 1995, 163-174
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://doi.org/10.1080/0025570x.1995.11996307
+- स्थिति: नहीं खुला
+- क्या मिला: इब्न अल-हैसम के घात-योग और केरल की तुलना पर मानक लेख। खुली प्रति नहीं मिली; पढ़ने योग्य स्रोतों की सूची में रखा गया है।
+- किसमें प्रयोग: क-1.03
+
+### स-1.83 H. Suter, "Die Abhandlung über die Ausmessung des Paraboloides von el-Ḥasan b. el-Ḥasan b. el-Haitham", Bibliotheca Mathematica (3) 12, 1911-12
+- प्रकार: मूल अरबी ग्रंथ का जर्मन अनुवाद
+- कहाँ खुला: archive.org पर शीर्षक और पत्रिका से खोजा
+- स्थिति: नहीं खुला
+- क्या मिला: घातों के जोड़ का इब्न अल-हैसम वाला नियम इसी में है। हम तक केवल बाद के तीन लेखों [स-1.56, स-1.74, स-1.78] से पहुँचा।
+- किसमें प्रयोग: क-1.03
+
