@@ -1,0 +1,14 @@
+10 Nov 1425 (1425, 11, 10.5)
+   Gokarna                      first 15:41 (alt 25.9, shadow 14.4 ft)  greatest 16:15 (alt 18.6) magnitude 0.084, partial;  last 16:47 (alt 11.5)
+        visible sunset 17:43
+   Alattur (Nila)               no eclipse (nearest limb distance 0.7 minutes of arc)
+        visible sunset 17:48
+   mouth of the Nila (Ponnani)  no eclipse (nearest limb distance 0.6 minutes of arc)
+        visible sunset 17:48
+19 Aug 1430 (1430, 8, 19.5)
+   Gokarna                      first 06:47 (alt 13.7, shadow 28.6 ft)  greatest 07:19 (alt 21.6) magnitude 0.077, partial;  last 07:55 (alt 30.1)
+        visible sunset 18:14
+   Alattur (Nila)               no eclipse (nearest limb distance 0.8 minutes of arc)
+        visible sunset 18:11
+   mouth of the Nila (Ponnani)  no eclipse (nearest limb distance 0.9 minutes of arc)
+        visible sunset 18:11

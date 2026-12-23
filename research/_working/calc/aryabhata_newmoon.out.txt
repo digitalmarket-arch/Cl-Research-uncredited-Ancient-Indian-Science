@@ -1,0 +1,8 @@
+Paramesvara 1398   N=1643524 new moon at Kali day 1643524.0700 = 4.20 ghatikas after mean sunrise of day 1643524; Moon minus node -1.91 deg, latitude -9.0 min
+Paramesvara 1408   N=1647156 new moon at Kali day 1647156.3089 = 18.53 ghatikas after mean sunrise of day 1647156; Moon minus node 169.96 deg, latitude 47.1 min
+1413               N=1648722 new moon at Kali day 1648722.0997 = 5.98 ghatikas after mean sunrise of day 1648722; Moon minus node -0.47 deg, latitude -2.2 min
+1422               N=1652000 new moon at Kali day 1652000.0667 = 4.00 ghatikas after mean sunrise of day 1652000; Moon minus node 163.72 deg, latitude 75.7 min
+1431               N=1655484 new moon at Kali day 1655483.9912 = 59.47 ghatikas after mean sunrise of day 1655483; Moon minus node 179.06 deg, latitude 4.4 min
+1432               N=1655662 new moon at Kali day 1655662.0761 = 4.57 ghatikas after mean sunrise of day 1655662; Moon minus node 7.28 deg, latitude 34.2 min
+Nilakantha 1502    N=1681472 new moon at Kali day 1681471.1369 = 8.21 ghatikas after mean sunrise of day 1681471; Moon minus node 168.53 deg, latitude 53.7 min
+Nilakantha 1517    N=1686847 new moon at Kali day 1686846.0268 = 1.61 ghatikas after mean sunrise of day 1686846; Moon minus node -7.20 deg, latitude -33.8 min

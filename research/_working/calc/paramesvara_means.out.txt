@@ -1,0 +1,25 @@
+Kali day 1651700 = (1421, 3, 29.25)
+body           text | modern minus:     text  Aryabh.   H-corr   P-rule
+Sun            0°15 |     14.623   14.630   14.630   14.630      P-rule value 0°15
+Moon         304°06 |     14.630   13.366   14.952   14.635      P-rule value 304°06
+Apogee        99°57 |     14.644    7.373   14.641   14.641      P-rule value 99°57
+Node         143°55 |     14.535    8.963   15.050   14.542      P-rule value 143°55
+relative to the Sun (minutes of arc):
+   Moon    text    0.4   Aryabhata   -75.8   older correction   19.3   Paramesvara rule    0.3
+   Apogee  text    1.3   Aryabhata  -435.4   older correction    0.7   Paramesvara rule    0.7
+   Node    text   -5.3   Aryabhata  -340.0   older correction   25.2   Paramesvara rule   -5.2
+
+true new moon: Indian time minus modern time, in minutes of time (Ujjain mean sunrise as zero of the day)
+   1398            modern 1643524.2098   Aryabhata    -201   older correction     25   Paramesvara    -11
+   1408            modern 1647156.3824   Aryabhata    -106   older correction     41   Paramesvara      5
+   1413            modern 1648722.1593   Aryabhata     -86   older correction     31   Paramesvara     -6
+   1422            modern 1652000.1213   Aryabhata     -79   older correction     43   Paramesvara      5
+   1425 (Gokarna)  modern 1653387.3609   Aryabhata    -172   older correction     38   Paramesvara      0
+   1430 (Gokarna)  modern 1655130.1311   Aryabhata    -235   older correction     35   Paramesvara     -3
+   1431            modern 1655484.1506   Aryabhata    -230   older correction     23   Paramesvara    -15
+   1432            modern 1655662.1553   Aryabhata    -114   older correction     33   Paramesvara     -5
+   1502 (N)        modern 1681471.3125   Aryabhata    -253   older correction     43   Paramesvara      2
+   1517 (N)        modern 1686846.1950   Aryabhata    -242   older correction     48   Paramesvara      7
+   Aryabhata         mean  -171.8 min, rms  184.0 min; his own eight: mean -152.9, rms 164.3
+   older correction  mean    36.1 min, rms   37.0 min; his own eight: mean   33.7, rms  34.4
+   Paramesvara       mean    -2.1 min, rms    7.2 min; his own eight: mean   -3.8, rms   7.7

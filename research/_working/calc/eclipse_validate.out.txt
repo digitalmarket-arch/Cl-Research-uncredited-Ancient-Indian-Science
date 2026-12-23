@@ -1,0 +1,23 @@
+1980
+   74.30 E: central line 14.625 N, band 13.975 to 15.276, ratio 1.0382, UT 10:10.3
+   75.10 E: central line 15.015 N, band 14.372 to 15.660, ratio 1.0379, UT 10:11.6
+   77.35 E: central line 16.082 N, band 15.456 to 16.709, ratio 1.0371, UT 10:15.2
+   80.15 E: central line 17.346 N, band 16.742 to 17.951, ratio 1.0361, UT 10:19.0
+   85.83 E: central line 19.694 N, band 19.132 to 20.257, ratio 1.0341, UT 10:25.2
+1995
+   75.78 E: central line 27.720 N, band 27.508 to 27.933, ratio 1.0123, UT 03:02.8
+   77.66 E: central line 26.987 N, band 26.762 to 27.211, ratio 1.0129, UT 03:04.6
+   81.84 E: central line 25.241 N, band 24.990 to 25.493, ratio 1.0143, UT 03:09.6
+   88.10 E: central line 22.322 N, band 22.028 to 22.615, ratio 1.0164, UT 03:19.4
+2010
+   76.95 E: central line 7.142 N, band 5.271 to 9.036, ratio 0.9189, UT 07:41.9
+   77.55 E: central line 7.640 N, band 5.759 to 9.542, ratio 0.9188, UT 07:44.5
+   79.40 E: central line 9.208 N, band 7.303 to 11.130, ratio 0.9184, UT 07:52.3
+   79.80 E: central line 9.551 N, band 7.642 to 11.478, ratio 0.9183, UT 07:53.9
+2019
+   75.17 E: central line 12.208 N, band 11.543 to 12.876, ratio 0.9654, UT 03:56.0
+   75.37 E: central line 12.098 N, band 11.433 to 12.764, ratio 0.9655, UT 03:56.3
+   76.96 E: central line 11.218 N, band 10.564 to 11.874, ratio 0.9660, UT 03:59.2
+   78.00 E: central line 10.645 N, band 9.998 to 11.294, ratio 0.9663, UT 04:01.3
+   79.00 E: central line 10.097 N, band 9.456 to 10.740, ratio 0.9667, UT 04:03.4
+done

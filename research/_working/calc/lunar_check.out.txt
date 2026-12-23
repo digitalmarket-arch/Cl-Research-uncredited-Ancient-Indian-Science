@@ -1,0 +1,5 @@
+1655647 (1432, 1, 17.899305555503815) greatest 21:34 local mean time, umbral magnitude 1.25 | text: contact at shadow 15, release at 32 (or 2x..)
+1655293 (1431, 1, 28.81597222201526) greatest 19:34 local mean time, umbral magnitude -0.09 | text: "not seen here"
+1652694 (1423, 12, 17.848611110821366) greatest 20:21 local mean time, umbral magnitude 0.05 | text: slightly eclipsed at the zenith
+1654614 (1429, 3, 21.169444444123656) greatest 04:03 local mean time, umbral magnitude 1.08 | text: total (vimarda)
+1653403 (1425, 11, 26.106944444123656) greatest 02:33 local mean time, umbral magnitude 1.22 | text: total (vimarda)
