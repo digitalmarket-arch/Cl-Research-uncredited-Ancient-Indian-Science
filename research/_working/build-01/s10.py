@@ -12,7 +12,7 @@ dict(id='स-1.117',head='अल-ख्वारिज़्मी, "Algoritmi d
  uddharan='"posuerunt in ea circulum paruulum in similitudine .o. litere"',upyog='क-1.02'),
 dict(id='स-1.118',head='"Ioannis Hispalensis liber algorismi de pratica arismetrice" (12वीं शताब्दी), सं. B. Boncompagni, रोम 1857',prakar='मूल लैटिन ग्रंथ',kahan=IA+'bub_gb_g01ZPE4mLWUC',sthiti='अंश पढ़ा (प्रस्तावना, भिन्न, वर्गमूल, नौ की जाँच)',
  kya='प्रस्तावना में भारतीयों का नाम; वर्गमूल का अंक-दर-अंक नियम: दुगुना मूल पंक्ति में, अंत में आधा; नौ से जाँच। लेखक का नाम विवादित है (स-1.122)।',
- uddharan='"Deinde dimidia duplatas differentias, et qui remanserit numerus, erit radix suprapositi numeri."',upyog='क-1.02'),
+ uddharan='"Deinde dimidia dupplatas differentias, et qui remanserit numerus, erit radix suprapositi numeri."',upyog='क-1.02'),
 dict(id='स-1.119',head='F. Woepcke, "Mémoire sur la propagation des chiffres indiens", पेरिस 1863',prakar='शोध ग्रंथ (फ़्रांसीसी), अरबी मूल के अनुवाद सहित',kahan=IA+'mmoiresurlaprop00woepgoog',sthiti='अंश पढ़ा (पृ. 158-173: अल-नसवी और इब्न सीना)',
  kya='अल-नसवी (11वीं शताब्दी) की "भारतीय गणना" वाली पुस्तक के अध्याय: नौ चिह्न, गुणा-भाग, वर्गमूल, घनमूल, भिन्न लिखने का "भारतीय ढंग"; इब्न सीना की नौ वाली जाँच।',
  uddharan='"De la manière d\'écrire les fractions à la façon indienne."',upyog='क-1.02'),

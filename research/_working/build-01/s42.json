@@ -1,0 +1,211 @@
+[
+ {
+  "id": "स-1.256",
+  "head": "Thomas Simpson, \"A Letter … on the Advantage of Taking the Mean of a Number of Observations, in Practical Astronomy\", Philosophical Transactions 49 (1755), 82-93",
+  "prakar": "मूल लेख (शोध-पत्र)",
+  "kahan": "https://archive.org/details/jstor-104912",
+  "sthiti": "पूरा पढ़ा (पृ. 82-93)",
+  "kya": "प्रेक्षणों का औसत लेने का गणितीय बचाव। सिम्पसन बताते हैं कि कुछ जाने-माने लोग तब भी एक सावधान प्रेक्षण को बहुतों के औसत के बराबर मानते थे; फिर प्रायिकता से दिखाते हैं कि छह प्रेक्षणों का औसत बड़ी भूल की संभावना घटाता है। किसी गड्ढे या खेत के नाप की बात नहीं, भारत का नाम नहीं।",
+  "upyog": "क-1.25",
+  "uddharan": "\"the more observations or experiments there are made, the less will the conclusion be liable to err\" (पृ. 93)"
+ },
+ {
+  "id": "स-1.257",
+  "head": "Sanatan Koley, \"Geometry in the Gaṇita-sāra-saṅgraha of Mahāvīrācārya\", Indian Journal of History of Science 60 (2025), 12-26",
+  "prakar": "शोध-पत्र",
+  "kahan": "https://doi.org/10.1007/s43539-025-00151-w ; https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/IJHS_60_1_2.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "गणितसारसंग्रह की ज्यामिति का नया सर्वेक्षण। आयतवृत्त को ellipse मानकर दोनों सूत्र (7.21 और 7.63) देते हैं और उन्हें ग़लत कहते हैं; पर जिसे वे \"सही\" परिधि कहते हैं, 2π√((a²+b²)/2), वह भी केवल पास का मान है (हमारी जाँच: चपटी आकृति पर 11% तक अधिक)। खात वाले 8.4 की चर्चा है, कई गहराइयों के औसत वाले 8.23½ की नहीं।",
+  "upyog": "क-1.28, क-1.25"
+ },
+ {
+  "id": "स-1.258",
+  "head": "श्रीधर, \"त्रिशतिका\", सं. सुधाकर द्विवेदी, बनारस, 1899 (तुलना: हिंदी अनुवाद सहित सं. सुद्युम्न आचार्य, राष्ट्रिय संस्कृत संस्थान)",
+  "prakar": "मूल ग्रंथ (छपा संस्करण)",
+  "kahan": "https://archive.org/details/india.history.resource.110785 ; https://archive.org/details/trisatikasridharahinditrsudyumnacharyarastriyasanskritsansathanaganita_502_F",
+  "sthiti": "अंश पढ़ा (खातव्यवहार, सूत्र 52-53 और उदाहरण 87-90, दोनों संस्करणों में; हिंदी संस्करण पृ. 137-140)",
+  "kya": "सूत्र 52: मुख, तल या मध्य में चौड़ाई, लंबाई या गहराई असमान हो, तो असमान नापों के जोड़ को असमान जगहों की गिनती से भाग दो। उदाहरण: गहराई 2, 3, 4 (औसत 3) और चौड़ाई 3, 4, 5 (औसत 4)। द्विवेदी की टिप्पणी में है कि लीलावती का नियम इसी जैसा है। हिंदी संपादक स्वयं लिखते हैं कि इस औसत से मिला घनफल स्थूल है।",
+  "upyog": "क-1.25",
+  "uddharan": "मुखतलमध्ये पृथुता दैर्घ्ये वा चेत् प्रजायते विषमम् । वेधे वा विषमयुतिं साम्याय भजेत विषमपदैः ॥ ५२ ॥"
+ },
+ {
+  "id": "स-1.259",
+  "head": "महावीर, \"गणितसारसंग्रह\", संस्कृत पाठ और हिंदी अनुवाद, L. C. Jain, जैन संस्कृति संरक्षक संघ, सोलापुर, 1963",
+  "prakar": "मूल ग्रंथ (छपा संस्करण)",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.538497 (तुलना के लिए और स्कैन: ganitasarasangrahamahaviracharyahinditranslationjainl.c._656_b, in.ernet.dli.2015.314188; और 1912 के संस्करण का संस्कृत भाग: ganitasarasangrahamahaviracharyarangacharyam._326_)",
+  "sthiti": "अंश पढ़ा (6.268½-272½, पृ. 159-160; 7.6, 7.21-22, 7.63-64; 8.4, 8.23½-24½; चार स्कैनों का OCR मिलाकर)",
+  "kya": "मुर्गों की लड़ाई का नियम और उदाहरण; आयतवृत्त के दोनों नियम; कई जगह की गहराई का औसत। 7.63 में \"मूल लो\" वाला शब्द (पदं) कोष्ठक में संपादक का जोड़ा है: उसके बिना ही श्लोक का छंद पूरा होता है।",
+  "upyog": "क-1.25, क-1.27, क-1.28",
+  "uddharan": "व्यासकृतिः षड्गुणिता द्विसङ्गुणायामकृतियुता (पदं) परिधिः ।"
+ },
+ {
+  "id": "स-1.260",
+  "head": "\"五曹算經\" (पाँच विभागों का गणित), अध्याय 1 (田曹), सिकु प्रति, Kanseki Repository KR3f0036",
+  "prakar": "मूल ग्रंथ (डिजिटल पाठ)",
+  "kahan": "https://github.com/kanripo/KR3f0036",
+  "sthiti": "अंश पढ़ा (संपादकों की भूमिका; अध्याय 1 पूरा)",
+  "kya": "ढोल और साँप के आकार के खेतों में तीन जगह की चौड़ाई जोड़कर 3 से भाग, फिर लंबाई से गुणा। उदाहरण: 30, 12, 30 से 24; 40, 52, 40 से 44; 33, 57, 18 से 36। संपादक टिप्पणी में इस नियम को मोटा कहते हैं (बीच की चौड़ाई दुगुनी करके 4 से भाग देना चाहिए)। भूमिका के अनुसार ग्रंथ उत्तरी छी (550-577) से पहले का है। चार असमान भुजाओं के खेत (35, 45, 25, 15) का क्षेत्रफल आमने-सामने की भुजाओं के औसत का गुणनफल, 800।",
+  "upyog": "क-1.25, क-1.24",
+  "uddharan": "并三廣得七十二步以三除之得二十四步"
+ },
+ {
+  "id": "स-1.261",
+  "head": "Charles Hutton, \"The Compendious Measurer; being a brief, yet comprehensive, Treatise on Mensuration and Practical Geometry\", London, 1786",
+  "prakar": "पाठ्यपुस्तक (18वीं शताब्दी)",
+  "kahan": "https://archive.org/details/bim_eighteenth-century_the-compendious-measurer_hutton-charles_1786",
+  "sthiti": "अंश पढ़ा (प्रश्न XVI, पृ. 120)",
+  "kya": "टेढ़ी-मेढ़ी लंबी आकृति का क्षेत्रफल: बराबर दूरी पर कई जगह चौड़ाई नापो, जोड़ो, नापों की गिनती से भाग दो, लंबाई से गुणा करो। लीलावती 214 का लगभग शब्दशः वही नियम, बिना किसी नाम के, कोलब्रुक के अनुवाद (1817) से पहले।",
+  "upyog": "क-1.25",
+  "uddharan": "\"Take the breadth in several places at equal distances, Add all the breadths together, and divide the sum by the number of them, for the mean breadth\""
+ },
+ {
+  "id": "स-1.262",
+  "head": "John Bonnycastle, \"An Introduction to Mensuration and Practical Geometry\", London, 1798",
+  "prakar": "पाठ्यपुस्तक (18वीं शताब्दी)",
+  "kahan": "https://archive.org/details/b28768504",
+  "sthiti": "अंश पढ़ा (पृ. 84 और उसकी टिप्पणी)",
+  "kya": "टेढ़ी आकृति के लिए वही औसत-चौड़ाई वाला नियम, यानी 18वीं शताब्दी के अंत तक यह अंग्रेज़ी नाप की पुस्तकों का आम नियम था।",
+  "upyog": "क-1.25"
+ },
+ {
+  "id": "स-1.263",
+  "head": "J. L. E. Dreyer, \"Tycho Brahe: A Picture of Scientific Life and Work in the Sixteenth Century\", Edinburgh, 1890",
+  "prakar": "पुस्तक (जीवनी)",
+  "kahan": "https://archive.org/details/tychobrahepictur00dreyuoft",
+  "sthiti": "अंश पढ़ा (पृ. 350-351)",
+  "kya": "टाइको ब्राहे ने 1582-88 के प्रेक्षणों से एक तारे (α Arietis) का स्थान निकाला: तीन अकेले परिणाम और बारह ऐसे, जिनमें हर एक दो परिणामों का औसत है; अंत में सबका औसत अपनाया।",
+  "upyog": "क-1.25",
+  "uddharan": "\"the final mean adopted by Tycho\" (पृ. 351)"
+ },
+ {
+  "id": "स-1.264",
+  "head": "\"Heronis Alexandrini Geometricorum et Stereometricorum reliquiae\", सं. F. Hultsch, Berlin, 1864",
+  "prakar": "मूल ग्रंथ (यूनानी, छपा संस्करण)",
+  "kahan": "https://archive.org/details/heronisalexandr00hultgoog",
+  "sthiti": "अंश पढ़ा (Mensurae 18, पृ. 193)",
+  "kya": "हेरॉन के नाम से चले बाद के संग्रह में जहाज़ का नाप: अगला सिरा 6, पिछला 6, पेट 8, ऊँचाई 4, लंबाई 40; 6 और 8 का जोड़ आधा करके 7 लेते हैं, उत्तर 1120। यानी दो नापों का औसत, एक ही उदाहरण में; \"कई जगह\" का सामान्य नियम नहीं।",
+  "upyog": "क-1.25"
+ },
+ {
+  "id": "स-1.265",
+  "head": "Roger Cotes, \"Aestimatio errorum in mixta mathesi\", Harmonia mensurarum के साथ छपे Opera miscellanea में, सं. R. Smith, Cambridge, 1722",
+  "prakar": "मूल ग्रंथ (लैटिन)",
+  "kahan": "https://archive.org/details/10525453bsb",
+  "sthiti": "अंश पढ़ा (अंतिम भाग, पृ. 22)",
+  "kya": "एक ही वस्तु के कई प्रेक्षण हों तो हर एक पर उसकी शुद्धता के अनुपात में भार रखो और उनका गुरुत्व-केंद्र लो: यह भारित औसत है, सिम्पसन (1755) से पहले।",
+  "upyog": "क-1.25",
+  "uddharan": "\"dico punctum Z fore Locum Objecti maxime probabilem\""
+ },
+ {
+  "id": "स-1.266",
+  "head": "Franco von Lüttich (फ़्रांको, लियेज), \"De quadratura circuli\", सं. Winterberg, Abhandlungen zur Geschichte der Mathematik 4, Leipzig, 1882, 135-190",
+  "prakar": "मूल ग्रंथ (लैटिन, छपा संस्करण)",
+  "kahan": "https://archive.org/details/acd4263.0002.001.umich.edu",
+  "sthiti": "अंश पढ़ा (संपादक की भूमिका पृ. 137-141; दूसरी पुस्तक का वह भाग जिसमें वृत्त काटा जाता है, पृ. 149-153; तीसरी पुस्तक का आरंभ)",
+  "kya": "व्यास 14 का वृत्त 44 फाँकों में काटकर, हर फाँक की नोक अगली के चौड़े सिरे की ओर रखकर, 11 × 14 का आयत बनाया जाता है (क्षेत्रफल 154)। लेखक यह भी बताते हैं कि यह चमड़े या झिल्ली के टुकड़ों से ही करके दिखाया जा सकता है। संपादक के अनुसार वैटिकन की प्रति 12वीं शताब्दी की है।",
+  "upyog": "क-1.26",
+  "uddharan": "\"Facta autem resolutione XI partes. XI partibus intermiscendo compono versis aliarum extremitatibus ad capita aliarum\" (पृ. 152)"
+ },
+ {
+  "id": "स-1.267",
+  "head": "J.-P. Migne (सं.), \"Patrologia Latina\", खंड 143: फ़्रांको के ग्रंथ का अंश और सिगेबर्ट (Sigebertus) तथा Mai की टिप्पणी",
+  "prakar": "मूल ग्रंथ-संग्रह (लैटिन)",
+  "kahan": "https://archive.org/details/patrologiaecursu0143mign",
+  "sthiti": "अंश पढ़ा (फ़्रांको वाला भाग: जीवन-टिप्पणी और प्रस्तावना)",
+  "kya": "फ़्रांको ने यह ग्रंथ कोलोन के आर्चबिशप हरमन (द्वितीय, 1036-1055) को भेजा था; इसलिए ग्रंथ इसी बीच का है।",
+  "upyog": "क-1.26",
+  "uddharan": "\"unde satis liquet Franconis opus intra hoc temporis spatium fuisse conscriptum\""
+ },
+ {
+  "id": "स-1.268",
+  "head": "Johannes Kepler, \"Nova stereometria doliorum vinariorum\", Linz, 1615",
+  "prakar": "मूल ग्रंथ (लैटिन)",
+  "kahan": "https://archive.org/details/kepler-1615-nova-stereometria-doliorum-vinariorum-in",
+  "sthiti": "अंश पढ़ा (प्रमेय I, Episagma और प्रमेय II)",
+  "kya": "प्रमेय II: वृत्त में असंख्य त्रिभुज, जिनके आधार सीधी की हुई परिधि पर एक के बाद एक रखे हैं, मिलकर एक त्रिभुज और फिर आधी परिधि का आयत; फाँकों को आपस में फँसाने की बात नहीं। Episagma: ellipse की परिधि दोनों व्यासों के औसत वाले वृत्त की परिधि के लगभग बराबर, जैसा मंगल वाली पुस्तक (1609) में दिखाया।",
+  "upyog": "क-1.26, क-1.28"
+ },
+ {
+  "id": "स-1.269",
+  "head": "Edward MacCurdy (अनु.), \"The Notebooks of Leonardo da Vinci\", खंड 1, 1938",
+  "prakar": "मूल का अनुवाद",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.283547",
+  "sthiti": "अंश पढ़ा (पृ. 633-634, Ms. G 96r)",
+  "kya": "लियोनार्डो आर्किमिडीज़ का नाम लेकर लिखते हैं कि आधे व्यास और आधी परिधि से बना आयत वृत्त के बराबर है। फाँकें फँसाने का चित्र इन पन्नों में नहीं मिला।",
+  "upyog": "क-1.26"
+ },
+ {
+  "id": "स-1.270",
+  "head": "D. E. Smith और Y. Mikami, \"A History of Japanese Mathematics\", Open Court, Chicago, 1914",
+  "prakar": "पुस्तक (इतिहास)",
+  "kahan": "https://archive.org/details/historyofjapanes00smituoft",
+  "sthiti": "अंश पढ़ा (पृ. 130-132)",
+  "kya": "सातो मोशुन (1698) की पुस्तक में वृत्त की फाँकों को फँसाकर आयत बनाने का चित्र। लेखक इसे पश्चिमी ढंग का कहते हैं, पर यह भी कि विधि इतनी सरल है कि किसी एक देश की नहीं कही जा सकती।",
+  "upyog": "क-1.26"
+ },
+ {
+  "id": "स-1.271",
+  "head": "W. A. Whitworth, \"Choice and Chance\", चौथा संस्करण, Cambridge, 1886",
+  "prakar": "पाठ्यपुस्तक (19वीं शताब्दी)",
+  "kahan": "https://archive.org/details/choiceandchance00whitgoog",
+  "sthiti": "अंश पढ़ा (पृ. 214-216, शीर्षक \"HEDGING\")",
+  "kya": "घुड़दौड़ में हर घोड़े के विरुद्ध ठीक अनुपात में दाँव लगाने वाला व्यक्ति हर नतीजे में बराबर रकम जीतता है। उनका सूत्र दो पक्षियों पर लगाने से महावीर के ही उत्तर (42 और 40) आते हैं (हमारी गणना)। 1870 के संस्करण में यह अंश शब्द-खोज से नहीं मिला।",
+  "upyog": "क-1.27",
+  "uddharan": "\"he gains the same sum whatever horse wins\" (पृ. 216)"
+ },
+ {
+  "id": "स-1.272",
+  "head": "F. P. Ramsey, \"Truth and Probability\" (1926), \"The Foundations of Mathematics and other Logical Essays\" में, London, 1931",
+  "prakar": "मूल लेख",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.221553",
+  "sthiti": "अंश पढ़ा (पृ. 180-183)",
+  "kya": "जिसके विश्वास प्रायिकता के नियम तोड़ें, उसके विरुद्ध चतुर दाँव लगाने वाला ऐसी \"book\" बना सकता है कि वह हर हाल में हारे। आज का \"Dutch book\" तर्क यहीं से है (यह नाम रैमज़ी का नहीं)।",
+  "upyog": "क-1.27",
+  "uddharan": "\"He could have a book made against him by a cunning better and would then stand to lose in any event.\" (पृ. 182)"
+ },
+ {
+  "id": "स-1.273",
+  "head": "Amartya Kumar Dutta, \"Weighted Arithmetic Mean in Ancient India\", Bhāvanā (गणित की पत्रिका)",
+  "prakar": "लेख",
+  "kahan": "https://bhavana.org.in/ (साइट इस कंप्यूटर से नहीं खुली)",
+  "sthiti": "केवल सार (खोज-परिणाम का सार; लेख स्वयं नहीं खुला)",
+  "kya": "सार के अनुसार लेख ब्रह्मगुप्त, श्रीधर, महावीर, पृथूदक और भास्कर के औसत-नियम एक साथ रखता है। यानी यह संबंध नया नहीं है; इस पर कोई निष्कर्ष नहीं टिकाया गया।",
+  "upyog": "क-1.25"
+ },
+ {
+  "id": "स-1.274",
+  "head": "NCERT, \"Ganita Prakash\", कक्षा 7, भाग 2 (2025-26), अध्याय 5 \"Connecting the Dots\"",
+  "prakar": "पाठ्यपुस्तक",
+  "kahan": "https://ncert.nic.in/ (नहीं खुला)",
+  "sthiti": "केवल सार (खोज-परिणाम का सार)",
+  "kya": "सार के अनुसार नई पुस्तक औसत के अध्याय में ब्रह्मगुप्त का \"समरज्जु\" और बाद के \"समीकरण\" और \"सममिति\" शब्द बताती है। मूल पन्ना हमने नहीं देखा।",
+  "upyog": "क-1.25"
+ },
+ {
+  "id": "स-1.275",
+  "head": "R. L. Plackett, \"Studies in the History of Probability and Statistics VII: The Principle of the Arithmetic Mean\", Biometrika 45 (1958), 130-135",
+  "prakar": "शोध-पत्र",
+  "kahan": "https://doi.org/10.1093/biomet/45.1-2.130",
+  "sthiti": "नहीं खुला (केवल Crossref पर जानकारी)",
+  "kya": "औसत के सिद्धांत के इतिहास का मूल अध्ययन; पढ़ना बाकी।",
+  "upyog": "क-1.25 (किसी निष्कर्ष का आधार नहीं)"
+ },
+ {
+  "id": "स-1.276",
+  "head": "M. Folkerts और A. J. E. M. Smeur, \"A Treatise on the Squaring of the Circle by Franco of Liège, of about 1050\", Archives internationales d'histoire des sciences 26 (1976), 59-105, 225-253 (पुनर्मुद्रण: Folkerts, Essays on Early Medieval Mathematics)",
+  "prakar": "शोध-पत्र और आलोचनात्मक संस्करण",
+  "kahan": "https://doi.org/10.4324/9781003418436-10",
+  "sthiti": "नहीं खुला (केवल Crossref पर जानकारी; शीर्षक में ही \"of about 1050\")",
+  "kya": "फ़्रांको के ग्रंथ का नया संस्करण और अनुवाद; हमने 1882 का संस्करण पढ़ा।",
+  "upyog": "क-1.26 (केवल तिथि के लिए, शीर्षक से)"
+ },
+ {
+  "id": "स-1.277",
+  "head": "Roberto Marcolongo, \"Leonardo da Vinci artista-scienziato\", Milano, 1939",
+  "prakar": "पुस्तक (इतालवी)",
+  "kahan": "https://archive.org/details/marcolongo-leonardo-da-vinci-artista-scienziato",
+  "sthiti": "अंश पढ़ा (पृ. 157-160, लियोनार्डो की ज्यामिति)",
+  "kya": "लियोनार्डो ने Codex Atlanticus में ellipse का *क्षेत्रफल* वृत्त को बारीक समांतर पट्टियों में काटकर निकाला; परिधि का कोई नियम यहाँ नहीं बताया गया।",
+  "upyog": "क-1.28, क-1.26"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "स-1.212",
+  "head": "J. Needham, \"Science and Civilisation in China\", खंड 2, History of Scientific Thought, Cambridge, 1956",
+  "prakar": "मानक इतिहास ग्रंथ",
+  "kahan": "https://archive.org/details/science-and-civilisation-in-china-vol.-2-history-of-scientific-thought-by-joseph-needham-z-lib.org",
+  "sthiti": "अंश पढ़ा (पृ. 340-345: यी-जिंग की आकृतियाँ और लाइब्निज़ का द्विआधारी अंकगणित)",
+  "kya": "64 आकृतियों का वह क्रम जो 0 से 63 की द्विआधारी गिनती से मिलता है, प्राचीन नहीं है: वह शाओ योंग (Shao Yung) की लगभग 1060 की पुस्तक से पीछे नहीं जाता। लाइब्निज़ ने द्विआधारी का पहला वर्णन 1679 में लिखा (De Progressione Dyadica) और 1703 में छापा। लेखक की कसौटी: कोई खोज तभी खोज है जब वह जानकर और काम में लेने के लिए की गई हो।",
+  "uddharan": "\"One must surely ask of any invention … that it be made consciously and for use.\" (पृ. 343)",
+  "upyog": "क-1.08"
+ },
+ {
+  "id": "स-1.213",
+  "head": "शार्ङ्गदेव, \"Saṅgīta-Ratnākara\", खंड 1, अध्याय 1, अंग्रेज़ी अनुवाद C. Kunhan Raja, Adyar Library Series 51, Madras, 1945",
+  "prakar": "मूल ग्रंथ का अंग्रेज़ी अनुवाद और टिप्पणियाँ",
+  "kahan": "https://archive.org/details/TxtSktSangItaratnAkaraV1TrnsltnKunhanRaja19450113",
+  "sthiti": "अंश पढ़ा (1.4.60-70 का अनुवाद और अनुवादक की टिप्पणियाँ, पृ. 84-90)",
+  "kya": "प्रस्तार, खण्डमेरु, उद्दिष्ट और नष्ट के श्लोकों का पूरा अनुवाद; अनुवादक स्वयं \"मगरिस\" (24वाँ) और सात स्वरों की 1000वीं तान (720+240+24+12+2+1+1) हल करते हैं, यानी वही अर्थ जो हमारे प्रोग्राम में है।",
+  "uddharan": "\"By adding up the numbers (in the squares) where the pebbles are moved, there will be the number of the Uddiṣṭa.\" (श्लोक 68)",
+  "upyog": "क-1.09"
+ },
+ {
+  "id": "स-1.214",
+  "head": "शार्ङ्गदेव, \"Saṅgītaratnākara\", खंड 1, मूल और अंग्रेज़ी अनुवाद R. K. Shringy और Prem Lata Sharma, वाराणसी (Motilal Banarsidass), 1978",
+  "prakar": "मूल ग्रंथ, अंग्रेज़ी अनुवाद और टिप्पणियाँ",
+  "kahan": "https://archive.org/details/sangitaratnakaraofsankasangaradevashringyr.k.vol1mlbd",
+  "sthiti": "अंश पढ़ा (खण्डमेरु वाला भाग, पृ. 211 से आगे)",
+  "kya": "खण्डमेरु को एक तालिका समझाकर उसी अर्थ में अनुवाद करते हैं।",
+  "uddharan": "\"the mathematical graph which is devised to indicate naṣṭa and uddiṣṭa\"",
+  "upyog": "क-1.09"
+ }
+]

@@ -1,0 +1,301 @@
+[
+ {
+  "id": "स-1.337",
+  "head": "\"शतपथ ब्राह्मण\" (माध्यन्दिन), काण्ड 10: GRETIL का पाठ (Weber का संस्करण) और DCS का पाठ",
+  "prakar": "मूल ग्रंथ (संस्कृत)",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror (sb_10_u); https://github.com/OliverHellwig/sanskrit",
+  "sthiti": "अंश पढ़ा (10.4.2 पूरा, कण्डिका 1-31)",
+  "kya": "प्रजापति (वर्ष) की 720 ईंटें 2 से 24 तक बाँटी जाती हैं। 14 बँटवारों की ईंटें गिनाई गई हैं (2 में 360 … 24 में 30), और 7, 11, 13, 14, 17, 19, 21, 22, 23 के लिए लिखा है कि \"इतने में नहीं बँटा\"। वे 24 पर, \"पंद्रहवें व्यूह\" में, रुकते हैं। आगे 10,800 मुहूर्त और 432,000 अक्षरों की गिनती भी है।",
+  "upyog": "क-1.32, द-1.70, द-1.71"
+ },
+ {
+  "id": "स-1.338",
+  "head": "J. Eggeling (अनु.), \"The Satapatha-Brâhmana\", भाग 4 (काण्ड 8-10), Sacred Books of the East 43, Clarendon Press, Oxford, 1897",
+  "prakar": "मूल ग्रंथ का अंग्रेज़ी अनुवाद और टिप्पणियाँ",
+  "kahan": "https://archive.org/details/wg943",
+  "sthiti": "अंश पढ़ा (10.4.2 का पूरा अनुवाद और पाद-टिप्पणियाँ, पृ. 349-354)",
+  "kya": "\"न सप्तधा व्यभवत्\" का अनुवाद \"He did not develop himself sevenfold\" है, पर टिप्पणी में दूसरा अर्थ भी है: \"Or, did not divide sevenfold\", सायण के अनुसार। पंद्रहवें व्यूह पर रुकने का कारण पाठ चंद्रमा के पंद्रह रूपों से जोड़ता है, गणित से नहीं।",
+  "uddharan": "\"There he stopped, at the fifteenth; and because he stopped at the fifteenth arrangement there are fifteen forms of the waxing, and fifteen of the waning (moon)\" (पृ. 351)",
+  "upyog": "क-1.32"
+ },
+ {
+  "id": "स-1.339",
+  "head": "O. Neugebauer, \"The Exact Sciences in Antiquity\", दूसरा संस्करण, 1957 (Dover पुनर्मुद्रण)",
+  "prakar": "इतिहास-ग्रंथ (मानक संदर्भ)",
+  "kahan": "https://archive.org/details/TheExactSciencesInAntiquity",
+  "sthiti": "अंश पढ़ा (बेबीलोनी सारणियाँ, पृ. 31-34, और उन पर टिप्पणियाँ)",
+  "kya": "बेबीलोन में व्युत्क्रम-सारणी और गुणा-सारणी लगभग 1800 ई.पू. से। जो संख्याएँ 60 की घातों को नहीं बाँटतीं (7, 11 आदि), उनके लिए कुछ पट्टियाँ साफ़ लिखती हैं कि \"7 नहीं बाँटता\"। यानी असफल भाजक लिखने का काम शतपथ से लगभग हज़ार वर्ष पुराना है।",
+  "uddharan": "\"We have tables which laconically remark '7 does not divide', '11 does not divide', etc.\" (पृ. 33)",
+  "upyog": "क-1.32"
+ },
+ {
+  "id": "स-1.340",
+  "head": "H. V. Hilprecht, \"Mathematical, Metrological and Chronological Tablets from the Temple Library of Nippur\", Philadelphia, 1906",
+  "prakar": "शोध ग्रंथ (पुराना)",
+  "kahan": "https://archive.org/details/cu31924026432520",
+  "sthiti": "अंश पढ़ा (पृ. 21-22, भाग की सारणियाँ)",
+  "kya": "निप्पुर की पट्टियों में 12,960,000 (= 60⁴) के भाजकों की बढ़ते क्रम में सूची: 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 25, 27, 30 … 72। हमारी गणना: 2 से 72 तक कोई भाजक नहीं छूटा। पट्टियों की तिथियाँ (लगभग 1350 और 2200 ई.पू.) लेखक के पुराने कालक्रम की हैं।",
+  "upyog": "क-1.32"
+ },
+ {
+  "id": "स-1.341",
+  "head": "Subhash C. Kak, \"Astronomy of the Śatapatha Brāhmaṇa\", Indian Journal of History of Science 28(1), 1993, 15-34",
+  "prakar": "समीक्षित लेख (समर्थक पक्ष)",
+  "kahan": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol28_1_2_SCKak.pdf",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "10.4.2 को 720 के उन 15 भाजकों की सूची पढ़ते हैं जो अपने जोड़ीदार से छोटे हैं। लेख की वैदिक तिथियाँ (दूसरी-तीसरी सहस्राब्दी ई.पू.) आम विद्वानों की तिथियों से बहुत पुरानी हैं; हमने उन्हें नहीं लिया।",
+  "upyog": "क-1.32, द-1.70"
+ },
+ {
+  "id": "स-1.342",
+  "head": "Subhash Kak, \"Early Record of Divisibility and Primality\", arXiv:0904.1154, 2009",
+  "prakar": "शोध पत्र (प्रीप्रिंट)",
+  "kahan": "https://arxiv.org/abs/0904.1154",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "शतपथ के 720 और 10,800 वाले बँटवारों से अनुमान कि अभाज्य संख्या का विचार ज्ञात रहा होगा। लेखक स्वयं मानते हैं कि पाठ में इसका सीधा प्रमाण नहीं है।",
+  "uddharan": "\"Although we do not have evidence from the texts speaking directly of the idea of primality\" (पृ. 3)",
+  "upyog": "क-1.32, द-1.71"
+ },
+ {
+  "id": "स-1.343",
+  "head": "Jaidev Dasgupta, \"Emergence of Mathematics in Ancient India: A Reassessment\", arXiv:2403.04823, 2024",
+  "prakar": "शोध पत्र (प्रीप्रिंट, समीक्षा का प्रमाण नहीं देखा)",
+  "kahan": "https://arxiv.org/abs/2403.04823",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "विपक्ष की पढ़त: वैदिक काल में गुणा-भाग की क्रियाएँ थीं, यह हमारा आज का ज्ञान पुराने पाठ में डाल देना है; शतपथ का प्रसंग भाजकों की खोज नहीं, 720 ईंटों को छोटे-छोटे ढेरों में बाँटने के संभव तरीके गिनाता है। शतपथ को पहली सहस्राब्दी ई.पू. के मध्य के आसपास रखता है (Witzel 2001 के आधार पर)।",
+  "uddharan": "\"it would be more appropriate to consider that the text actually enumerates possible ways of distributing or splitting 720 bricks into smaller collections of bricks\" (पृ. 4)",
+  "upyog": "क-1.32"
+ },
+ {
+  "id": "स-1.344",
+  "head": "प्लेटो, \"Laws\" (पुस्तक 5, 737-738; पुस्तक 6, 771), अनु. B. Jowett, \"The Dialogues of Plato\", खंड 5, Oxford",
+  "prakar": "मूल ग्रंथ (अंग्रेज़ी अनुवाद)",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.32867",
+  "sthiti": "अंश पढ़ा (दोनों प्रसंग, पृ. 119-120 और 152-153)",
+  "kya": "नगर के लिए 5040 घर चुने गए, क्योंकि इस संख्या के 59 भाजक हैं और 1 से 10 तक सब उसे बाँटते हैं; आगे: 1 से 12 तक 11 को छोड़कर सब, और दो घर घटा दें तो 11 भी। हमारी गणना: 5040 के अपने को छोड़कर ठीक 59 भाजक हैं और 5038 सच में 11 से बँटता है। यानी भाजकों की पूरी गिनती यूनान में भी चौथी शताब्दी ई.पू. में है।",
+  "upyog": "क-1.32"
+ },
+ {
+  "id": "स-1.345",
+  "head": "निकोमेकस, \"Introduction to Arithmetic\" (लगभग 100 ई.), अनु. M. L. D'Ooge, New York, 1926",
+  "prakar": "मूल ग्रंथ का अंग्रेज़ी अनुवाद और टिप्पणियाँ",
+  "kahan": "https://archive.org/details/nicomachus-introduction-to-arithmetic",
+  "sthiti": "अंश पढ़ा (पुस्तक 1, अध्याय 11-13, पृ. 201-206: अभाज्य संख्याएँ और एराटोस्थनीज़ की \"छलनी\")",
+  "kya": "अभाज्य संख्या की परिभाषा और \"छलनी\" (sieve), जिसे निकोमेकस एराटोस्थनीज़ (तीसरी शताब्दी ई.पू.) की बताते हैं। अभाज्य संख्या का साफ़ विचार यहीं है, शतपथ में नहीं।",
+  "upyog": "क-1.32, द-1.71"
+ },
+ {
+  "id": "स-1.346",
+  "head": "A. A. Macdonell, \"A History of Sanskrit Literature\", London, 1900",
+  "prakar": "पुस्तक (इतिहास)",
+  "kahan": "https://archive.org/details/historyofsanskri00macduoft",
+  "sthiti": "अंश पढ़ा (अध्याय 8, \"The Brāhmaṇas\", पृ. 202 से, और शतपथ वाला भाग)",
+  "kya": "ब्राह्मण ग्रंथों का समय लगभग 800-500 ई.पू.।",
+  "upyog": "क-1.32"
+ },
+ {
+  "id": "स-1.347",
+  "head": "Amartya Kumar Dutta, अध्याय, C. S. Seshadri (सं.), \"Studies in the History of Indian Mathematics\", Hindustan Book Agency, 2010",
+  "prakar": "शोध लेख (पुस्तक का अध्याय)",
+  "kahan": "https://archive.org/details/jzXE_studies-in-the-history-of-indian-mathematics-edited-by-c.-s.-seshadri-2010-new-d",
+  "sthiti": "अंश पढ़ा (पृ. 162)",
+  "kya": "एक वाक्य: शतपथ ब्राह्मण का प्रसंग 720 के सभी भाजक देता है; साथ ही यह भी कि वैदिक काल की गणना की असली विधियाँ ज्ञात नहीं।",
+  "uddharan": "\"gives all divisors of 720\" (पृ. 162)",
+  "upyog": "क-1.32"
+ },
+ {
+  "id": "स-1.348",
+  "head": "Kim Plofker, \"Mathematics in India\", Princeton University Press, 2009",
+  "prakar": "इतिहास-ग्रंथ (मानक संदर्भ)",
+  "kahan": "पुस्तक नहीं खुली; खोज के नतीजों में दूसरे अध्याय का सार",
+  "sthiti": "केवल सार (अध्याय 2, वैदिक काल, शतपथ का प्रसंग)",
+  "kya": "सार के अनुसार लेखिका इस सूची की बेबीलोनी सारणियों से समानता की ओर ध्यान दिलाती हैं। यह तुलना इसलिए हमारी नई बात नहीं; पर उनका पाठ हमने नहीं पढ़ा, इसलिए कोई निष्कर्ष उस पर नहीं टिकाया।",
+  "upyog": "क-1.32"
+ },
+ {
+  "id": "स-1.349",
+  "head": "\"गण्डव्यूहसूत्र\", GRETIL का पाठ (सं. P. L. Vaidya, दरभंगा, 1960 पर आधारित)",
+  "prakar": "मूल ग्रंथ (संस्कृत)",
+  "kahan": "https://github.com/INDOLOGY/gretil-mirror (sa_gaNDavyUhasUtra)",
+  "sthiti": "अंश पढ़ा (इन्द्रियेश्वर वाला पूरा प्रसंग, Gv 102-104)",
+  "kya": "रेत में खेलता बालक इन्द्रियेश्वर \"गणनानय\" बताता है: सौ लाख का कोटि, कोटि कोटियों का अयुत, अयुत अयुतों का नियुत …, 117 नामों तक। हमारी गिनती: 113 कड़ियाँ सीधे इसी रूप में हैं; 7 टुकड़े केवल अतिरिक्त विराम या छपाई की एक भूल से अलग दिखते हैं।",
+  "upyog": "क-1.33, द-1.72"
+ },
+ {
+  "id": "स-1.350",
+  "head": "\"大方廣佛華嚴經\" (अवतंसक-सूत्र, 60 खंड वाला), अनु. बुद्धभद्र आदि (418-421), T278, Kanseki Repository KR6e0001",
+  "prakar": "मूल ग्रंथ (चीनी)",
+  "kahan": "https://github.com/kanripo/KR6e0001",
+  "sthiti": "अंश पढ़ा (खंड 29, अध्याय 25 का पूरा गिनती वाला भाग, ताइशो पृ. 586; खंड 48 में बालक 釋天主 वाला प्रसंग, पृ. 704)",
+  "kya": "खंड 29: \"百千百千名一拘梨；拘梨拘梨名一不變；不變不變名一那由他…\", यानी हर नाम पिछले का वर्ग; 121 कड़ियाँ, एक भी बेमेल नहीं (अपनी गिनती)। अनुवादक का नाम हर खंड के आरंभ में। यही पाठ नियम की सबसे पुरानी पक्की तिथि देता है। खंड 48 में उसी बालक की गिनती 100-100 गुना वाली है।",
+  "upyog": "क-1.33, द-1.72"
+ },
+ {
+  "id": "स-1.351",
+  "head": "Thomas Cleary (अनु.), \"The Flower Ornament Scripture: A Translation of the Avatamsaka Sutra\", Shambhala, 1993",
+  "prakar": "मूल का अनुवाद",
+  "kahan": "https://archive.org/details/TheFlowerOrnamentScriptureATranslationOfTheAvatamsakaSutraByThomasClearypdfdtyxxytd",
+  "sthiti": "अंश पढ़ा (भूमिका पृ. 44; पुस्तक 30 \"The Incalculable\", पृ. 889-891; गण्डव्यूह, पृ. 1229-1230)",
+  "kya": "स्वतंत्र पढ़त: अनुवादक दोनों जगह नियम को वर्ग ही पढ़ते हैं और भूमिका में इसे \"progression of squares\" कहते हैं। पुस्तक 30 में घातांक 10, 20, 40 … छपे हैं (एक जगह छपाई की भूल: 1,311,720, ठीक मान 1,310,720)।",
+  "uddharan": "\"a koti squared is an ayuta; an ayuta squared is a niyuta\" (पृ. 1229)",
+  "upyog": "क-1.33"
+ },
+ {
+  "id": "स-1.352",
+  "head": "\"數術記遺\", 徐岳 के नाम से, 甄鸞 की टीका सहित, सिकु प्रति, Kanseki Repository KR3f0034",
+  "prakar": "मूल ग्रंथ (चीनी)",
+  "kahan": "https://github.com/kanripo/KR3f0034",
+  "sthiti": "पूरा पढ़ा (17 दोहरे पृष्ठों का छोटा ग्रंथ, टीका और सिकु की भूमिका सहित)",
+  "kya": "बड़ी संख्याओं के तीन ढंग। \"ऊपरी\" ढंग: \"上數者數窮則變若言萬萬曰億億億曰兆兆兆曰京也\", यानी वही वर्ग वाला नियम, 10⁴, 10⁸, 10¹⁶, 10³²। टीका (6ठी शताब्दी) कहती है कि यही ढंग 徐援 की एक पुस्तक में भी है, और वह दूसरी जगहों पर अवतंसक और लंकावतार सूत्रों के उद्धरण देती है, पर इस ढंग को बौद्ध या भारतीय नहीं कहती। पाठ स्वयं कहता है कि ऊपरी ढंग \"दुनिया के काम का नहीं\"। सिकु के संपादक मानते हैं कि पुस्तक 徐岳 (लगभग 190) के नाम पर बाद में मढ़ी गई है।",
+  "upyog": "क-1.33"
+ },
+ {
+  "id": "स-1.353",
+  "head": "Bunyiu Nanjio, \"A Catalogue of the Chinese Translation of the Buddhist Tripitaka\", Clarendon Press, Oxford, 1883",
+  "prakar": "संदर्भ पुस्तक",
+  "kahan": "https://archive.org/details/cu31924023893898",
+  "sthiti": "अंश पढ़ा (क्रम 87-89 की प्रविष्टियाँ)",
+  "kya": "क्रम 87: बुद्धभद्र आदि का 60 खंडों वाला अनुवाद, पूर्वी चिन वंश (317-420); क्रम 88: शिक्षानन्द का 80 खंडों वाला, 695-699।",
+  "upyog": "क-1.33"
+ },
+ {
+  "id": "स-1.354",
+  "head": "M. Winternitz, \"A History of Indian Literature\", खंड 2, University of Calcutta, 1933",
+  "prakar": "इतिहास-ग्रंथ (मानक संदर्भ)",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.97552",
+  "sthiti": "अंश पढ़ा (अवतंसक और गण्डव्यूह, पृ. 324-326)",
+  "kya": "अवतंसक का चीनी अनुवाद 418 में बुद्धभद्र और दूसरे भिक्षुओं ने किया; गण्डव्यूह उसी चीनी सूत्र के एक भाग से मेल खाता है।",
+  "uddharan": "\"translated into Chinese in 418 A.D. by Buddhabhadra together with other monks\" (पृ. 325)",
+  "upyog": "क-1.33"
+ },
+ {
+  "id": "स-1.355",
+  "head": "numtxt 1.3.1, Python पुस्तकालय (Philip Herd, GPLv3), फलन _knuth()",
+  "prakar": "आज का सॉफ़्टवेयर, दस्तावेज़",
+  "kahan": "https://pypi.org/project/numtxt/1.3.1/",
+  "sthiti": "अंश पढ़ा (numtxt.py का _knuth() भाग और README)",
+  "kya": "क्नूथ की संख्या-नाम पद्धति का चलता हुआ रूप: myriad 10⁴, myllion 10⁸, byllion 10¹⁶, tryllion 10³²; हर नाम पिछले का वर्ग। टिप्पणी में मूल का पता: \"The Mathematical Gardner\", 1981, पृ. 310-325। भारत, बौद्ध सूत्र या चीन का नाम नहीं।",
+  "upyog": "क-1.33"
+ },
+ {
+  "id": "स-1.356",
+  "head": "D. E. Knuth, \"Supernatural Numbers\", D. A. Klarner (सं.), \"The Mathematical Gardner\", 1981, 310-325, DOI 10.1007/978-1-4684-6686-7_28",
+  "prakar": "पुस्तक का अध्याय",
+  "kahan": "https://api.crossref.org (केवल सूची-विवरण)",
+  "sthiti": "नहीं खुला (केवल शीर्षक, वर्ष और पृष्ठ देखे)",
+  "kya": "संख्या-नामों वाला मूल लेख। पाठ नहीं पढ़ा; क्नूथ ने स्वयं चीन या बौद्ध सूत्रों का नाम लिया है या नहीं, यह हम नहीं जानते।",
+  "upyog": "क-1.33 (अधूरी तुलना)"
+ },
+ {
+  "id": "स-1.357",
+  "head": "Keiichi Koyama, \"The Concept of Numbers in the Avatamsaka-Sutra\", Journal of Indian and Buddhist Studies 10(1), 1962, 41-46, DOI 10.4259/ibk.10.41",
+  "prakar": "समीक्षित लेख (जापानी)",
+  "kahan": "https://api.crossref.org (केवल सूची-विवरण)",
+  "sthiti": "नहीं खुला (शीर्षक, वर्ष और पृष्ठ Crossref से)",
+  "kya": "शीर्षक से: अवतंसक-सूत्र की संख्याओं का अध्ययन 1962 में हो चुका है, इसलिए विषय नया नहीं। पाठ नहीं पढ़ा, इसलिए कोई बात इस पर नहीं टिकाई।",
+  "upyog": "क-1.33 (आगे पढ़ने के लिए)"
+ },
+ {
+  "id": "स-1.358",
+  "head": "\"ललितविस्तर\", अध्याय 12 (शिल्पसंदर्शन), DCS और GRETIL के पाठ",
+  "prakar": "मूल ग्रंथ (संस्कृत)",
+  "kahan": "https://github.com/OliverHellwig/sanskrit; https://github.com/INDOLOGY/gretil-mirror",
+  "sthiti": "अंश पढ़ा (बोधिसत्त्व और अर्जुन गणक का संवाद, गिनती वाला भाग)",
+  "kya": "\"शतं कोटीनामयुतं नामोच्यते । शतमयुतानां नियुतो नामोच्यते\": हर नाम पिछले का सौ गुना, वर्ग नहीं। यानी वर्ग वाला नियम सब बौद्ध ग्रंथों की साझा रीति नहीं था।",
+  "upyog": "क-1.33"
+ },
+ {
+  "id": "स-1.359",
+  "head": "J. Wallis, \"Arithmetica Infinitorum\", Oxford, 1656 (शीर्षक-पृष्ठ का वर्ष; समर्पण 19 जुलाई 1655 का)",
+  "prakar": "यूरोपीय मूल ग्रंथ (लैटिन)",
+  "kahan": "https://archive.org/details/ArithmeticaInfinitorum",
+  "sthiti": "अंश पढ़ा (प्रतिज्ञा 91, पृ. 70; प्रतिज्ञा 182, पृ. 153; पृ. 168-169)",
+  "kya": "भाजक 0 हो तो भागफल अनन्त (∞); \"∞, ∞ + 1, ∞ − 1\" एक बराबर; और ∞ × 0 कोई एक संख्या नहीं, 1, 2, 3 कुछ भी हो सकता है। भारत का नाम इन जगहों पर नहीं।",
+  "uddharan": "\"Nam ∞, ∞ + 1, ∞ − 1, perinde sunt\" (पृ. 153)",
+  "upyog": "क-1.34, द-1.73"
+ },
+ {
+  "id": "स-1.360",
+  "head": "F. Cajori, \"A History of Mathematical Notations\", खंड 2, Open Court, Chicago, 1929",
+  "prakar": "इतिहास-ग्रंथ (मानक संदर्भ)",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.88254",
+  "sthiti": "अंश पढ़ा (§421, पृ. 44-45, अनन्त का चिह्न; पूरी फ़ाइल में भास्कर का नाम खोजा)",
+  "kya": "∞ चिह्न वालिस ने 1655 की \"De sectionibus conicis\" में चलाया और Arithmetica Infinitorum की प्रतिज्ञा 91 में लगाया। भास्कर का नाम शब्द-खोज में नहीं मिला।",
+  "upyog": "क-1.34"
+ },
+ {
+  "id": "स-1.361",
+  "head": "Galileo Galilei, \"Dialogues Concerning Two New Sciences\" (1638), अनु. H. Crew और A. de Salvio, New York, 1914",
+  "prakar": "यूरोपीय मूल ग्रंथ (अनुवाद)",
+  "kahan": "https://archive.org/details/cu31924012322701",
+  "sthiti": "अंश पढ़ा (पहला दिन, पृ. 31-33: वर्ग संख्याएँ और सब संख्याएँ)",
+  "kya": "जितनी संख्याएँ हैं उतने ही उनके वर्ग; इसलिए \"बराबर, अधिक, कम\" शब्द अनन्त पर लागू नहीं। यानी अनन्त का घटाने-जोड़ने से न बदलना यूरोप में वालिस से पहले भी चर्चा में था।",
+  "uddharan": "\"the attributes 'equal,' 'greater,' and 'less,' are not applicable to infinite, but only to finite, quantities\" (पृ. 32-33)",
+  "upyog": "क-1.34"
+ },
+ {
+  "id": "स-1.362",
+  "head": "H. G. Romig, \"Discussions: Early History of Division by Zero\", The American Mathematical Monthly 31, 1924, 387-389, DOI 10.2307/2298825",
+  "prakar": "समीक्षित लेख (पुराना)",
+  "kahan": "https://api.crossref.org (केवल सूची-विवरण)",
+  "sthiti": "नहीं खुला (केवल शीर्षक और पृष्ठ देखे)",
+  "kya": "शून्य से भाग के इतिहास पर लेख; पाठ नहीं पढ़ा।",
+  "upyog": "क-1.34 (आगे पढ़ने के लिए)"
+ },
+ {
+  "id": "स-1.363",
+  "head": "F. Cajori, \"Absurdities Due to Division by Zero: An Historical Note\", The Mathematics Teacher 22, 1929, DOI 10.5951/mt.22.6.0366",
+  "prakar": "समीक्षित लेख (पुराना)",
+  "kahan": "https://api.crossref.org (केवल सूची-विवरण)",
+  "sthiti": "नहीं खुला (केवल शीर्षक देखा)",
+  "kya": "शून्य से भाग की भूलों का इतिहास; पाठ नहीं पढ़ा।",
+  "upyog": "क-1.34 (आगे पढ़ने के लिए)"
+ },
+ {
+  "id": "स-1.364",
+  "head": "\"महाभारत\", आरण्यकपर्व 70 (नलोपाख्यान), आलोचनात्मक संस्करण का DCS पाठ",
+  "prakar": "मूल ग्रंथ (संस्कृत)",
+  "kahan": "https://github.com/OliverHellwig/sanskrit",
+  "sthiti": "अंश पढ़ा (3.70 पूरा, 39 श्लोक)",
+  "kya": "राजा ऋतुपर्ण पेड़ के गिरे पत्ते-फल और दो शाखाओं के पत्ते (पाँच करोड़) और फल (2095) एक साथ बता देते हैं; नल पेड़ गिराकर गिनते हैं और फल उतने ही निकलते हैं। राजा का कारण: \"मुझे अक्षहृदय का ज्ञाता और गिनती में निपुण जानो\"। एक भाग देखकर पूरे का अनुमान कहीं नहीं लिखा।",
+  "upyog": "रिपोर्ट खंड 5 (प-1.23), द-1.75"
+ },
+ {
+  "id": "स-1.365",
+  "head": "G. A. Grierson, \"Guessing the Number of Vibhītaka Seeds\", Journal of the Royal Asiatic Society 1904, 355-357, DOI 10.1017/s0035869x00031907",
+  "prakar": "समीक्षित लेख (पुराना)",
+  "kahan": "https://archive.org/details/in.ernet.dli.2015.55139",
+  "sthiti": "पूरा पढ़ा",
+  "kya": "सबसे मज़बूत पक्ष: उत्तर भारत में खड़ी फ़सल का अंदाज़ (कनकूत) करने वाले लोग कुछ बालियाँ तोड़कर पूरे खेत की उपज बता देते थे; Grierson के मत में ऋतुपर्ण ऐसे ही एक असाधारण \"कनिया\" थे। यह 19वीं शताब्दी की रीति से की गई तुलना है; महाभारत के पाठ में नमूना लेने की बात नहीं।",
+  "uddharan": "\"King Rtuparna was simply an extraordinarily good kaniya\" (पृ. 357)",
+  "upyog": "रिपोर्ट खंड 5 (प-1.23), द-1.75"
+ },
+ {
+  "id": "स-1.366",
+  "head": "H. B. Prosper, \"Probability and Statistical Inference\", arXiv:physics/0606179, 2006",
+  "prakar": "शोध पत्र (प्रीप्रिंट)",
+  "kahan": "https://arxiv.org/abs/physics/0606179",
+  "sthiti": "अंश पढ़ा (ऐतिहासिक भूमिका, पृ. 4-5)",
+  "kya": "आज के एक भौतिकशास्त्री का व्याख्यान इसी कथा से प्रायिकता का इतिहास शुरू करता है और राजा की बात को \"quick estimate\" कहता है; मूल संस्कृत नहीं देता।",
+  "uddharan": "\"the king made a quick estimate of the number of fruit on a nearby tree\" (पृ. 4)",
+  "upyog": "रिपोर्ट खंड 5 (प-1.23), द-1.75"
+ },
+ {
+  "id": "स-1.367",
+  "head": "Ian Hacking, \"The Emergence of Probability\", Cambridge University Press, 1975, DOI 10.1017/cbo9780511817557",
+  "prakar": "इतिहास की पुस्तक",
+  "kahan": "https://api.crossref.org (केवल सूची-विवरण)",
+  "sthiti": "नहीं खुला (केवल सूची-विवरण)",
+  "kya": "नल और ऋतुपर्ण की कथा को नमूने के अनुमान से जोड़ने वाली सबसे जानी हुई पुस्तक मानी जाती है; पाठ नहीं पढ़ा, इसलिए उसका तर्क यहाँ नहीं दिया।",
+  "upyog": "रिपोर्ट खंड 5 (प-1.23, आगे पढ़ने के लिए)"
+ },
+ {
+  "id": "स-1.368",
+  "head": "C. K. Raju, \"Probability in Ancient India\", \"Philosophy of Statistics\" (Handbook of the Philosophy of Science 7), Elsevier, 2011, DOI 10.1016/b978-0-444-51862-0.50037-x",
+  "prakar": "पुस्तक का अध्याय (समर्थक पक्ष)",
+  "kahan": "https://api.crossref.org (केवल सूची-विवरण)",
+  "sthiti": "नहीं खुला (केवल शीर्षक देखा)",
+  "kya": "शीर्षक से: प्राचीन भारत में प्रायिकता। पाठ नहीं पढ़ा।",
+  "upyog": "रिपोर्ट खंड 5 (प-1.23, आगे पढ़ने के लिए)"
+ }
+]

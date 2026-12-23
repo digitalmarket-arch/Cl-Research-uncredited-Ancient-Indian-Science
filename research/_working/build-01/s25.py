@@ -9,6 +9,6 @@ dict(id='स-1.200',head='R. B. McClenon, "Leonardo of Pisa and his Liber Quadra
  sthiti='अंश पढ़ा (पृ. 4-5, प्रस्ताव VI)',kya='दो वर्गों वाले गुणनफल-प्रमेय को "Leonardo\'s Theorem" कहने का प्रस्ताव; ब्रह्मगुप्त और दिओफ़न्तस का नाम नहीं',
  uddharan='"This very important theorem should be called Leonardo\'s Theorem"',upyog='ख-1.03'),
 dict(id='स-1.201',head='Leonardo Pisano, "Liber quadratorum" (1225), Scritti di Leonardo Pisano, खंड 2, सं. B. Boncompagni, Roma, 1862',prakar='यूरोपीय मूल ग्रंथ (लातीनी)',kahan=IA+'bub_gb_RUvn55EoS3AC',
- sthiti='अंश पढ़ा (दो वर्गों के गुणनफल वाला प्रस्ताव और उसकी रेखाखंडों वाली उपपत्ति का आरंभ; OCR बिगड़ा)',kya='"Si quatuor numeri non proportionales ponuntur … egredietur numerus, qui duobus modis equabitur duobus quadratis numeris"',upyog='ख-1.03'),
+ sthiti='अंश पढ़ा (दो वर्गों के गुणनफल वाला प्रस्ताव और उसकी रेखाखंडों वाली उपपत्ति का आरंभ; OCR बिगड़ा)',kya='"Si quatuor numeri non proportionales proponuntur … egredietur numerus, qui duobus modis equabitur duobus quadratis numeris"',upyog='ख-1.03'),
 ]
 json.dump(S,open('s25.json','w'),ensure_ascii=False,indent=1)
