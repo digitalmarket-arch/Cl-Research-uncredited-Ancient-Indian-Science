@@ -278,10 +278,10 @@
 ### स-1.37 H. T. Colebrooke, "Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bháscara", London, 1817
 - प्रकार: यूरोपीय मूल लेख और अनुवाद (टीकाओं के अंश सहित)
 - कहाँ खुला: https://archive.org/details/algebrawitharith00brahuoft
-- स्थिति: अंश पढ़ा (भूमिका; लीलावती; बीजगणित, विशेषकर §3-11 और कृष्ण की टिप्पणियाँ पृ. 131-136; ब्रह्मगुप्त अध्याय 18 §31-36, पृ. 339-340; और नीचे के मामलों के अध्याय)
+- स्थिति: अंश पढ़ा (भूमिका; लीलावती; बीजगणित, विशेषकर §3-11 और कृष्ण की टिप्पणियाँ पृ. 131-136; ब्रह्मगुप्त अध्याय 18 §31-36, पृ. 339-340; और नीचे के मामलों के अध्याय; बीजगणित §98, ऋण गुणक वाला उदाहरण)
 - क्या मिला: लीलावती का संचय-नियम अनुवाद सहित। ब्रह्मगुप्त 12.17 पर पृथूदक की टीका: वर्ग और गुणक के चिह्न लगाकर घात निकालो, और यह विधि छंद से ली गई है।
 - सीधा उद्धरण: "This method is here shown from the combination of metre in prosody." (पृथूदक, अनुवाद)
-- किसमें प्रयोग: क-1.04, क-1.07, क-1.08, क-1.15, ख-1.02, ख-1.06
+- किसमें प्रयोग: क-1.04, क-1.07, क-1.08, क-1.15, ख-1.02, ख-1.03, ख-1.06
 
 ### स-1.38 D. E. Smith, "History of Mathematics", खंड 2, Ginn, Boston, 1925
 - प्रकार: पाठ्यपुस्तक (इतिहास)
@@ -316,10 +316,10 @@
 ### स-1.42 T. L. Heath, "A History of Greek Mathematics", 2 खंड, Clarendon Press, Oxford, 1921
 - प्रकार: इतिहास-ग्रंथ (यूनानी गणित)
 - कहाँ खुला: https://archive.org/details/historyofgreekm01heat ; https://archive.org/details/historyofgreekm02heat
-- स्थिति: अंश पढ़ा (खंड 1: ज़ेनोक्रेटीज़ और पृ. 144-147 "Theorem of Pythagoras" और शुल्बसूत्र; खंड 2: हिप्पार्कस, और नीचे के मामलों में तुलना वाले भाग)
+- स्थिति: अंश पढ़ा (खंड 1: ज़ेनोक्रेटीज़ और पृ. 144-147 "Theorem of Pythagoras" और शुल्बसूत्र, पाइथागोरस और विषम संख्याएँ, भिन्न लिखने का यूनानी ढंग; खंड 2: हिप्पार्कस, टॉलेमी की सारणी और 60 के आधार वाला गणित, नौ के शेष; पृष्ठ-संख्याएँ हर उद्धरण के पास नहीं लिखीं)
 - क्या मिला: यूनानी पक्ष की तुलना के लिए। ज़ेनोक्रेटीज़ और हिप्पार्कस ने मेलों की बड़ी गिनतियाँ दी थीं, पर उनके नियम नहीं बचे। हीथ हिप्पार्कस की संख्या पर लिखते हैं कि इन अंकों से कुछ निकालना असंभव लगता है।
 - सीधा उद्धरण: "it seems impossible to make anything of these figures" (खंड 2, हिप्पार्कस)
-- किसमें प्रयोग: क-1.07, ख-1.01
+- किसमें प्रयोग: क-1.02, क-1.07, क-1.10, ख-1.01
 
 ### स-1.43 C. Montelle, "Counting on the Past: The Birth of Combinatorics in Classical India", Proc. ICM 2026, खंड 7, 609-625, DOI 10.1137/25M180634X
 - प्रकार: शोध पत्र
@@ -356,7 +356,7 @@
 - कहाँ खुला: https://github.com/INDOLOGY/gretil-mirror
 - स्थिति: अंश पढ़ा (धन-ऋण के छह कर्म, श्लोक 4-15; कुट्टक, वर्ग-प्रकृति और चक्रवाल के प्रकरण, श्लोक 50 से 87)
 - क्या मिला: भावना (70-71), भिन्न वाला नियम (73), चक्रवाल (75), 67 और 61 का प्रश्न (76), और "−1" वाले समीकरण की शर्त (77)। श्लोकों की संख्या अलग संस्करणों में अलग है: कोलब्रुक में यही चक्रवाल §83-86 है।
-- किसमें प्रयोग: क-1.04, क-1.12, क-1.15, ख-1.06
+- किसमें प्रयोग: क-1.04, क-1.12, क-1.15, ख-1.03, ख-1.06
 
 ### स-1.48 T. L. Heath, "Diophantus of Alexandria", दूसरा संस्करण, Cambridge, 1910 (पूरक खंड: फ़र्मा और "Pell" समीकरण)
 - प्रकार: इतिहास-ग्रंथ (यूनानी गणित)
@@ -545,10 +545,10 @@
 ### स-1.72 "Commercium epistolicum J. Collins et aliorum de analysi promota", सं. J. B. Biot, F. Lefort, Paris, 1856
 - प्रकार: यूरोपीय मूल लेख और पत्र (लातीनी)
 - कहाँ खुला: https://archive.org/details/commerciumepisto00coll
-- स्थिति: अंश पढ़ा (न्यूटन की De Analysi, छपे पृष्ठ 51-76; पत्र, पृष्ठ 78-79 और 105-106)
+- स्थिति: अंश पढ़ा (न्यूटन की De Analysi, छपे पृष्ठ 51-76; पत्र, पृष्ठ 78-79 और 105-106; न्यूटन का Epistola posterior, 24 अक्टूबर 1676, लाइब्निज़ की श्रेणी पर "dimidium termini" वाला वाक्य)
 - क्या मिला: न्यूटन की 1669 की अपनी पांडुलिपि: पहले चाप की श्रेणी, फिर उसे उलटकर ज्या की श्रेणी। रास्ता केरल से अलग।
 - सीधा उद्धरण: "erit x = z − z³/6 + z⁵/120 − z⁷/5040 + z⁹/362880 etc."
-- किसमें प्रयोग: क-1.03
+- किसमें प्रयोग: क-1.03, ख-1.05
 
 ### स-1.73 J. M. Child, "The Early Mathematical Manuscripts of Leibniz", Open Court, Chicago, 1920
 - प्रकार: यूरोपीय मूल लेख का अनुवाद
@@ -821,10 +821,10 @@
 ### स-1.109 सूर्यसिद्धान्त (GRETIL पाठ) और E. Burgess (अनु.), "Translation of the Sûrya-Siddhânta", Journal of the American Oriental Society 6, 1860
 - प्रकार: मूल ग्रंथ और अनुवाद
 - कहाँ खुला: https://github.com/INDOLOGY/gretil-mirror (पाठ), https://archive.org/details/jstor-592174 (अनुवाद)
-- स्थिति: अंश पढ़ा (2.15-27 और टिप्पणी, पृ. 196-203)
+- स्थिति: अंश पढ़ा (2.15-27 और टिप्पणी, पृ. 196-203; अध्याय 1 पर टिप्पणी: "लिप्ता" शब्द यूनानी से, और रोमक-नगर वाला श्लोक, पृ. 145-159 के आसपास)
 - क्या मिला: ज्या-सारणी बनाने का नियम; देलाम्ब्र के आधार पर टिप्पणी कि ठीक भाजक 233.5 है, 225 नहीं, और हिंदुओं ने इसे शायद सारणी देखकर जाना।
 - सीधा उद्धरण: "probably known to the Hindus only by observation"
-- किसमें प्रयोग: क-1.19
+- किसमें प्रयोग: क-1.19, रिपोर्ट खंड 4 (प-1.51)
 
 ### स-1.110 L. Gauckler, E. Hairer, C. Lubich, "Dynamics, Numerical Analysis, and Some Geometry", arXiv 1710.03946, 2017
 - प्रकार: शोध पत्र (सम्मेलन कार्यवाही)
@@ -1210,10 +1210,10 @@
 ### स-1.161 L. E. Dickson, "History of the Theory of Numbers", खंड 2 (Diophantine Analysis), Carnegie Institution, Washington, 1920
 - प्रकार: मानक इतिहास ग्रंथ
 - कहाँ खुला: https://archive.org/details/historyoftheoryo02dick_0
-- स्थिति: अंश पढ़ा (भूमिका पृ. v-vi; अध्याय 2, पृ. 41-45 और 57-59; पृ. 59 इब्न अल-हैथम)
+- स्थिति: अंश पढ़ा (भूमिका पृ. v-vi; अध्याय 2, पृ. 41-45 और 57-59, पृ. 59 इब्न अल-हैथम; अध्याय 6, पृ. 225-226; अध्याय 12, पृ. 351-356: वालिस 1657, यूलर 1753)
 - क्या मिला: ax + by = c के हल का इतिहास: भारतीय विधि (आर्यभट, ब्रह्मगुप्त, महावीर, भास्कर द्वितीय) पहले, फिर यूरोप में बाशे (पहला संस्करण 1612 में कथन, दूसरा संस्करण 1624 में उपपत्ति, 67 और 60 वाला उदाहरण), फिर सॉन्डरसन (1740) और लाग्रांज (1767) का सतत भिन्न वाला रूप; चीनी शेष-प्रश्न (सुन-त्सू, यी-शिंग) और यह टिप्पणी कि हैंकेल ने चीनी नियम को कुट्टक मानकर भूल की
 - सीधा उद्धरण: "Essentially the same method was rediscovered in Europe by Bachet de Méziriac in 1612"
-- किसमें प्रयोग: क-1.12
+- किसमें प्रयोग: क-1.12, ख-1.03
 
 ### स-1.162 C. G. Bachet de Méziriac, "Problèmes plaisants et délectables qui se font par les nombres", पाँचवाँ संस्करण, सं. A. Labosne, Gauthier-Villars, Paris, 1884 (पहला संस्करण 1612, दूसरा 1624)
 - प्रकार: मूल ग्रंथ (बाद का संपादित संस्करण)
@@ -1483,4 +1483,27 @@
 - स्थिति: अंश पढ़ा (भूमिका में On Spirals 10-11 और 24 का सार)
 - क्या मिला: h² + (2h)² + … + (nh)² > ⅓ n (nh)² > h² + … + ((n−1)h)²; इससे सर्पिल का क्षेत्रफल वृत्त का एक-तिहाई
 - किसमें प्रयोग: क-1.03
+
+### स-1.199 M. Chasles, "Note sur les équations indéterminées du second degré. Formules d'Euler … Leur identité avec celles des algébristes indiens et arabes …", Journal de mathématiques pures et appliquées 2 (1837), 37-50
+- प्रकार: यूरोपीय मूल लेख
+- कहाँ खुला: https://archive.org/details/s1journaldemat02liou
+- स्थिति: अंश पढ़ा (पृ. 37-39 और 44-45: यूलर के सूत्र, भारतीय पूर्वता का कथन, अरबों के रास्ते संचरण का प्रस्ताव; ज्यामितीय उपपत्ति वाला भाग नहीं पढ़ा)
+- क्या मिला: "cette solution … se trouve dans les ouvrages indiens, depuis plus de douze siècles"; संचरण का प्रस्ताव: भारत → अरब → फ़िबोनाची → पाचोली, कार्दानो, तीन तर्कों सहित
+- सीधा उद्धरण: "cette solution, dont aucune trace ne s'est trouvée dans Diophante, … se trouve dans les ouvrages indiens, depuis plus de douze siècles"
+- किसमें प्रयोग: ख-1.03, क-1.04
+
+### स-1.200 R. B. McClenon, "Leonardo of Pisa and his Liber Quadratorum", American Mathematical Monthly 26 (1919), 1-8
+- प्रकार: लेख
+- कहाँ खुला: https://archive.org/details/jstor-2974039
+- स्थिति: अंश पढ़ा (पृ. 4-5, प्रस्ताव VI)
+- क्या मिला: दो वर्गों वाले गुणनफल-प्रमेय को "Leonardo's Theorem" कहने का प्रस्ताव; ब्रह्मगुप्त और दिओफ़न्तस का नाम नहीं
+- सीधा उद्धरण: "This very important theorem should be called Leonardo's Theorem"
+- किसमें प्रयोग: ख-1.03
+
+### स-1.201 Leonardo Pisano, "Liber quadratorum" (1225), Scritti di Leonardo Pisano, खंड 2, सं. B. Boncompagni, Roma, 1862
+- प्रकार: यूरोपीय मूल ग्रंथ (लातीनी)
+- कहाँ खुला: https://archive.org/details/bub_gb_RUvn55EoS3AC
+- स्थिति: अंश पढ़ा (दो वर्गों के गुणनफल वाला प्रस्ताव और उसकी रेखाखंडों वाली उपपत्ति का आरंभ; OCR बिगड़ा)
+- क्या मिला: "Si quatuor numeri non proportionales ponuntur … egredietur numerus, qui duobus modis equabitur duobus quadratis numeris"
+- किसमें प्रयोग: ख-1.03
 
