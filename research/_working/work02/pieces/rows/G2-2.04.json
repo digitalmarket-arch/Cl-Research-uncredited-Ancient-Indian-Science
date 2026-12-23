@@ -79,7 +79,7 @@
    "आधुनिक विज्ञान क्या कहता है": "केप्लर (1619): दूरी समय के 2/3 घात के अनुपात में है, सीधे अनुपात में नहीं।",
    "मेल-प्रतिशत और कारण": "30 % (दुर्बल संबंध): क्रम सही, पर अनुपात ग़लत (शनि में 3.08 गुना)।",
    "प्रमाण श्रेणी": "ख",
-   "अन्य सभ्यताओं में": "क्लियोमीडीज़ (1वीं शताब्दी ई.पू. के आसपास या बाद) में यही नियम संख्या सहित, और वहीं अस्वीकार।",
+   "अन्य सभ्यताओं में": "क्लियोमीडीज़ (काल विवादित, पर 499 से पहले) में यही नियम संख्या सहित, और वहीं अस्वीकार।",
    "स्रोत": "स-2.214, स-2.217, स-2.218, स-2.219, स-2.216, स-2.209"
   },
   {
@@ -163,6 +163,19 @@
    "स्वयं जाँचा (हाँ/नहीं)": ""
   },
   {
+   "क्रम": "श-2.206",
+   "ग्रंथ": "आर्यभटीयभाष्य (भास्कर प्रथम)",
+   "खंड": "कालक्रियापाद",
+   "अध्याय": "3",
+   "श्लोक संख्या": "17 पर गद्य",
+   "दूसरी परंपरा की संख्या": "",
+   "मूल श्लोक": "केवलं तु उपेयसाधकाः उपायाः । तस्मात् इयं सर्वा प्रक्रिया असत्या, यया ग्रहाणां स्फुटगतिः साध्यते । … तस्मात् उपायेषु असत्येषु सत्यप्रतिपादनपरेषु न चोद्यम् अस्ति ।",
+   "अनुवाद": "शब्दशः (इस शोध का): उपाय तो केवल लक्ष्य साधने वाले हैं; इसलिए ग्रहों की स्पष्ट गति निकालने की यह सारी प्रक्रिया असत्य है। … असत्य उपाय सत्य तक पहुँचाते हों, तो उन पर आपत्ति नहीं।",
+   "लिंक": "",
+   "किस दावे में प्रयोग": "द-2.204",
+   "स्वयं जाँचा (हाँ/नहीं)": ""
+  },
+  {
    "क्रम": "श-2.207",
    "ग्रंथ": "वाक्यपदीय (भर्तृहरि)",
    "खंड": "काण्ड 2",
@@ -202,7 +215,7 @@
   },
   {
    "id": "स-2.202",
-   "title": "नीलकण्ठ सोमयाजी, आर्यभटीयभाष्य, गोलपाद, सं. S. K. Pillai, त्रिवेन्द्रम संस्कृत ग्रंथमाला 185, 1957",
+   "title": "नीलकण्ठ सोमयाजी, आर्यभटीयभाष्य, गोलपाद, सं. S. K. Pillai, त्रिवेन्द्रम संस्कृत ग्रंथमाला 185",
    "type": "टीका (मूल पाठ का संस्करण)",
    "where": "https://archive.org/details/aryabhatiyabhashyaofgargyakeralanilakanthasuranandkunjanpillaivol3universityoftravancore185_204_",
    "status": "अंश पढ़ा (गोलपाद 1 का आरंभ और गोलपाद 3 का पूरा भाष्य)",
@@ -224,7 +237,7 @@
    "id": "स-2.204",
    "title": "V. S. Narasimhan (अनुवादक), Tantrasamgraha of Nilakantha Somayaji, IJHS 33.1 का परिशिष्ट, 1998",
    "type": "प्रकाशित अनुवाद",
-   "where": "https://insa.nic.in (Indian Journal of History of Science), फ़ाइल Vol33_1_8_Supplement",
+   "where": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol33_1_8_Supplement.pdf",
    "status": "पूरा पढ़ा (पूरा अध्याय 2, जिसमें यह नियम है, और भूमिका)",
    "found": "अध्याय 2 का अंग्रेज़ी अनुवाद; बुध और शुक्र का नियम 68-79 में। नीलकण्ठ का काल 1444-1545।",
    "quote": "Thus the mean position of the Sun corrected by the Sighraphala of Mercury, gives the true position of Mercury.",
@@ -254,7 +267,7 @@
    "id": "स-2.207",
    "title": "K. V. Sarma और S. Hariharan, Yuktibhasa of Jyesthadeva: A Book of Rationales in Indian Mathematics and Astronomy, IJHS 26.2, 1991",
    "type": "शोध पत्र",
-   "where": "https://insa.nic.in (Indian Journal of History of Science), फ़ाइल Vol26_2_6_KVSarma",
+   "where": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol26_2_6_KVSarma.pdf",
    "status": "अंश पढ़ा (पंक्ति 140-204 और 405-465, यानी गुरु-परंपरा और ग्रह-सिद्धांत)",
    "found": "नीलकण्ठ के भाष्य का ग्रह-सिद्धांत: शीघ्र को सूर्य मानें तो यह पृथ्वी और सूर्य की जगह उलटकर आज के सिद्धांत से मिलता है; टाइको ने भी ऐसा ही ढाँचा लिया। परमेश्वर 1360-1455, पुत्र दामोदर नीलकण्ठ के गुरु।",
    "quote": "If sighra is identified with the sun itself then this agrees broadly with the modern theory with the positions of earth and sun reversed.",
@@ -264,7 +277,7 @@
    "id": "स-2.208",
    "title": "K. Mahesh और साथी, Elegant dissection proofs for algebraic identities in Nilakantha's Aryabhatiyabhasya, IJHS 56, 2021",
    "type": "शोध पत्र",
-   "where": "https://insa.nic.in (Indian Journal of History of Science), फ़ाइल 1__Mahesh",
+   "where": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/1__Mahesh.pdf",
    "status": "अंश पढ़ा (भूमिका, पंक्ति 95-172)",
    "found": "भाष्य नीलकण्ठ के जीवन के बाद के भाग का है; उसमें बुध और शुक्र की सूर्यकेंद्री चाल की उपपत्ति है; इसके लिए रामसुब्रमण्यन, श्रीनिवास, श्रीराम (1994) का हवाला।",
    "quote": "",
@@ -312,7 +325,7 @@
   },
   {
    "id": "स-2.213",
-   "title": "P. Duhem, Le système du monde, खंड II, Paris, 1914",
+   "title": "P. Duhem, Le système du monde, खंड II, Paris, 1913-1914",
    "type": "विज्ञान-इतिहास की पुस्तक",
    "where": "https://archive.org/details/lesystmedumondeh02duhe",
    "status": "अंश पढ़ा (प्रोक्लस वाला पूरा अंश; जेमिनस और पोसिडोनियस वाले अंश की कुछ पंक्तियाँ)",
@@ -325,10 +338,10 @@
    "title": "आर्यभट, आर्यभटीय, भास्कर प्रथम की टीका (629) सहित (K. S. Shukla के 1976 के संस्करण से बना GRETIL पाठ)",
    "type": "मूल ग्रंथ और टीका",
    "where": "GRETIL, sa_AryabhaTa-AryabhaTIya-comm (स्थानीय प्रति)",
-   "status": "अंश पढ़ा (टीका का आरंभ, कालक्रियापाद 11-17, गोलपाद का आरंभ)",
+   "status": "अंश पढ़ा (टीका का आरंभ, कालक्रियापाद 11-17, गोलपाद का आरंभ और 34 का लम्बन वाला अंश)",
    "found": "कालक्रियापाद 17 की टीका वृत्तों और उच्चों को असत्य उपाय कहती है, चार उपमाओं के साथ; कालक्रियापाद 12 की टीका: चंद्रमा और शनि दिन में बराबर योजन चलते हैं। टीका के आरंभ में ग्रह-गति को इंद्रियों से परे कहा गया है।",
    "quote": "तस्मात् इयं सर्वा प्रक्रिया असत्या, यया ग्रहाणां स्फुटगतिः साध्यते",
-   "used": "क-2.04, क-2.09, द-2.204, द-2.205, श-2.204, श-2.205, श-2.206"
+   "used": "क-2.04, क-2.09, क-2.20, द-2.204, द-2.205, श-2.204, श-2.205, श-2.206"
   },
   {
    "id": "स-2.215",
@@ -384,7 +397,7 @@
    "id": "स-2.220",
    "title": "S. N. Sen, Epicyclic Eccentric Planetary Theories in Ancient and Medieval Indian Astronomy, IJHS 9.1, 1974",
    "type": "शोध पत्र",
-   "where": "https://insa.nic.in (Indian Journal of History of Science), फ़ाइल Vol09_1_15_SNSen",
+   "where": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol09_1_15_SNSen.pdf",
    "status": "पूरा पढ़ा",
    "found": "दो सुधारों वाला प्रतिमान, उसके सूत्र और हर ग्रंथ की परिधियाँ। लेखक का मत: भारतीय प्रतिमान हिप्पार्कस और टॉलेमी के बीच के यूनानी ढाँचों से लिए गए लगते हैं।",
    "quote": "appear to have been adapted from Greek models developed in the period between Hipparchus and Ptolemy",
@@ -394,7 +407,7 @@
    "id": "स-2.221",
    "title": "Anil Narayanan, The Manda Puzzle in Indian Astronomy, IJHS 47.3, 2012",
    "type": "शोध पत्र",
-   "where": "https://insa.nic.in (Indian Journal of History of Science), फ़ाइल Vol47_3_1_ANarayanan",
+   "where": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_3_1_ANarayanan.pdf",
    "status": "पूरा पढ़ा",
    "found": "बाहरी ग्रहों का मन्दोच्च सूर्य से सबसे दूर के बिंदु (aphelion) से मिलता है और तीसरा चरण सूर्य से दिखने वाली जगह देता है। भीतरी ग्रहों में मेल नहीं; बहुत पुरानी तिथियों वाली बात अटकल है।",
    "quote": "",
@@ -451,16 +464,6 @@
    "used": "क-2.04, क-2.09, क-2.11, द-2.203"
   },
   {
-   "id": "स-2.228",
-   "title": "S. N. Sen, K. S. Shukla (सं.), History of Astronomy in India, INSA, दूसरा संस्करण 2000",
-   "type": "विज्ञान-इतिहास की पुस्तक",
-   "where": "https://archive.org/details/history-of-astronomy-in-india",
-   "status": "अंश पढ़ा (जयसिंह और यूरोपीय ढाँचों वाला अंश; केरल वाला अंश)",
-   "found": "शोफ़ील्ड के हवाले से: 1588 से पहले राइनहोल्ड, लोनिसेरस और रोथमान ने भी ऐसे ढाँचे सोचे। नीलकण्ठ के ग्रह-ढाँचे का वर्णन इस पुस्तक के पाठ में नहीं मिला (OCR में छूट संभव)।",
-   "quote": "",
-   "used": "क-2.04, क-2.09, क-2.11"
-  },
-  {
    "id": "स-2.229",
    "title": "Aristotle, On the Heavens (De caelo), II.8 और II.10, J. L. Stocks का अनुवाद",
    "type": "यूरोपीय मूल ग्रंथ (अनुवाद)",
@@ -494,7 +497,7 @@
   ],
   [
    "heliocentric और Nilakantha साथ",
-   "INSA पत्रिका के सब लेखों का पाठ; History of Astronomy in India",
+   "INSA पत्रिका के सब लेखों का पाठ; History of Astronomy in India (केवल खोज के लिए)",
    "केवल Mahesh 2021 में; इतिहास-ग्रंथ में वर्णन नहीं मिला"
   ],
   [

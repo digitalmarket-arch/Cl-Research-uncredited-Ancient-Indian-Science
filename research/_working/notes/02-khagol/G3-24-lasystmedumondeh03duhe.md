@@ -1,4 +1,4 @@
-# स-2.324 P. Duhem, "Le système du monde", खंड III, पेरिस, 1915 (archive.org सूची में 1913)
+# स-2.324 P. Duhem, "Le système du monde", खंड III, पेरिस (archive.org सूची: 1913)
 - https://archive.org/details/lasystmedumondeh03duhe
 - स्थिति: अंश पढ़ा (मार्सेई और लंदन की सारणियाँ)
 - क्या मिला: लंदन की सारणी (1232 के लगभग) Arim को "भारत का नगर" कहती है; लंदन 57°, तोलेदो 61½°, मार्सेई 3 घंटे पश्चिम।

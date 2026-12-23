@@ -78,7 +78,7 @@
    "status": "अंश पढ़ा (पृ. S153-S170 और S220-S222 पूरे; बाकी अनुवाद शब्द-खोज से)",
    "found": "पूरे अध्याय 21 और पृथूदक की टीका का अंग्रेज़ी अनुवाद। भूगोल वाले भाग में पृथ्वी का स्वभाव \"supporting\" है; \"attract\" या \"gravity\" शब्द पूरे अनुवाद में नहीं।",
    "quote": "In this way also the attainment of being clockwise and counterclockwise is exactly the same.",
-   "used": "क-2.03, क-2.07"
+   "used": "क-2.03, क-2.07, क-2.13"
   },
   {
    "id": "स-2.109",
@@ -95,17 +95,17 @@
    "title": "O. Neugebauer और D. Pingree, \"The Pañcasiddhāntikā of Varāhamihira\", भाग 1, कोपेनहेगन, 1970",
    "type": "संस्करण और अनुवाद",
    "where": "https://archive.org/details/pancasiddhantika1_1970",
-   "status": "अंश पढ़ा (13.1-9 का अनुवाद)",
+   "status": "पूरा पढ़ा (केवल अध्याय 13; साथ में 5.1-6 और 10.1-6)",
    "found": "13.6 में चाक की उपमा (\"as if situated on a potter's wheel\")।",
    "quote": "The earth, as if situated on a potter's wheel (bhrama), revolves",
-   "used": "क-2.03, क-2.07"
+   "used": "क-2.03, क-2.07, क-2.13"
   },
   {
    "id": "स-2.111",
    "title": "लल्ल, \"शिष्यधीवृद्धिद-तन्त्र\", सं. Bina Chatterjee, INSA, 1981",
    "type": "मूल ग्रंथ",
    "where": "https://archive.org/details/riyu-sisyadhivrddhida-tantra-part-1-by-lalla-commentary",
-   "status": "अंश पढ़ा (अध्याय 17 और अध्याय 20 पूरे; 16.38-42)",
+   "status": "पूरा पढ़ा (केवल अध्याय 17 और 20; साथ में 16.38-42)",
    "found": "घूमती पृथ्वी पर पक्षी, बाण और बादल की आपत्तियाँ; पृथ्वी चुंबकों के बीच लोहे के गोले जैसी; आधार का आधार; बुध और शुक्र सूर्य के पास होने से पूरे चमकते हैं।",
    "quote": "यदि च भ्रमति क्षमा तदा स्वकुलायं कथमाप्नुयुः खगाः",
    "used": "क-2.03, क-2.07, क-2.13"
@@ -125,7 +125,7 @@
    "title": "Alberuni's India, अनु. E. C. Sachau, खंड 1 (पहली छपाई 1888)",
    "type": "अनुवाद",
    "where": "https://archive.org/details/alberunisindiaac01brnm",
-   "status": "अंश पढ़ा (अध्याय 26 पूरा)",
+   "status": "पूरा पढ़ा (केवल अध्याय 26)",
    "found": "आर्यभट के अनुयायियों का घूमती पृथ्वी वाला मत, आपत्तियाँ और उत्तर; खगोल की गणना पर इससे कोई आँच नहीं। यहीं \"attract\" शब्द वाला प्रसिद्ध वाक्य है।",
    "quote": "The followers of Aryabhata maintain that the earth is moving and heaven resting",
    "used": "क-2.03, क-2.07"
@@ -148,7 +148,7 @@
    "status": "अंश पढ़ा (I 7 पूरा)",
    "found": "पृथ्वी के घूमने का मत बताते हैं, मानते हैं कि आकाश की घटनाओं से वह नहीं कटता, और बादल तथा फेंकी वस्तुओं से उसे ठुकराते हैं। भारी वस्तुएँ हर ओर से पृथ्वी के केंद्र की ओर जाती हैं।",
    "quote": "there is perhaps nothing in the celestial phenomena which would count against that hypothesis, at least from simpler considerations",
-   "used": "क-2.03, क-2.07, क-2.13"
+   "used": "क-2.03, क-2.13"
   },
   {
    "id": "स-2.116",
@@ -165,7 +165,7 @@
    "title": "N. Copernicus, \"On the Revolutions of the Heavenly Spheres\" (1543), अनु. E. Rosen",
    "type": "यूरोपीय मूल लेख",
    "where": "https://archive.org/details/OnTheRevolutionsOfTheHeavenlySpheres",
-   "status": "अंश पढ़ा (भूमिका का स्रोत वाला भाग; पुस्तक 1, अध्याय 5-9 पूरे, 10 का आरंभ)",
+   "status": "पूरा पढ़ा (केवल पुस्तक 1, अध्याय 5-9; साथ में भूमिका का स्रोत वाला भाग और 10 का आरंभ)",
    "found": "घूर्णन के लिए हिकेटस, फ़िलोलाउस, हेराक्लिडीज़ और एक्फ़ैंटस का नाम; वर्जिल की नाव; भारीपन को हिस्सों की एक होने की स्वाभाविक इच्छा कहते हैं।",
    "quote": "Forth from the harbor we sail, and the land and the cities slip backward",
    "used": "क-2.03, क-2.07, क-2.13"
@@ -316,7 +316,7 @@
    "type": "मूल ग्रंथ",
    "where": "http://www.sanskrit-linguistics.org/dcs/ ; https://github.com/INDOLOGY/gretil-mirror (स्थानीय प्रति से पढ़ा)",
    "status": "अंश पढ़ा (बताए हुए स्थल)",
-   "found": "\"आयं गौः\" ऋचाएँ सर्पराज्ञी की हैं और \"यह पृथ्वी सर्पराज्ञी है\"; \"गौः\" पृथ्वी का नाम भी है और सूर्य का भी। 7.1.1.37 में \"यह लोक परिमण्डल है\" गोल वेदी के प्रसंग में है।",
+   "found": "\"आयं गौः\" ऋचाएँ सर्पराज्ञी की हैं और \"यह पृथ्वी सर्पराज्ञी है\"; \"गौः\" पृथ्वी का नाम भी है और सूर्य का भी। 7.1.1.37 में \"यह लोक परिमण्डल है\" गोल वेदी के प्रसंग में है। शतपथ 9.4.1.9: \"सूर्यस्येव हि चन्द्रमसो रश्मयः\"; निरुक्त 2.6: \"आदित्यतोऽस्य दीप्तिर्भवति\"।",
    "quote": "गौरिति पृथिव्या नामधेयम्",
    "used": "क-2.03, क-2.13"
   },
