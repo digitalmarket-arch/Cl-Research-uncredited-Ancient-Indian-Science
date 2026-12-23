@@ -44,6 +44,12 @@
 | Sehkraft der Beobachter; eyesight, sharp-sighted | अल्मागेस्ट (Manitius 1912); अल्-बीरूनी, Chronology | IX 2 और नए चाँद वाला अंश: देखने वालों का भेद पहले से दर्ज |
 | Maskelyne, Kinnebrook, Bessel, personal equation | वेब खोज, Crossref | Hoffmann 2007 और Isis 2025; केवल सार खुला |
 | Paramesvara, Kerala, परमेश्वर | NCERT और OpenStax के खुले पाठ | खगोल के पाठों में नाम नहीं |
+| evection, munjala, manjul, laghumanasa, acyuta, reduction | INSA पत्रिका की सूची, IGNCA सूची | शीर्षकों में कुछ नहीं; Narayanan 2013 दूसरे शीर्षक से मिला |
+| व्यर्केन्दु, उच्चोनार्क, विभवा, द्वितीय कर्म | वटेश्वरसिद्धान्त (904) का संस्कृत पाठ | चंद्रमा का ऐसा दूसरा संस्कार नहीं मिला (शीर्षक और चंद्रमा वाले अंश) |
+| Reduktion, Neigung, troisième équation, nakl, ta'dil al-naql | अल्मागेस्ट (Manitius 1912); उलुग़ बेग (Sédillot 1853); अल्-बत्तानी (Nallino 1899); वेब | टॉलेमी IV 6 जानकर छोड़ते हैं; उलुग़ बेग काम में लेते हैं; अल्-बत्तानी में शब्द-खोज से नहीं मिला |
+| Samanta, Chandrasekhar, Pathani, सामन्त, चन्द्रशेखर | NCERT, OpenStax; INSA सूची; iksindia.org | पाठ्यपुस्तकों में नाम नहीं; INSA में Misra 1996 |
+| राशिगोलस्फुटानीति, स्फुटनिर्णय, Acyuta reduction to the ecliptic | archive.org, वेब खोज | खुली प्रति नहीं; विश्वकोशों के केवल सार |
+| Siddhanta Darpana 1899 | Crossref, archive.org | Nature की समीक्षा मिली और पूरी पढ़ी |
 | parallax, lambana, लम्बन, असकृत् | INSA पत्रिका की सूची, IGNCA सूची | शीर्षकों में कुछ नहीं |
 | Habash, Kepler's equation, Kennedy, Transue | वेब खोज, Crossref | दो लेख, दोनों बंद; ismi.mpiwg-berlin.mpg.de इस नेटवर्क से नहीं खुला |
 | Berechnung von Sonnenfinsternissen, Parallaxe | अल्मागेस्ट (Manitius 1912), VI 10 | दो कदम का दोहराव और तीसरे का अनुमान मिला |
@@ -66,11 +72,26 @@
 | apogee, node, Brahmagupta | Neugebauer 1962 | केवल सिद्धान्तशिरोमणि से तुलना (पृष्ठ 99) |
 | Khaṇḍakhādyaka = Toledan kardaga | Curtze 1900, Sengupta 1934, Neugebauer 1962 | यह बराबरी किसी में लिखी नहीं मिली |
 | TKDL, NMM, शोधगंगा | जालघर | नेटवर्क से नहीं खुले: देखा, नहीं मिला |
+| ksaya, Adhimasa, क्षयमास | IJHS (lib.py find) | 0 लेख |
+| क्षयमास, गजाद्र्यग्निभूभिः | सिद्धान्तशिरोमणि के तीन संस्करण (archive.org) | श्लोक 6-7 और तीन टीकाएँ |
+| expunged month, Cshaya | Warren 1825 | कलि 4733 (शायद 4783), 4924 और 5065 |
+| suppressed month | Sewell | करण-ग्रंथों में मतभेद |
+| 中氣, 閏 | 晉書 18, 隋書 17 | अधिमास का नियम, भास्कर से पुराना |
+| calendar | iksindia.org | केवल एक सामान्य पृष्ठ |
+| déluge, caliougam | Bailly 1787 (archive.org, Wellcome पुस्तकालय की प्रति) | पृष्ठ 255-258: प्रलय का अंतराल कलि-दिनों के बराबर |
 | अहर्गण, ahargana, Kaliyuga, Julian day | IJHS (lib.py find) | अहर्गण पर 5 और कलियुग पर 1 लेख; Bag 2003 और Chandra Hari 2004 पूरे पढ़े |
 | Panchang, calendar | iksindia.org | एक सामान्य पृष्ठ "The Months of The Hindu Calendar"; अहर्गण पर कुछ नहीं |
 | Thousands of Abu Ma'shar; Astrological History of Masha'allah | archive.org | नहीं मिला |
 | van der Waerden, doi 10.1007/bf00348437 | Crossref और खुली प्रति | बंद लेख; सार केवल History of Astronomy in India में |
-| الطوفان | अल्-क़ानून अल्-मसऊदी, तीन प्रतियाँ (archive.org) | मशीनी नकल में शब्द नहीं मिला: पाठ पढ़ने योग्य नहीं |
+| الطوفان, كلجوك | अल्-क़ानून अल्-मसऊदी, हैदराबाद 1954 (archive.org, kitabalqanunalma01biru) और दो और प्रतियाँ | मशीनी नकल में अरबी पढ़ने योग्य नहीं; बेरूत का नया संस्करण पढ़ा जाता है, पर वह कॉपीराइट में है, इसलिए प्रमाण में नहीं लिया |
 | Deluge, Flood | अल्-बीरूनी, भारत, भाग 1 और 2 | भाग 1, पृष्ठ 325: अबू मअशर का मत कलियुग से |
 | Tabulae Alphonsinae | archive.org | 1518 और 1641 की छपाई; केवल 1518 में संवतों की सारणी |
 | Julian day | NCERT और OpenStax की खुली पुस्तकें | देखा, नहीं मिला |
+| gnomon, naksatra, nakshatra | IJHS (lib.py find) | gnomon 0, naksatra 7 लेख; Jones 2018 पूरा पढ़ा, Ohashi 1994 और 1997 के भाग |
+| nakshatra | iksindia.org | कोई काम का लेख नहीं |
+| Picatrix, Ghayat al-Hakim | archive.org | 17 प्रविष्टियाँ; एक खोली, मशीनी नकल पढ़ने योग्य नहीं: देखा, नहीं मिला |
+| Haly Abenragel, De iudiciis | archive.org | 2 प्रविष्टियाँ; 1551 की छपाई खोली |
+| Indi dicunt | Haly Abenragel 1551 | 28 में से हर पड़ाव के साथ |
+| الدائرة الهندية | अल्-बीरूनी, छायाओं पर | दो जगह; नाम का कारण पृष्ठ 106 पर |
+| gnomon, lunar mansion | OpenStax Astronomy 2e | देखा, नहीं मिला |
+| पूर्वाह्ण, अपराह्ण, शूल | योगयात्रा और बृहद्यात्रा (GRETIL) | शूल: योगयात्रा 5.2 |

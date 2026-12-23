@@ -1,0 +1,7 @@
+# G5-06 Playfair 1790 (ia transactionsofro02murr), Bailly 1787 (ia b28773573), Laplace 1796 (ia bnf-bpt6k1050382f)
+- Playfair अंश: 11380-11480 (§18, 20), 11560-75, 12240-75 (§40), 12640-12700 (§51-52: दो ग्रहण "in neither case, exceeded 23' of time"; "duration and magnitude ... nearer to the truth"), 13180-13447 (निष्कर्ष).
+  - "a circular orbit having a double eccentricity, or having its centre in the middle, between the earth and the point about which the angular motion is uniform" (13400): equant की पहचान, 1790; Bailly ने उससे पहले "centre de l'équant" लिखा (Disc. prel. p. lxix).
+  - "whatever it may have communicated to the western nations, appears to have received nothing from them" (13430-47).
+  - "It is through the medium of astronomy alone that a few rays from those distant objects can be conveyed..." (13300).
+- Bailly: वर्ष-मान का युग 4302 ई.पू. "conforme au témoignage de Josephe; il attribue aux anciens patriarches qui vivoient avant le déluge, l'invention de la période de 600 ans" (1595-1610); "l'Astronomie des Brames prouve que la théorie de M. de la Grange est conforme à l'état passé du ciel" (2470).
+- Laplace 1796, I/IV 3118-3188: भारतीयों के शनि-बृहस्पति के अंक दोनों लंबी असमानताओं के उसी दौर के; दो युग 3102 ई.पू. और 1491. II 10105-10202: 3102 का युग "a été imaginée, pour donner une commune origine dans le zodiaque"; "tout porte à croire qu'elles ne sont pas d'une haute antiquité"; "a nécessairement exigé des observations très-anciennes".
