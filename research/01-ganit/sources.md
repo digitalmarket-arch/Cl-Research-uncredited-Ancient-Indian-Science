@@ -168,7 +168,7 @@
 - कहाँ खुला: https://archive.org/details/boyer-history-of-mathematics
 - स्थिति: अंश पढ़ा (भारत का अध्याय, फिबोनाची, पास्कल त्रिकोण और कैलकुलस से जुड़े पृष्ठ)
 - क्या मिला: फिबोनाची के अनुक्रम पर भारत का नाम नहीं है। पेल समीकरण और अंकों पर भारत का उल्लेख है।
-- किसमें प्रयोग: क-1.06, क-1.04
+- किसमें प्रयोग: क-1.02, क-1.03, क-1.04, क-1.05, क-1.06, क-1.19
 
 ### स-1.23 "Ganita Prakash" (NCERT, कक्षा 7) का निजी सार-संग्रह (vision-7)
 - प्रकार: पाठ्यपुस्तक का सार (पुस्तक स्वयं नहीं)
@@ -243,7 +243,7 @@
 - स्थिति: अंश पढ़ा (अध्याय 13 का छंद-गणना वाला भाग और अध्याय 16 का अंकों वाला भाग)
 - क्या मिला: लिखा है कि अरब जो अंक लिखते हैं वे हिंदू अंकों के सबसे सुंदर रूपों से निकले हैं। छंद के अध्याय में तीन अक्षरों का प्रस्तार और उद्दिष्ट निकालने की विधि भी दी, यद्यपि पांडुलिपि को बिगड़ा हुआ माना।
 - सीधा उद्धरण: "The numeral signs which we use are derived from the finest forms of the Hindu signs" (छपा पृष्ठ 174)
-- किसमें प्रयोग: क-1.02, क-1.08
+- किसमें प्रयोग: क-1.02, क-1.05, क-1.08
 
 ### स-1.33 जयदेव, "जयदेवच्छन्दस्", हर्षट की टीका सहित, "जयदामन्" में, सं. H. D. Velankar, हरितोषमाला 1, बंबई, 1949
 - प्रकार: मूल ग्रंथ और टीका, संस्करण
@@ -289,14 +289,14 @@
 - स्थिति: अंश पढ़ा (संचय, बीजगणित और त्रिकोणमिति के वे भाग जो नीचे के मामलों में हैं)
 - क्या मिला: लिखा है कि nCr का सामान्य नियम देने वाला पहला लेखक एरिगोन (1634) था।
 - सीधा उद्धरण: "The first writer to give the general rule … was Herigone (1634)." (छपा पृष्ठ 527)
-- किसमें प्रयोग: क-1.07, क-1.13
+- किसमें प्रयोग: क-1.02, क-1.03, क-1.07, क-1.13, क-1.19, ख-1.02
 
 ### स-1.39 महावीर, "गणितसारसंग्रह", सं. और अनु. M. Rangacarya, Madras, 1912
 - प्रकार: मूल ग्रंथ और अंग्रेज़ी अनुवाद
 - कहाँ खुला: https://archive.org/details/in.ernet.dli.2015.47515
 - स्थिति: अंश पढ़ा (नीचे के मामलों के नियम और उदाहरण; संस्कृत भाग का OCR पढ़ने योग्य नहीं)
 - क्या मिला: 6.218 में चुनने के ढंग निकालने का सामान्य नियम: घटते अंकों का गुणन, बढ़ते अंकों के गुणन से भाग।
-- किसमें प्रयोग: क-1.07
+- किसमें प्रयोग: क-1.07, क-1.08, क-1.15
 
 ### स-1.40 श्रीधर, "पाटीगणित", पुरानी टीका सहित, सं. और अनु. K. S. Shukla, Lucknow, 1959
 - प्रकार: मूल ग्रंथ और अंग्रेज़ी अनुवाद
@@ -349,7 +349,7 @@
 - कहाँ खुला: https://archive.org/details/Brahmasphutasiddhanta_Vol_4 ; मूल पाठ GRETIL से भी मिलाया: https://github.com/INDOLOGY/gretil-mirror
 - स्थिति: अंश पढ़ा (अध्याय 18 का पूरा वर्ग-प्रकृति प्रकरण, 18.64 से 18.75, टीकाओं के साथ)
 - क्या मिला: भावना का नियम (18.64-65), क्षेप ±4 से 1 तक पहुँचने के नियम (18.67-68) और 92 तथा 83 वाले उदाहरण। दोनों संस्कृत टीकाएँ हर नियम की बीजगणितीय उपपत्ति देती हैं। चक्र वाली पूरी विधि इस ग्रंथ में नहीं है।
-- किसमें प्रयोग: क-1.04, ख-1.03
+- किसमें प्रयोग: क-1.04, क-1.05, ख-1.03
 
 ### स-1.47 भास्कर द्वितीय, "बीजगणित", GRETIL का इलेक्ट्रॉनिक पाठ (पुराना रूप bijaganu और TEI रूप)
 - प्रकार: मूल ग्रंथ (इलेक्ट्रॉनिक पाठ)
@@ -480,7 +480,7 @@
 - स्थिति: अंश पढ़ा (गणित 7 का अंत, 10, 12 और 17 की टीका: छपे पृष्ठ 38-42, 54-58, 113)
 - क्या मिला: "आसन्न" की व्याख्या (व्यास और परिधि एक ही माप से पूरे-पूरे नहीं नापे जा सकते); माधव का नाम लेकर उनके π का मान, ज्या का दूसरे क्रम वाला नियम, जोड़-घटाव का नियम और ज्या की श्रेणी के गुणांक।
 - सीधा उद्धरण: "निरवयवत्वं तु क्वापि न लभ्यमिति भावः" (छपा पृष्ठ 41-42)
-- किसमें प्रयोग: क-1.03, क-1.05, ख-1.02
+- किसमें प्रयोग: क-1.03, क-1.19, ख-1.02
 
 ### स-1.64 A. K. Bag, "Madhava, a Great Kerala Mathematician of Medieval Times", Indian Journal of History of Science 47(4), 2012, 679-697
 - प्रकार: शोध पत्र (समीक्षित)
@@ -524,7 +524,7 @@
 - कहाँ खुला: https://archive.org/details/KeralaSchoolOfAstronomy
 - स्थिति: अंश पढ़ा (अध्याय 2 "Anticipation of modern mathematical discoveries by Kerala astronomers", पृ. 11-28, पूरा)
 - क्या मिला: केरल के गणितज्ञों की परंपरा, माधव के नाम से आए सूत्र और उनके मूल श्लोक, और यह कि विश के लेख को सौ साल से अधिक अनदेखा किया गया।
-- किसमें प्रयोग: क-1.03, क-1.05, ख-1.02
+- किसमें प्रयोग: क-1.03, क-1.19, ख-1.02
 
 ### स-1.70 P. K. Bondyopadhyay, C. K. Raju की "Cultural Foundations of Mathematics" (2007) की समीक्षा, Indian Journal of History of Science 46(1), 2011, 159-165
 - प्रकार: पुस्तक-समीक्षा
@@ -540,7 +540,7 @@
 - स्थिति: अंश पढ़ा (जेम्स ग्रेगरी और कोलिन्स के पत्र, छपे पृष्ठ 174-220)
 - क्या मिला: ग्रेगरी के अपने पत्र: इटली से 1668, दिसंबर 1670, और 15 फ़रवरी 1671 का पत्र जिसमें चाप की श्रेणी है। भारत, जेसुइट या किसी पूर्वी स्रोत का नाम नहीं।
 - सीधा उद्धरण: "I admire much my own dulness" (19 दिसंबर 1670)
-- किसमें प्रयोग: क-1.03
+- किसमें प्रयोग: क-1.03, क-1.05
 
 ### स-1.72 "Commercium epistolicum J. Collins et aliorum de analysi promota", सं. J. B. Biot, F. Lefort, Paris, 1856
 - प्रकार: यूरोपीय मूल लेख और पत्र (लातीनी)
@@ -609,7 +609,7 @@
 - स्थिति: पूरा पढ़ा
 - क्या मिला: लेख पृ. 44-57 पूरा पढ़ा; पीछे की ग्रंथ-तालिका OCR में पढ़ने योग्य नहीं थी। 8वीं शताब्दी के अरबी अनुवाद, अल-ख़्वारिज़्मी से अडेलार्ड तक की कड़ी; मध्यकाल के उत्तरार्ध में संपर्क का टूटना; 1687 में ला लूबेर की लाई पहली खगोल-पांडुलिपि; मलाबार के हांक्सलेडेन का 1699 का अप्रकाशित संस्कृत व्याकरण।
 - सीधा उद्धरण: "During later medieval periods such contacts ceased, and cases of such activities also became few and far between."
-- किसमें प्रयोग: क-1.02, क-1.03
+- किसमें प्रयोग: क-1.02, क-1.03, क-1.05
 
 ### स-1.81 C. K. Raju, "Cultural Foundations of Mathematics: The Nature of Mathematical Proof and the Transmission of the Calculus from India to Europe in the 16th c. CE", Pearson Longman, 2007
 - प्रकार: पुस्तक
@@ -631,4 +631,242 @@
 - स्थिति: नहीं खुला
 - क्या मिला: घातों के जोड़ का इब्न अल-हैसम वाला नियम इसी में है। हम तक केवल बाद के तीन लेखों [स-1.56, स-1.74, स-1.78] से पहुँचा।
 - किसमें प्रयोग: क-1.03
+
+### स-1.84 N. Handa, P. Taneja, "Methods of Interpolation in Indian Astronomy", Indian Journal of History of Science 49(3), 2014, 251-259
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol49_3_3_NHanda.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: ब्रह्मगुप्त के बराबर और असमान खण्डों के नियम, भास्कर द्वितीय का रूप, तुलना की तालिका। कमज़ोर स्रोत: कुछ हवाले विकिपीडिया के हैं, और "इतिहास में पहली बार" वाला वाक्य चीन (600) के कारण ग़लत है।
+- सीधा उद्धरण: "for the first time in the history of mathematics"
+- किसमें प्रयोग: क-1.05
+
+### स-1.85 R. C. Gupta, "Munīśvara's Modification of Brahmagupta's Rule for Second Order Interpolation", Indian Journal of History of Science 14(1), 1979
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol14_1_5_RCGupta.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: ब्रह्मगुप्त का नियम दूसरे अंतर तक न्यूटन-स्टर्लिंग सूत्र के बराबर; मुनीश्वर (1646) का बार-बार दोहराने वाला रूप; 24° का उदाहरण।
+- किसमें प्रयोग: क-1.05
+
+### स-1.86 V. M. Mallayya, "Sines and Interpolation in India", Indian Journal of History of Science 47(4), 2012, 737-770
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_10_Malaya.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: आर्यभट से माधव तक ज्या-सारणियाँ; ध्यानग्रहोपदेश और खण्डखाद्यक का नियम; गोविन्दस्वामिन्, वटेश्वर (904, 96 ज्याएँ), भास्कर द्वितीय, गणेश, परमेश्वर के रूप।
+- सीधा उद्धरण: "exactly the Newton-Stirling's interpolation formula up to second order term"
+- किसमें प्रयोग: क-1.05, क-1.19
+
+### स-1.87 Qu Anjing, "The Third Approach to the History of Mathematics in China", ICM 2002, खंड 3; arXiv math/0305024
+- प्रकार: शोध पत्र (सम्मेलन कार्यवाही)
+- कहाँ खुला: https://arxiv.org/abs/math/0305024
+- स्थिति: पूरा पढ़ा
+- क्या मिला: लियू झुओ, हुआंगजी ली (600): बराबर खण्डों का दूसरे अंतर वाला सूत्र; यी-शिंग, दायान ली (724): असमान खण्डों का सूत्र; आधुनिक पहचान याबूती (1944) और ली यान (1957) से। भारत की बात नहीं है।
+- किसमें प्रयोग: क-1.05
+
+### स-1.88 J. Hill Williams (अनु.), "Briggs's Method of Interpolation; being a translation of the 13th chapter and part of the 12th of the preface to the Arithmetica Logarithmica", Journal of the Institute of Actuaries 14, 1868
+- प्रकार: मूल यूरोपीय ग्रंथ (1624) का अनुवाद
+- कहाँ खुला: https://archive.org/details/jstor-41135143
+- स्थिति: पूरा पढ़ा
+- क्या मिला: दूसरे अंतर बराबर न हों तो दोनों का आधा जोड़; पाँच भाग करने की विधि 20वें अंतर तक; ज्या के दूसरे, चौथे, छठे और आठवें अंतर ज्या के अनुपात में। भारत या अरब का नाम नहीं।
+- सीधा उद्धरण: "For the Sines and their Second, Fourth, Sixth, and Eighth differences are always proportional"
+- किसमें प्रयोग: क-1.05, क-1.19
+
+### स-1.89 B. Datta, A. N. Singh (संशोधन K. S. Shukla), "Hindu Trigonometry", Indian Journal of History of Science 18(1), 1983, 39-108
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol18_1_5_BDatta.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: ज्या शब्द की यात्रा; सूर्यसिद्धान्त 2.15-16 और आर्यभटीय 2.12 के दो पाठ (परमेश्वर; प्रभाकर आदि); देलाम्ब्र (1817) का लंबा उद्धरण; ब्रह्मगुप्त, मञ्जुल, वटेश्वर, गोविन्दस्वामिन्, भास्कर द्वितीय (कारण सहित) और कमलाकर तक अंतर्वेशन की पूरी परंपरा।
+- सीधा उद्धरण: "Aryabhata I does not appear to have used this formula consistently to calculate the whole table."
+- किसमें प्रयोग: क-1.02, क-1.05, क-1.19
+
+### स-1.90 M. Folkerts, D. Launert, A. Thom, "Jost Bürgi's Method for Calculating Sines", Historia Mathematica 43, 2016; arXiv 1510.03180
+- प्रकार: शोध पत्र (समीक्षित), मूल 1592 पांडुलिपि पर
+- कहाँ खुला: https://arxiv.org/abs/1510.03180
+- स्थिति: पूरा पढ़ा
+- क्या मिला: ब्युर्गी की Fundamentum Astronomiae (22 जुलाई 1592 को सम्राट को दी गई): दूसरे अंतर से बार-बार जोड़कर सारी ज्याएँ; टॉलेमी की विधि का सार; भारत → अरब → टोलेडो ज्या-सारणी की कड़ी (त्रिज्या 150)। आर्यभट के अंतर-नियम का नाम नहीं।
+- सीधा उद्धरण: "All procedures … described so far are based in principle on the method which Ptolemy had presented"
+- किसमें प्रयोग: क-1.02, क-1.05, क-1.19
+
+### स-1.91 J. Playfair, "Observations on the Trigonometrical Tables of the Brahmins", Transactions of the Royal Society of Edinburgh 4, 1798, 83-106 (6 अप्रैल 1795 को पढ़ा)
+- प्रकार: मूल यूरोपीय लेख
+- कहाँ खुला: https://archive.org/details/transactionsofro04murr
+- स्थिति: पूरा पढ़ा
+- क्या मिला: सूर्यसिद्धान्त की ज्या-सारणी का नियम विएत के प्रमेय के बराबर; टॉलेमी और अरबों में नहीं मिला। भूलें: सूर्यसिद्धान्त को लगभग 2000 ई.पू. का मानना, और सब मान आधी कला के भीतर कहना।
+- सीधा उद्धरण: "this property of the table of sines, which has been so long known in the East, was not observed by the mathematicians of Europe till about two hundred years ago"
+- किसमें प्रयोग: क-1.02, क-1.19
+
+### स-1.92 R. C. Gupta, "Fractional Parts of Āryabhaṭa's Sines and Certain Rules found in Govindasvāmi's Bhāṣya on the Mahābhāskarīya", Indian Journal of History of Science 6(1), 1971, 51-59
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol06_1_5_RCGupta.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: 24 ज्या-अंतरों की पूरी तालिका; गोविन्दस्वामिन् (लगभग 800-850) के सूक्ष्म मान और दूसरे क्रम का अंतर्वेशन।
+- किसमें प्रयोग: क-1.05, क-1.19
+
+### स-1.93 ब्रह्मगुप्त, "खण्डखाद्यक", चतुर्वेद पृथूदक की टीका सहित, सं. P. C. Sengupta, कलकत्ता विश्वविद्यालय, 1941
+- प्रकार: मूल ग्रंथ और टीका
+- कहाँ खुला: https://archive.org/details/dli.calcutta.10628
+- स्थिति: अंश पढ़ा (उत्तर भाग, अध्याय 9 का ज्या-संस्कार वाला भाग और भूमिका)
+- क्या मिला: श्लोक 9.8 और उस पर पृथूदक की शब्द-शब्द टीका, उदाहरण सहित; 9.12-13 केवल भट्टोत्पल के पाठ से; संपादन बर्लिन, कलकत्ता और डेक्कन कॉलेज की तीन प्रतियों से, जिनकी भूलें एक जैसी हैं।
+- किसमें प्रयोग: क-1.05
+
+### स-1.94 P. C. Sengupta (अनु.), "The Khaṇḍakhādyaka, an Astronomical Treatise of Brahmagupta", कलकत्ता विश्वविद्यालय, 1934
+- प्रकार: अनुवाद और टिप्पणी
+- कहाँ खुला: https://archive.org/details/dli.calcutta.10407
+- स्थिति: अंश पढ़ा (भूमिका xx-xxviii; पृ. 137, 141-146)
+- क्या मिला: 9.8 का अनुवाद और 57° का उदाहरण; भट्टोत्पल के पाठ पर संदेह; पहली आधुनिक व्याख्या इसी लेखक ने 1931 में छापी थी। "इतिहास में पहले व्यक्ति" वाला दावा चीन के कारण अब नहीं टिकता।
+- सीधा उद्धरण: "Bhattotpala's text is also unreliable"
+- किसमें प्रयोग: क-1.05
+
+### स-1.95 भास्कर प्रथम, "महाभास्करीय", गोविन्दस्वामिन् का भाष्य और परमेश्वर की सिद्धान्तदीपिका, सं. T. S. Kuppanna Shastri, मद्रास, 1957
+- प्रकार: मूल ग्रंथ और टीकाएँ
+- कहाँ खुला: https://archive.org/details/hDJj_mahabhaskariya-of-bhaskaracharya-with-bhashya-of-govinda-swami-and-siddhanta-dip
+- स्थिति: अंश पढ़ा (4.22 पर भाष्य और दीपिका, पृ. 201-202)
+- क्या मिला: गोविन्दस्वामिन् का दूसरे अंतर वाला नियम (गच्छद्यातगुणान्तराहतवपुः…) और परमेश्वर का सामान्य रूप (चापस्य गतगन्तव्यखण्डसंवर्गताडितात्…)। OCR में कुछ अक्षर संदिग्ध।
+- किसमें प्रयोग: क-1.05
+
+### स-1.96 वटेश्वर, "वटेश्वरसिद्धान्त" (904), सं. K. S. Shukla, INSA
+- प्रकार: मूल ग्रंथ
+- कहाँ खुला: https://archive.org/details/VatesvaraSiddhantaSanskritText
+- स्थिति: अंश पढ़ा (स्फुटगत्यधिकार 1.63-73)
+- क्या मिला: दूसरे अंतर के कई बराबर नियम; ज्या निकालने और उलटा चाप निकालने, दोनों के लिए। OCR में कुछ अक्षर संदिग्ध।
+- किसमें प्रयोग: क-1.05
+
+### स-1.97 J. Needham, "Science and Civilisation in China", खंड 3, Cambridge, 1959
+- प्रकार: मानक इतिहास ग्रंथ
+- कहाँ खुला: https://archive.org/details/science-and-civilisation-in-china-vol.-3-mathematics-and-the-sciences-of-the-hea
+- स्थिति: अंश पढ़ा (पृ. 12, 108-109, 123-125, 148, 175, 202-203, 394 और शून्य-स्थानमान वाले पन्ने)
+- क्या मिला: लियू झुओ (604) और ली शुन-फेंग के पंचांगों में अंतर-विधि; 718 में गौतम सिद्धार्थ का भारतीय पंचांग और ज्या-सारणी का चीनी अनुवाद, जो वहाँ टिका नहीं; बाबिल की सीधी सारणियाँ।
+- सीधा उद्धरण: "A thorough study of the method of finite differences as used by the medieval Chinese astronomers is much needed"
+- किसमें प्रयोग: क-1.02, क-1.05, क-1.19
+
+### स-1.98 E. T. Whittaker, G. Robinson, "The Calculus of Observations", Blackie, 1924
+- प्रकार: पाठ्यपुस्तक
+- कहाँ खुला: https://archive.org/details/calculusofobserv031400mbp
+- स्थिति: अंश पढ़ा (§1, §8, §23, §41)
+- क्या मिला: अंतर्वेशन के नामों का इतिहास: ग्रेगरी 1670, न्यूटन, स्टर्लिंग; ब्रह्मगुप्त का नाम नहीं। पर अंक-दर-अंक वर्गमूल और घनमूल की विधि को भारत का, अरबों के रास्ते यूरोप पहुँचा, लिखता है।
+- सीधा उद्धरण: "This formula, which was first given by Newton, was afterwards studied by Stirling and is called the Newton-Stirling formula"
+- किसमें प्रयोग: क-1.02, क-1.05
+
+### स-1.99 J. V. Pepper, "Thomas Harriot and the great mathematical tradition", R. Fox (सं.), "Thomas Harriot and His World", 2012
+- प्रकार: पुस्तक का अध्याय
+- कहाँ खुला: https://archive.org/details/0110-thomas-harriot-and-his-world-mathematics-exploration-and-natural-philosophy
+- स्थिति: अंश पढ़ा (अंतर्वेशन और द्विआधारी वाले पन्ने)
+- क्या मिला: हैरियट (मृत्यु 1621) की पांडुलिपियों में अंतरों से सारणी बनाना, जो ब्रिग्स, ग्रेगरी और न्यूटन से पहले है; और लाइब्निज़ से पहले द्विआधारी अंकगणित के उदाहरण। मूल पांडुलिपि हमने नहीं देखी।
+- सीधा उद्धरण: "Most sources locate the origin of this in an explicit sense in Leibniz, but again Harriot is the forerunner"
+- किसमें प्रयोग: क-1.05, क-1.08
+
+### स-1.100 B. N. Narahari Achar, "Āryabhaṭa and the Table of Rsines", Indian Journal of History of Science 37(2), 2002, 95-99
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol37_2_1_BNNAchar.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: टूमर (1973) के "हिप्पार्कस से आई सारणी" वाले मत का खंडन; हायाशी (1997) के हल का सार।
+- किसमें प्रयोग: क-1.19
+
+### स-1.101 A. K. Bag, "A Note on the Sine Table in Ancient India", Indian Journal of History of Science 7(1), 1972, 71-74
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol07_1_6_Notes_AKBag.pdf
+- स्थिति: पूरा पढ़ा
+- क्या मिला: वराहमिहिर की 24 ज्याएँ (त्रिज्या 120) टॉलेमी की आधी जीवाओं से लगभग विकला तक मिलती हैं: यूनानी संपर्क के पक्ष का सबसे मज़बूत तर्क।
+- किसमें प्रयोग: क-1.19
+
+### स-1.102 V. A. Singh, A. Kumar, "Aryabhata and the Construction of the First Trigonometric Table", arXiv 2309.13577, 2023
+- प्रकार: शोध-पूर्व लेख (समीक्षित नहीं)
+- कहाँ खुला: https://arxiv.org/abs/2309.13577
+- स्थिति: पूरा पढ़ा
+- क्या मिला: आर्यभटीय 2.12 को आधुनिक finite difference और सरल आवर्त गति से जोड़ता है। सारणी के अंतिम पाँच मान ग्रंथ से एक-एक अलग छपे हैं, इसलिए सावधानी चाहिए।
+- किसमें प्रयोग: क-1.19
+
+### स-1.103 SciPy का स्रोत कोड (scipy/interpolate), और "Fundamentals of Numerical Computation" (मुक्त पाठ्यपुस्तक)
+- प्रकार: आज का सॉफ़्टवेयर और पाठ्यपुस्तक
+- कहाँ खुला: https://github.com/scipy/scipy , https://github.com/fncbook/fnc
+- स्थिति: अंश पढ़ा (अंतर्वेशन वाले भाग)
+- क्या मिला: बीच का मान निकालने की विधियाँ न्यूटन और लाग्रांज के नाम से; भारत या चीन का नाम नहीं।
+- किसमें प्रयोग: क-1.05
+
+### स-1.104 E. S. Kennedy, "The Motivation of al-Bīrūnī's Second Order Interpolation Scheme", 1978
+- प्रकार: सम्मेलन लेख
+- कहाँ खुला: archive.org और Crossref पर शीर्षक से खोजा, प्रति नहीं मिली
+- स्थिति: नहीं खुला
+- क्या मिला: केवल खोज-सार से पता है कि अल-बीरूनी की विधि ब्रह्मगुप्त से अलग थी। इस पर कोई निष्कर्ष नहीं टिका है।
+- किसमें प्रयोग: क-1.05
+
+### स-1.105 R. Rashed, "Al-Samawʾal, al-Bīrūnī et Brahmagupta: les méthodes d'interpolation", Arabic Sciences and Philosophy 1(1), 1991, 101-160
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://doi.org/10.1017/S0957423900001430
+- स्थिति: नहीं खुला
+- क्या मिला: अरब जगत में ब्रह्मगुप्त की विधि पहुँची या नहीं, इस पर सबसे सीधा लेख। Crossref में केवल सूची-विवरण खुला। यह हमारी सबसे ज़रूरी अधूरी पढ़ाई है।
+- किसमें प्रयोग: क-1.05
+
+### स-1.106 Y. Mikami, "The Development of Mathematics in China and Japan", Teubner, 1913
+- प्रकार: मानक इतिहास ग्रंथ
+- कहाँ खुला: https://archive.org/details/DevelopmentOfMat01MikaUMic
+- स्थिति: अंश पढ़ा (पृ. 57-61, 103-106)
+- क्या मिला: थांग दरबार के भारतीय ज्योतिषी; 733 का आरोप कि यी-शिंग का पंचांग भारतीय पंचांग की नक़ल है, और वेधशाला की जाँच जिसमें आरोप नहीं टिका; 0 का चिह्न चीन में 13वीं शताब्दी से।
+- किसमें प्रयोग: क-1.02, क-1.05
+
+### स-1.107 V. A. Singh, "India and the Calculus of Trigonometric Functions", arXiv 2304.03684, 2023
+- प्रकार: शोध-पूर्व लेख (समीक्षित नहीं)
+- कहाँ खुला: https://arxiv.org/abs/2304.03684
+- स्थिति: पूरा पढ़ा
+- क्या मिला: भास्कर द्वितीय की तात्कालिक गति को "calculus" कहने पर संशय: वे कोण के छोटे पर सीमित अंतर सोच रहे थे, समय के नहीं।
+- सीधा उद्धरण: "pre-Calculus or proto-Calculus at best"
+- किसमें प्रयोग: क-1.17
+
+### स-1.108 F. Viète, "Ad angularium sectionum analyticen theoremata", सं. Alexander Anderson, Paris, 1615
+- प्रकार: मूल यूरोपीय ग्रंथ (लातीनी)
+- कहाँ खुला: https://archive.org/details/bub_gb_q58_zsoFgzIC
+- स्थिति: अंश पढ़ा (प्रमेय 1 से 4)
+- क्या मिला: प्रमेय 4: बराबर चापों की जीवाओं में सबसे छोटी का अगली से वही अनुपात जो किसी भी जीवा का अपनी दोनों पड़ोसियों के जोड़ से; यही आर्यभट-सूर्यसिद्धान्त के अंतर-नियम का दूसरा रूप है।
+- किसमें प्रयोग: क-1.19
+
+### स-1.109 सूर्यसिद्धान्त (GRETIL पाठ) और E. Burgess (अनु.), "Translation of the Sûrya-Siddhânta", Journal of the American Oriental Society 6, 1860
+- प्रकार: मूल ग्रंथ और अनुवाद
+- कहाँ खुला: https://github.com/INDOLOGY/gretil-mirror (पाठ), https://archive.org/details/jstor-592174 (अनुवाद)
+- स्थिति: अंश पढ़ा (2.15-27 और टिप्पणी, पृ. 196-203)
+- क्या मिला: ज्या-सारणी बनाने का नियम; देलाम्ब्र के आधार पर टिप्पणी कि ठीक भाजक 233.5 है, 225 नहीं, और हिंदुओं ने इसे शायद सारणी देखकर जाना।
+- सीधा उद्धरण: "probably known to the Hindus only by observation"
+- किसमें प्रयोग: क-1.19
+
+### स-1.110 L. Gauckler, E. Hairer, C. Lubich, "Dynamics, Numerical Analysis, and Some Geometry", arXiv 1710.03946, 2017
+- प्रकार: शोध पत्र (सम्मेलन कार्यवाही)
+- कहाँ खुला: https://arxiv.org/abs/1710.03946
+- स्थिति: अंश पढ़ा (§2)
+- क्या मिला: Störmer (1907) और Verlet (1967) की विधि आज अणु-गति की गणना का मानक सूत्र; न्यूटन के Principia से संबंध।
+- सीधा उद्धरण: "The standard integrator of molecular dynamics, introduced to the field by Verlet in 1967 and used ever since"
+- किसमें प्रयोग: क-1.19
+
+### स-1.111 W. E. Clark (अनु.), "The Āryabhaṭīya of Āryabhaṭa", University of Chicago Press, 1930
+- प्रकार: अनुवाद
+- कहाँ खुला: https://archive.org/details/TheAryabhatiyaOfAryabhata
+- स्थिति: अंश पढ़ा (गणितपाद, पृ. 21-50)
+- क्या मिला: 2.12 का अनुवाद; टिप्पणी कि नियम को कड़ाई से चलाने पर सारणी से थोड़े अंतर आते हैं; 2.10 का π; 2.2 के स्थान-नाम।
+- किसमें प्रयोग: क-1.02, क-1.12, क-1.19, ख-1.02
+
+### स-1.112 T. Hayashi, "Āryabhaṭa's Rule and Table for Sine-Differences", Historia Mathematica 24(4), 1997, 396-406
+- प्रकार: शोध पत्र (समीक्षित)
+- कहाँ खुला: https://doi.org/10.1006/hmat.1997.2160
+- स्थिति: नहीं खुला
+- क्या मिला: 2.12 और सारणी पर आज का मानक लेख। हम तक केवल [स-1.100] के सार से पहुँचा।
+- किसमें प्रयोग: क-1.19
+
+### स-1.113 OpenStax, "Calculus, Volume 3"
+- प्रकार: पाठ्यपुस्तक (अमेरिका, मुक्त)
+- कहाँ खुला: https://github.com/openstax/osbooks-calculus-bundle , फ़ाइल modules/m54044/index.cnxml
+- स्थिति: अंश पढ़ा (Applications: Simple Harmonic Motion)
+- क्या मिला: सरल आवर्त गति का दूसरे अवकलज वाला समीकरण; इतिहास या भारत का नाम नहीं।
+- किसमें प्रयोग: क-1.19
+
+### स-1.114 आर्यभटीय, भास्कर प्रथम के भाष्य (629) सहित, GRETIL पाठ (सं. K. S. Shukla, INSA 1976 पर आधारित)
+- प्रकार: मूल ग्रंथ और टीका
+- कहाँ खुला: https://github.com/INDOLOGY/gretil-mirror (फ़ाइल sa_AryabhaTa-AryabhaTIya-comm)
+- स्थिति: अंश पढ़ा (गणितपाद 1-12, 32-33 और उन पर भाष्य)
+- क्या मिला: 2.12 पर प्रभाकर की व्याख्या अंकों सहित और भास्कर प्रथम की असहमति ("अनर्थकम्"); स्थान-नाम और कुट्टक के भाष्य।
+- किसमें प्रयोग: क-1.02, क-1.12, क-1.19, ख-1.02
+
+### स-1.115 NCERT, "Mathematics", कक्षा 10
+- प्रकार: पाठ्यपुस्तक (भारत)
+- कहाँ खुला: https://archive.org/details/ncert-jemh1
+- स्थिति: अंश पढ़ा (त्रिकोणमिति का ऐतिहासिक भाग; π और बौधायन वाले अंश)
+- क्या मिला: ज्या (sine) का आज वाला रूप आर्यभटीय से; ज्या → जीवा → jaib → sinus की कथा।
+- सीधा उद्धरण: "The first use of the idea of 'sine' in the way we use it today was in the work Aryabhatiyam by Aryabhata, in A.D. 500."
+- किसमें प्रयोग: क-1.19, ख-1.01, ख-1.02
 
