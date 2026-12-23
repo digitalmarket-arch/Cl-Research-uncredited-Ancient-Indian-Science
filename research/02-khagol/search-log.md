@@ -95,3 +95,21 @@
 | الدائرة الهندية | अल्-बीरूनी, छायाओं पर | दो जगह; नाम का कारण पृष्ठ 106 पर |
 | gnomon, lunar mansion | OpenStax Astronomy 2e | देखा, नहीं मिला |
 | पूर्वाह्ण, अपराह्ण, शूल | योगयात्रा और बृहद्यात्रा (GRETIL) | शूल: योगयात्रा 5.2 |
+| 瞿曇, 迦葉, 俱摩羅, 拘摩羅, 天竺 | 新唐書 और 舊唐書 की खगोल, पञ्चाङ्ग और जीवनी वाली नकलें (कानसेकी) | 665, 698, 728, 761, 762 और दो जीवनियों के वाक्य |
+| 婆羅門, 竭伽 | 隋書 34 | ब्राह्मण खगोल के लुप्त ग्रंथ, गर्ग का नाम भी |
+| Gautama Siddha, Jiuzhi, Navagraha calendar, Yi Xing | INSA की IJHS-सूची, IGNCA की सूची (lib.py find), iksindia.org, हिंदी में "गौतम सिद्ध" | देशपांडे 2015 (IJHS 50.2); हिंदी या संस्कृत में अलग अध्ययन नहीं मिला |
+| table of tangents, Yixing, shadow | Crossref, वेब-खोज | कलन 1982, छू 2002, दुआन और ली 2009: तीनों बंद |
+| पञ्चसिद्धान्तिका 1.9-10 के संस्कृत शब्द | GRETIL, SARIT, DCS (skt.py), archive.org | संस्कृत पाठ नहीं मिला; थिबो का स्कैन पढ़ने योग्य नहीं |
+| Tang, India, astronom | OpenStax World History 1, OpenStax Astronomy 2e, NCERT की पुस्तकें | एक वाक्य; भारतीय खगोलविदों का नाम नहीं |
+| 羅睺, 計都, 蝕神頭, 蝕神尾 | 七曜攘災決, 宿曜經, 九執曆, 新唐書, 直齋書錄解題 (कानसेकी) | चाल, नाम, शुरुआत 806, जापानी नकल 999 |
+| 日曜 … 土曜, 蜜, 密日 | स्थानीय कानसेकी नकलें, जापानी सूचियाँ KR6s, GitHub, archive.org (御堂関白記, 具注暦), संग्रहालय का आँकड़ा-संग्रह | 764 का पाठ मिला; जापान में 1200 से पहले लिखा वार किसी खुले पाठ में नहीं मिला |
+| 符天, 萬分, 曹士蒍, 小曆 | 新五代史, 郡齋讀書志, 直齋書錄解題, 困學紀聞, 玉海, 元史, 新唐書 | भारतीय विधि वाला वाक्य दो जगह; एक ही गवाह, 李獻臣 |
+| caput draconis, Anabibazon, dragon, Gochihr, जौज़हर | Bouché-Leclercq, SBE 5, अल्-बीरूनी (भारत और तफ़हीम), अल्-ख़्वारिज़्मी की सारणी | सिर-पूँछ का दिनांकित पुराना पश्चिमी पाठ नहीं मिला; भारत को श्रेय देने वाला भी नहीं |
+| Rahu, Ketu, week, weekday, China | IJHS और IGNCA की सूची (lib.py find), iksindia.org; हिंदी: राहु, केतु, वार | कोछड़ 2010 और वार-गणना के दो लेख; चीन के वार पर कोई भारतीय अध्ययन नहीं मिला |
+| Siam, La Loubère, Cassini, Le Gentil, Playfair, Bailly, Bentley | INSA की पत्रिका और IGNCA की सूची (lib.py find) | शीर्षकों में कुछ नहीं; IGNCA में Delambre के दो खंड; पत्रिका में 57.2 (Kakkar) और 58 (Shylaja) मिले |
+| खण्डखाद्यक, पञ्चसिद्धान्तिका, Khandakhadyaka, Pancasiddhantika | INSA की पत्रिका और IGNCA की सूची | शीर्षकों में नहीं; पाठ archive.org से |
+| Jai Singh, La Hire | INSA की पत्रिका | Mercier 1984, Sharma 1991 और 2006, van Dalen 2000, Ghori 1980; ला हीर की चंद्र-भूल का कोई छपा अंक नहीं, इसलिए स्वयं गिना |
+| खगोल, Khandakhadyaka, astronomy Europe, Jai Singh | iksindia.org की खोज | हर शब्द पर वही सामान्य पृष्ठ; देखा, नहीं मिला |
+| Bayer 1738, Historia regni Graecorum Bactriani, Euler | archive.org | देखा, नहीं मिला (केवल Burgess और Sen के उद्धरण) |
+| Eade, Gislén, Southeast Asian calendars, Songkran, 292207 | वेब और archive.org | लेख बंद; खुला प्रोग्राम pythaidate मिला; थाई घोषणा केवल सार में |
+| nana moutou, Mayer, brames | Le Gentil 1779 का पूरा पाठ | 1765 के लिए मायर का समय नहीं छपा, केवल अवधि |
